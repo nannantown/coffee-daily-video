@@ -2,62 +2,6 @@
   "schemaVersion": 1,
   "videos": [
     {
-      "videoId": "5WNWKdw5Cn4",
-      "videoUrl": "https://youtube.com/shorts/5WNWKdw5Cn4",
-      "date": "2026-08-30",
-      "title": "【コーヒー豆知識】コンゴ産スペシャルティが9月1日から世界競売・キブ34ロット、前回2024はムーンガノが1kg25.79ドルでコンゴ史上最高値｜2026/08/30 #Shorts",
-      "titleTemplate": "standard",
-      "hashtags": [
-        "コーヒー",
-        "Coffee",
-        "コーヒー豆知識",
-        "スペシャルティコーヒー",
-        "カフェ",
-        "珈琲",
-        "CoffeeLovers",
-        "コーヒー好き",
-        "Shorts"
-      ],
-      "languages": [],
-      "projects": [
-        "産地",
-        "産地",
-        "産地"
-      ],
-      "durationSeconds": 54,
-      "discovery": {
-        "method": "expert-blog",
-        "description": "日曜=エバーグリーン枠。14d Method 集計で expert-blog は avg 0.50/n=2 と直近不振だが 90d TOP2 (n=13 avg 7.46 max 43) で Exploit 妥当、直近 2 日 (8/28 official-src / 8/29 news-en) と連続違反なし。素材は BOCC26 (Best of Congo Cooperatives 2026、9/1-3 auction) を African Coffee Connect / Pact Coffee blog 系の一次発信を軸に、DCN 8/26 速報・Comunicaffe・bestofcongocooperatives.com公式でクロス参照。第 3 回大会、東部キブ地方から 34 ロット、うち 14 ロットが 9/1-3 の国際オークション、18 ロットが国内オファーシート、平均標高 1,570m、開始価格 1kg 13 ドル。処理法は洗浄・ナチュラル・アネロビック発酵まで多様化、女性農家・若年層・少数民族バトゥワ (Batwa) の区画も新設。前回 2024 年は Muungano 農園が 1kg 25.79 ドルでコンゴ史上最高値。Pillar ②産地・ハーベスト (14d 21% 目標 25% 継続不足 6 週目) の是正、副軸で ③業界・ビジネス (14d 36% 過剰) も新興産地オークション形式で差別化。DRC は日本の家淹れ Primary ペルソナに未経験度が高く『次に来る産地』フレーミングで注目度に寄せる Sunday evergreen news-adjacent 型を試験。フック語彙『明日9月1日から3日』時制先行、勝ち筋テンプレ (急騰/突破/過去最高) は回避継続で 7/26 (Manner IPO 復活) 型を踏襲。",
-        "sources": [
-          "https://dailycoffeenews.com/2026/08/26/high-scoring-microlots-head-to-best-of-congo-cooperatives-auction/",
-          "https://www.africancoffeeconnect.com/news/best-of-congo-cooperatives-2026-bocc26-competition-amp-auction",
-          "https://www.pactcoffee.com/blog/entering-the-new-era-for-congolese-coffee-with-the-best-of-congo-competition",
-          "https://www.comunicaffe.com/best-of-congo-cooperatives-2026-london-congolese-coffee-competition",
-          "https://bestofcongocooperatives.com/",
-          "https://thecooperator.news/best-of-congo-cooperatives-launches-2026-coffee-competition-and-auction/"
-        ],
-        "query": "Best of Congo Cooperatives 2026 BOCC26 auction September 1-3 Kivu 34 microlots women Batwa Muungano record price",
-        "freshness_hours": 96
-      },
-      "stats": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "updatedAt": "2026-09-13T02:46:14.726Z"
-      },
-      "instagram": {
-        "mediaId": "18073847273711375",
-        "permalink": "https://www.instagram.com/reel/DcpU-JlAa1T/",
-        "views": 1,
-        "reach": 1,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0,
-        "updatedAt": "2026-09-13T02:46:14.726Z"
-      }
-    },
-    {
       "videoId": "YPXpB0hZhqM",
       "videoUrl": "https://youtube.com/shorts/YPXpB0hZhqM",
       "date": "2026-08-31",
@@ -4097,10 +4041,10 @@
         ]
       },
       "stats": {
-        "views": 956,
+        "views": 957,
         "likes": 3,
         "comments": 0,
-        "updatedAt": "2026-11-28T23:31:28.392Z"
+        "updatedAt": "2026-11-29T23:31:02.284Z"
       },
       "ytThumbnail": "set",
       "instagram": null
@@ -4145,10 +4089,10 @@
         ]
       },
       "stats": {
-        "views": 480,
+        "views": 484,
         "likes": 5,
         "comments": 0,
-        "updatedAt": "2026-11-28T23:31:28.392Z"
+        "updatedAt": "2026-11-29T23:31:02.284Z"
       },
       "ytThumbnail": "set",
       "instagram": null
@@ -4193,22 +4137,22 @@
         ]
       },
       "stats": {
-        "views": 377,
+        "views": 378,
         "likes": 2,
         "comments": 0,
-        "updatedAt": "2026-11-28T23:31:28.392Z"
+        "updatedAt": "2026-11-29T23:31:02.284Z"
       },
       "ytThumbnail": "set",
       "instagram": {
         "mediaId": "17899177677418286",
         "permalink": "https://www.instagram.com/reel/Df0-38_kVmO/",
-        "views": 1804,
-        "reach": 1374,
+        "views": 1829,
+        "reach": 1394,
         "likes": 20,
         "comments": 0,
         "shares": 0,
         "saved": 8,
-        "updatedAt": "2026-11-28T23:31:28.392Z"
+        "updatedAt": "2026-11-29T23:31:02.285Z"
       }
     },
     {
@@ -4250,22 +4194,22 @@
         ]
       },
       "stats": {
-        "views": 236,
+        "views": 237,
         "likes": 1,
         "comments": 0,
-        "updatedAt": "2026-11-28T23:31:28.392Z"
+        "updatedAt": "2026-11-29T23:31:02.284Z"
       },
       "ytThumbnail": "set",
       "instagram": {
         "mediaId": "18361000429174450",
         "permalink": "https://www.instagram.com/reel/Df3HsdzjONa/",
-        "views": 2203,
-        "reach": 1784,
+        "views": 2227,
+        "reach": 1803,
         "likes": 17,
         "comments": 0,
         "shares": 0,
         "saved": 18,
-        "updatedAt": "2026-11-28T23:31:28.392Z"
+        "updatedAt": "2026-11-29T23:31:02.285Z"
       }
     },
     {
@@ -4309,22 +4253,22 @@
         ]
       },
       "stats": {
-        "views": 627,
+        "views": 628,
         "likes": 4,
         "comments": 0,
-        "updatedAt": "2026-11-28T23:31:28.392Z"
+        "updatedAt": "2026-11-29T23:31:02.284Z"
       },
       "ytThumbnail": "set",
       "instagram": {
         "mediaId": "18122683019052166",
         "permalink": "https://www.instagram.com/reel/Df5sriZjcoz/",
-        "views": 3604,
-        "reach": 2880,
-        "likes": 44,
+        "views": 3668,
+        "reach": 2933,
+        "likes": 46,
         "comments": 0,
         "shares": 4,
-        "saved": 34,
-        "updatedAt": "2026-11-28T23:31:28.392Z"
+        "saved": 35,
+        "updatedAt": "2026-11-29T23:31:02.285Z"
       }
     },
     {
@@ -4367,22 +4311,22 @@
         ]
       },
       "stats": {
-        "views": 43,
+        "views": 44,
         "likes": 1,
         "comments": 0,
-        "updatedAt": "2026-11-28T23:31:28.392Z"
+        "updatedAt": "2026-11-29T23:31:02.284Z"
       },
       "ytThumbnail": "set",
       "instagram": {
         "mediaId": "18090722573293184",
         "permalink": "https://www.instagram.com/reel/Df8RRyxnBan/",
-        "views": 3284,
-        "reach": 2437,
-        "likes": 46,
+        "views": 3361,
+        "reach": 2487,
+        "likes": 47,
         "comments": 0,
         "shares": 0,
-        "saved": 29,
-        "updatedAt": "2026-11-28T23:31:28.392Z"
+        "saved": 30,
+        "updatedAt": "2026-11-29T23:31:02.285Z"
       }
     },
     {
@@ -4425,22 +4369,22 @@
         ]
       },
       "stats": {
-        "views": 186,
+        "views": 187,
         "likes": 0,
         "comments": 0,
-        "updatedAt": "2026-11-28T23:31:28.392Z"
+        "updatedAt": "2026-11-29T23:31:02.284Z"
       },
       "ytThumbnail": "set",
       "instagram": {
         "mediaId": "18103819178538546",
         "permalink": "https://www.instagram.com/reel/Df-3VAEii_h/",
-        "views": 1664,
-        "reach": 1364,
-        "likes": 23,
+        "views": 1702,
+        "reach": 1396,
+        "likes": 24,
         "comments": 0,
         "shares": 1,
         "saved": 8,
-        "updatedAt": "2026-11-28T23:31:28.392Z"
+        "updatedAt": "2026-11-29T23:31:02.285Z"
       }
     },
     {
@@ -4483,22 +4427,22 @@
         ]
       },
       "stats": {
-        "views": 965,
+        "views": 966,
         "likes": 8,
         "comments": 0,
-        "updatedAt": "2026-11-28T23:31:28.392Z"
+        "updatedAt": "2026-11-29T23:31:02.284Z"
       },
       "ytThumbnail": "set",
       "instagram": {
         "mediaId": "18234918682335078",
         "permalink": "https://www.instagram.com/reel/DgBa6qoDntS/",
-        "views": 9264,
-        "reach": 7781,
-        "likes": 83,
+        "views": 9532,
+        "reach": 8043,
+        "likes": 87,
         "comments": 0,
         "shares": 2,
-        "saved": 104,
-        "updatedAt": "2026-11-28T23:31:28.392Z"
+        "saved": 106,
+        "updatedAt": "2026-11-29T23:31:02.285Z"
       }
     },
     {
@@ -4540,22 +4484,22 @@
         ]
       },
       "stats": {
-        "views": 256,
+        "views": 257,
         "likes": 0,
         "comments": 0,
-        "updatedAt": "2026-11-28T23:31:28.392Z"
+        "updatedAt": "2026-11-29T23:31:02.284Z"
       },
       "ytThumbnail": "set",
       "instagram": {
         "mediaId": "18118550138130256",
         "permalink": "https://www.instagram.com/reel/DgD_s9bDApB/",
-        "views": 1569,
-        "reach": 1152,
-        "likes": 15,
+        "views": 1620,
+        "reach": 1184,
+        "likes": 16,
         "comments": 2,
         "shares": 0,
         "saved": 6,
-        "updatedAt": "2026-11-28T23:31:28.392Z"
+        "updatedAt": "2026-11-29T23:31:02.285Z"
       }
     },
     {
@@ -4598,22 +4542,22 @@
         ]
       },
       "stats": {
-        "views": 41,
+        "views": 42,
         "likes": 0,
         "comments": 0,
-        "updatedAt": "2026-11-28T23:31:28.392Z"
+        "updatedAt": "2026-11-29T23:31:02.284Z"
       },
       "ytThumbnail": "set",
       "instagram": {
         "mediaId": "18418039810091632",
         "permalink": "https://www.instagram.com/reel/DgGkj4wjygv/",
-        "views": 1455,
-        "reach": 1086,
+        "views": 1503,
+        "reach": 1119,
         "likes": 16,
         "comments": 0,
         "shares": 1,
         "saved": 9,
-        "updatedAt": "2026-11-28T23:31:28.392Z"
+        "updatedAt": "2026-11-29T23:31:02.285Z"
       }
     },
     {
@@ -4656,22 +4600,22 @@
         ]
       },
       "stats": {
-        "views": 62,
+        "views": 68,
         "likes": 0,
         "comments": 0,
-        "updatedAt": "2026-11-28T23:31:28.392Z"
+        "updatedAt": "2026-11-29T23:31:02.284Z"
       },
       "ytThumbnail": "set",
       "instagram": {
         "mediaId": "18136604719774283",
         "permalink": "https://www.instagram.com/reel/DgJJR4xEx4M/",
-        "views": 5062,
-        "reach": 4232,
-        "likes": 60,
+        "views": 5244,
+        "reach": 4385,
+        "likes": 62,
         "comments": 2,
         "shares": 7,
-        "saved": 45,
-        "updatedAt": "2026-11-28T23:31:28.392Z"
+        "saved": 48,
+        "updatedAt": "2026-11-29T23:31:02.285Z"
       }
     },
     {
@@ -4714,22 +4658,22 @@
         ]
       },
       "stats": {
-        "views": 30,
+        "views": 31,
         "likes": 0,
         "comments": 0,
-        "updatedAt": "2026-11-28T23:31:28.392Z"
+        "updatedAt": "2026-11-29T23:31:02.284Z"
       },
       "ytThumbnail": "set",
       "instagram": {
         "mediaId": "18029153378946006",
         "permalink": "https://www.instagram.com/reel/DgLuGeyPMam/",
-        "views": 1710,
-        "reach": 1380,
-        "likes": 19,
+        "views": 1773,
+        "reach": 1434,
+        "likes": 18,
         "comments": 0,
         "shares": 0,
         "saved": 7,
-        "updatedAt": "2026-11-28T23:31:28.392Z"
+        "updatedAt": "2026-11-29T23:31:02.285Z"
       }
     },
     {
@@ -4772,22 +4716,22 @@
         ]
       },
       "stats": {
-        "views": 19,
+        "views": 21,
         "likes": 0,
         "comments": 0,
-        "updatedAt": "2026-11-28T23:31:28.392Z"
+        "updatedAt": "2026-11-29T23:31:02.284Z"
       },
       "ytThumbnail": "set",
       "instagram": {
         "mediaId": "18093293408702175",
         "permalink": "https://www.instagram.com/reel/DgOS4pmyNSd/",
-        "views": 2118,
-        "reach": 1721,
-        "likes": 17,
+        "views": 2202,
+        "reach": 1779,
+        "likes": 16,
         "comments": 0,
         "shares": 1,
-        "saved": 17,
-        "updatedAt": "2026-11-28T23:31:28.392Z"
+        "saved": 18,
+        "updatedAt": "2026-11-29T23:31:02.285Z"
       }
     },
     {
@@ -4830,22 +4774,22 @@
         ]
       },
       "stats": {
-        "views": 186,
+        "views": 187,
         "likes": 0,
         "comments": 0,
-        "updatedAt": "2026-11-28T23:31:28.392Z"
+        "updatedAt": "2026-11-29T23:31:02.284Z"
       },
       "ytThumbnail": "set",
       "instagram": {
         "mediaId": "18660212560042772",
         "permalink": "https://www.instagram.com/reel/DgQ3kRkRlvE/",
-        "views": 796,
-        "reach": 564,
+        "views": 916,
+        "reach": 656,
         "likes": 10,
         "comments": 0,
         "shares": 0,
         "saved": 2,
-        "updatedAt": "2026-11-28T23:31:28.392Z"
+        "updatedAt": "2026-11-29T23:31:02.285Z"
       }
     },
     {
@@ -4888,6 +4832,64 @@
         ]
       },
       "stats": {
+        "views": 137,
+        "likes": 0,
+        "comments": 0,
+        "updatedAt": "2026-11-29T23:31:02.284Z"
+      },
+      "ytThumbnail": "set",
+      "instagram": {
+        "mediaId": "17883630444553410",
+        "permalink": "https://www.instagram.com/reel/DgTccqxJzMp/",
+        "views": 3739,
+        "reach": 3010,
+        "likes": 45,
+        "comments": 0,
+        "shares": 0,
+        "saved": 44,
+        "updatedAt": "2026-11-29T23:31:02.285Z"
+      }
+    },
+    {
+      "videoId": "moghIpXm8h0",
+      "videoUrl": "https://youtube.com/shorts/moghIpXm8h0",
+      "date": "2026-11-30",
+      "title": "【注ぎ方】注ぐ回数を増やすと？ 甘くなり、まとまった味に #Shorts",
+      "titleTemplate": "brew-lesson",
+      "hashtags": [
+        "コーヒーの淹れ方",
+        "ハンドドリップ",
+        "V60",
+        "おうちカフェ",
+        "コーヒーのある暮らし",
+        "抽出",
+        "コーヒー",
+        "Shorts"
+      ],
+      "languages": [],
+      "projects": [
+        "lesson-title",
+        "lesson-why",
+        "lesson-visual",
+        "lesson-effect",
+        "lesson-tips"
+      ],
+      "durationSeconds": 36,
+      "content": {
+        "format": "brew-lesson",
+        "trial": "coffee-trial-2-brew-basics",
+        "fallback": false,
+        "episode": "i04-more-pours",
+        "pillar": "pour",
+        "topic": "甘くなり、まとまった味に",
+        "method": "v60",
+        "scene": "hot",
+        "tipProblems": [
+          "濃すぎる時",
+          "薄い時"
+        ]
+      },
+      "stats": {
         "views": 0,
         "likes": 0,
         "comments": 0,
@@ -4895,7 +4897,7 @@
       },
       "ytThumbnail": "set",
       "instagram": {
-        "mediaId": "17883630444553410",
+        "mediaId": "17930763729450885",
         "permalink": null,
         "views": null,
         "reach": null,
@@ -4908,40 +4910,6 @@
     }
   ],
   "optimizationLog": [
-    {
-      "date": "2026-10-31",
-      "changes": [
-        "Coffee: 0.3x avg views → drop",
-        "コーヒー豆知識: 0.3x avg views → drop",
-        "スペシャルティコーヒー: 0.3x avg views → drop",
-        "カフェ: 0.3x avg views → drop",
-        "珈琲: 0.3x avg views → drop",
-        "CoffeeLovers: 0.3x avg views → drop",
-        "コーヒー好き: 0.3x avg views → drop",
-        "今日の一杯: 0.4x avg views → drop",
-        "コーヒーレシピ: 0.4x avg views → drop",
-        "V60: 1.5x avg views → boost",
-        "自家焙煎: 0.4x avg views → drop",
-        "コーヒー豆: 0.4x avg views → drop",
-        "おうちカフェ: 1.6x avg views → boost",
-        "OpenGroundCoffee: 0.4x avg views → drop",
-        "カリタウェーブ: 1.7x avg views → boost",
-        "フレンチプレス: 2.7x avg views → boost",
-        "クレバードリッパー: 0.7x avg views → drop",
-        "ケメックス: 0.5x avg views → drop",
-        "コーヒーの淹れ方: 2.0x avg views → boost",
-        "ハンドドリップ: 2.0x avg views → boost",
-        "エアロプレス: 1.7x avg views → boost",
-        "コーヒーのある暮らし: 2.0x avg views → boost",
-        "抽出: 2.0x avg views → boost",
-        "ペーパードリップ: 2.4x avg views → boost",
-        "standard: 0 avg views (40 videos)",
-        "recipe: 1 avg views (8 videos)",
-        "brew-lesson: 3 avg views (33 videos)",
-        "Day performance: Tue=3, Sat=2, Thu=2, Sun=1, Mon=1, Wed=1, Fri=1"
-      ],
-      "recommendedTemplate": "brew-lesson"
-    },
     {
       "date": "2026-11-01",
       "changes": [
@@ -5941,6 +5909,41 @@
         "recipe: 1 avg views (8 videos)",
         "brew-lesson: 105 avg views (62 videos)",
         "Day performance: Sun=150, Sat=111, Fri=78, Mon=59, Thu=58, Tue=41, Wed=28"
+      ],
+      "recommendedTemplate": "brew-lesson"
+    },
+    {
+      "date": "2026-11-29",
+      "changes": [
+        "Coffee: 0.0x avg views → drop",
+        "コーヒー豆知識: 0.0x avg views → drop",
+        "スペシャルティコーヒー: 0.0x avg views → drop",
+        "カフェ: 0.0x avg views → drop",
+        "珈琲: 0.0x avg views → drop",
+        "CoffeeLovers: 0.0x avg views → drop",
+        "コーヒー好き: 0.0x avg views → drop",
+        "今日の一杯: 0.0x avg views → drop",
+        "コーヒーレシピ: 0.0x avg views → drop",
+        "V60: 1.5x avg views → boost",
+        "自家焙煎: 0.0x avg views → drop",
+        "コーヒー豆: 0.0x avg views → drop",
+        "OpenGroundCoffee: 0.0x avg views → drop",
+        "カリタウェーブ: 0.5x avg views → drop",
+        "フレンチプレス: 0.1x avg views → drop",
+        "オリガミドリッパー: 3.5x avg views → boost",
+        "クレバードリッパー: 1.4x avg views → boost",
+        "ケメックス: 0.2x avg views → drop",
+        "コーヒーの淹れ方: 1.4x avg views → boost",
+        "ハンドドリップ: 1.4x avg views → boost",
+        "エアロプレス: 0.1x avg views → drop",
+        "コーヒーのある暮らし: 1.4x avg views → boost",
+        "抽出: 1.4x avg views → boost",
+        "ペーパードリップ: 1.7x avg views → boost",
+        "マキネッタ: 1.7x avg views → boost",
+        "standard: 0 avg views (16 videos)",
+        "recipe: 1 avg views (8 videos)",
+        "brew-lesson: 106 avg views (63 videos)",
+        "Day performance: Sun=149, Sat=111, Fri=78, Mon=59, Thu=58, Tue=41, Wed=28"
       ],
       "recommendedTemplate": "brew-lesson"
     }
