@@ -1,55 +1,61 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "format": "brew-lesson",
   "trial": "coffee-trial-2-brew-basics",
   "lesson": {
-    "episode": "i03-dark-roast-temp",
-    "pillar": "temp",
-    "method": "kalita-wave",
+    "episode": "i04-more-pours",
+    "pillar": "pour",
+    "method": "v60",
     "scene": "hot",
-    "word": "深煎り",
-    "ask": "はぬるめ？",
-    "hook": "深煎りは湯温を低めに",
-    "topic": "甘く、まろやかに",
-    "why": "深煎りは苦味の成分が溶けやすい",
-    "core": "深煎りは熱いほど、苦味が強く出る",
+    "word": "注ぐ回数",
+    "ask": "を増やすと？",
+    "hook": "注ぐ回数を増やす",
+    "topic": "甘くなり、まとまった味に",
+    "why": "少しずつ注ぐほど粉全体にお湯が渡る",
+    "core": "こまめに注ぐと、むらが減って甘みが出やすい",
     "motion": {
-      "type": "liquid",
-      "shade": { "from": 80, "to": 65 },
+      "type": "compare",
+      "shade": { "from": 50, "to": 55 },
       "meters": [
-        { "label": "苦味", "from": 80, "to": 50 },
-        { "label": "甘味", "from": 35, "to": 60 }
+        { "label": "甘味", "from": 40, "to": 65 },
+        { "label": "厚み", "from": 35, "to": 60 }
       ]
     },
     "effect": [
-      { "label": "低めにする", "taste": "甘くまろやかに" },
-      { "label": "熱くする", "taste": "焦げた苦味が出る" }
+      { "label": "増やす", "taste": "甘みと厚みが出る" },
+      { "label": "減らす", "taste": "軽く、すっきり" }
     ],
     "tips": [
-      { "problem": "味が薄い時", "fix": "温度を少し上げる" },
-      { "problem": "まだ苦い時", "fix": "挽き目を少し粗くする" }
+      { "problem": "濃すぎる時", "fix": "回数を減らす" },
+      { "problem": "薄い時", "fix": "回数を増やす" }
     ],
     "visual": {
-      "type": "scale",
-      "caption": "低めで甘み、高めで苦味",
-      "label": "湯温",
-      "zones": ["低め", "ふつう", "高め"],
-      "from": 60,
-      "to": 25
+      "type": "compare",
+      "caption": "こまめに注ぐと甘くなる",
+      "left": {
+        "label": "まとめて",
+        "result": "軽くすっきり",
+        "strength": 2
+      },
+      "right": {
+        "label": "こまめに",
+        "result": "甘みと厚み",
+        "strength": 4
+      },
+      "pick": "right"
     },
     "narration": {
-      "title": "深煎りを低めの温度で淹れると、どうなる？甘く、まろやかになります。",
-      "why": "深煎りは苦味の成分がよく溶けるからです。",
-      "visual": "低めで甘みが残り、高めで苦味が立ちます。",
-      "effect": "低めにすると、甘くまろやか。熱くすると、焦げた苦味が出ます。",
-      "tips": "薄ければ、温度を少し上げる。まだ苦ければ、挽き目も粗くします。"
+      "title": "注ぐ回数を増やすと、どうなる？甘みが出やすく、味がまとまります。",
+      "why": "少しずつ注ぐほど、粉全体にお湯が行き渡りやすいからです。",
+      "visual": "まとめて注ぐと軽く、こまめに注ぐと甘く厚みが出ます。",
+      "effect": "増やすと、甘みと厚みが出ます。減らすと、軽くすっきり。",
+      "tips": "濃ければ、回数を減らす。薄ければ、回数を増やす。"
     },
     "sources": [
-      "https://sca.coffee/sca-news/25/issue-15/how-hot-is-hot-enough-brew-temperature-sensory-profile-and-consumer-acceptance-of-brewed-coffee-5dj5b",
-      "https://perfectdailygrind.com/2019/10/how-to-adjust-your-brewing-recipe-for-coffee-roast-level/",
-      "https://perfectdailygrind.com/2026/03/temperature-filter-coffee-changes-flavour-aroma/",
-      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9407127",
-      "https://perfectdailygrind.com/2020/05/over-extraction-under-extraction-coffee-brewing/"
+      "https://perfectdailygrind.com/2017/11/brew-guide-how-does-pulse-pouring-affect-extraction/",
+      "https://en.philocoffea.com/en-th/blogs/blog/coffee-brewing-method",
+      "https://caffeineletter.com/p/dissecting-a-versatile-pour-over-recipe/",
+      "https://instacuppastore.com/blogs/main-page/pulse-pour-vs-continuous-pour-over-technique-wins"
     ]
   }
 }
