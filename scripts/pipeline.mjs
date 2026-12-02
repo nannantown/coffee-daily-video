@@ -239,7 +239,7 @@ function main() {
     // Step 7: Record upload for analytics tracking (and the series' aired record)
     if (snsEnabled) {
       console.log(`\n=== Step 7: Record Upload ===`);
-      runSafe("node scripts/record-upload.mjs", "record-upload");
+      runSafe(`node scripts/record-upload.mjs --date=${dateStr.slice(0, 4)}-${dateStr.slice(4, 6)}-${dateStr.slice(6, 8)}`, "record-upload");
     }
   }
 

@@ -59,8 +59,13 @@ function main() {
   }
 
   // Build video entry
+  // --date=YYYY-MM-DD = the day pipeline.mjs rendered: a run that crosses midnight must not
+  // record tomorrow (posted-guard.mjs would then skip tomorrow's post).
   const today = new Date();
-  const dateStr = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, "0")}-${String(today.getDate()).padStart(2, "0")}`;
+  const dateArg = (process.argv.find((a) => a.startsWith("--date=")) || "").slice("--date=".length);
+  const dateStr = /^\d{4}-\d{2}-\d{2}$/.test(dateArg)
+    ? dateArg
+    : `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, "0")}-${String(today.getDate()).padStart(2, "0")}`;
 
   const entry = {
     videoId: uploadResult.videoId,
