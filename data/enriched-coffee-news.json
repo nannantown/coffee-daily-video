@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "format": "brew-lesson",
   "trial": "coffee-trial-2-brew-basics",
   "lesson": {
-    "episode": "i06-bloom-water",
-    "pillar": "pour",
-    "method": "kalita-wave",
+    "episode": "i07-bloom-time",
+    "pillar": "time",
+    "method": "origami",
     "scene": "hot",
-    "word": "蒸らし湯",
-    "ask": "を多めに？",
-    "hook": "蒸らしの湯を多めにする",
-    "topic": "ムラが減り甘く感じる",
-    "why": "少ないと粉全体が湿らず、ムラが出る",
-    "core": "粉全体が湿ると、ムラなく溶ける",
+    "word": "蒸らし時間",
+    "ask": "を延ばすと？",
+    "hook": "蒸らしを長めにとる",
+    "topic": "甘く澄んだ味に",
+    "why": "ガスが抜けて膨らみ、湯がしみ込む",
+    "core": "ガスが抜けて膨らみ、湯がしみて甘く澄む",
     "premise": {
       "term": "蒸らし",
       "say": "注ぎ始めに少しの湯で粉を湿らせる一手",
@@ -27,39 +27,46 @@
     },
     "motion": {
       "type": "dissolve",
-      "shade": { "from": 45, "to": 60 },
+      "shade": { "from": 40, "to": 65 },
       "meters": [
-        { "label": "ムラ", "from": 70, "to": 25 },
-        { "label": "甘味", "from": 40, "to": 60 }
+        { "label": "甘味", "from": 30, "to": 65 },
+        { "label": "澄み", "from": 30, "to": 65 }
       ]
     },
     "effect": [
-      { "label": "多めにする", "taste": "むらなく甘く感じる" },
-      { "label": "少なくする", "taste": "甘みが揃わない" }
+      { "label": "長めにとる", "taste": "甘く澄んだ味に" },
+      { "label": "短くする", "taste": "酸味と薄さが出る" }
     ],
     "tips": [
-      { "problem": "乾いた粉が残る", "fix": "湯を増やして注ぐ" },
-      { "problem": "湯がすぐ落ちる", "fix": "湯の量を少し減らす" }
+      { "problem": "酸っぱい時", "fix": "蒸らしを少し長めに" },
+      { "problem": "膨らまない時", "fix": "挽きたての粉を使う" }
     ],
     "visual": {
-      "type": "scale",
-      "caption": "粉全体が湿る量にする",
-      "label": "蒸らし湯",
-      "zones": ["少ない", "ちょうど", "多い"],
-      "from": 20,
-      "to": 50
+      "type": "graph",
+      "caption": "長めほど甘く澄みやすい",
+      "xLabel": "蒸らし",
+      "yLabel": "甘さ",
+      "points": [
+        { "label": "短め", "value": 2 },
+        { "label": "ふつう", "value": 3 },
+        { "label": "長め", "value": 4 }
+      ],
+      "mark": 2,
+      "zones": ["酸っぱい", "ちょうど", "甘く澄む"]
     },
     "narration": {
-      "title": "蒸らしの湯を多めにすると、どうなる？",
-      "why": "少ないと、粉の湿らない所が残るからです。",
-      "visual": "粉全体が湿る量にすると、ムラがぐっと減ります。",
-      "effect": "多めにすると、むらなく甘く。少ないと、甘みが揃いません。",
-      "tips": "乾いた粉には湯を増やし、湯がすぐ落ちるなら少し減らします。"
+      "title": "蒸らしを長めにとると、どうなるでしょうか？",
+      "why": "焙煎で残ったガスが抜けて膨らむと、湯が粉にしみ込みます。",
+      "visual": "短めは酸っぱく、長めほど甘く澄みやすくなります。",
+      "effect": "長めにとると、甘く澄む。短くすると、酸味や薄さが出ます。",
+      "tips": "酸っぱい時は、蒸らしを少し長めに。膨らまない時は、挽きたての粉を使いましょう。"
     },
     "sources": [
       "https://methodicalcoffee.com/blogs/coffee-culture/coffee-bloom-explained",
-      "https://ratiocoffee.com/blogs/coffee-guides/the-one-coffee-brewing-step-that-shouldn-t-be-rushed",
-      "https://www.seattlecoffeegear.com/blogs/learning-center/what-is-coffee-bloom"
+      "https://www.peets.com/blogs/peets/what-do-we-mean-when-we-say-coffee-blooms",
+      "https://www.seattlecoffeegear.com/blogs/learning-center/what-is-coffee-bloom",
+      "https://www.breville.com/us/en/blog/coffee-and-espresso/bloom-time-coffee.html",
+      "https://drinktrade.com/blog/education/what-is-coffee-blooming"
     ]
   }
 }
