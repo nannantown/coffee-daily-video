@@ -1,4 +1,5 @@
 import test from "node:test";
+import { mockReleaseCli } from "./test-support/mock-release.mjs";
 import assert from "node:assert/strict";
 import { execFileSync, spawnSync } from "node:child_process";
 import { mkdtempSync, mkdirSync, rmSync, writeFileSync, readFileSync, symlinkSync, cpSync, existsSync } from "node:fs";
@@ -12,7 +13,7 @@ const hasFfmpeg = spawnSync("ffmpeg", ["-version"]).status === 0;
 const noFfmpeg = hasFfmpeg ? false : "ffmpeg is not installed";
 
 // ---- per-repo wiring -------------------------------------------------------
-const SCRIPTS = ["upload-youtube.mjs", "ig-cover.mjs"];
+const SCRIPTS = ["upload-youtube.mjs", "ig-cover.mjs", "posting-receipts.mjs"];
 // a card-format day: Instagram (and so YouTube) takes the cover at 1500 ms
 const CAPTIONS = { format: "cards", youtube: { title: "t", description: "d", tags: [], categoryId: "26" } };
 const ENV = {};
@@ -117,7 +118,8 @@ function runUpload(t, thumbnailReply) {
   for (const dir of ["scripts", "output"]) mkdirSync(join(root, dir));
   symlinkSync(join(here, "..", "node_modules"), join(root, "node_modules"));
   for (const name of SCRIPTS) cpSync(join(here, name), join(root, "scripts", name));
-  const video = join(root, "output", "day.mp4");
+  const releaseEnv = mockReleaseCli(root);
+  const video = join(root, "output", "coffee-20261202.mp4");
   twoColourVideo(video);
   writeFileSync(join(root, "output", "captions.json"), JSON.stringify(CAPTIONS));
   const preloader = join(root, "mock-youtube.mjs");
@@ -142,7 +144,7 @@ function runUpload(t, thumbnailReply) {
   `);
   const run = spawnSync(process.execPath, ["--import", preloader, "scripts/upload-youtube.mjs", `--video=${video}`], {
     cwd: root, encoding: "utf8",
-    env: { ...process.env, ...ENV, YOUTUBE_CLIENT_ID: "mock", YOUTUBE_CLIENT_SECRET: "mock", YOUTUBE_REFRESH_TOKEN: "mock", MOCK_THUMBNAIL: thumbnailReply },
+    env: { ...process.env, ...ENV, ...releaseEnv, YOUTUBE_CLIENT_ID: "mock", YOUTUBE_CLIENT_SECRET: "mock", YOUTUBE_REFRESH_TOKEN: "mock", MOCK_THUMBNAIL: thumbnailReply },
   });
   const read = (name) => JSON.parse(readFileSync(join(root, "output", name), "utf8"));
   return { run, result: read("upload-result.json"), sent: read("sent.json"), colour: colourOf(join(root, "output", "sent.jpg")) };

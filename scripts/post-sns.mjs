@@ -14,6 +14,7 @@
  *   GITHUB_REPOSITORY (automatically available in GitHub Actions)
  */
 
+import { clearLocalResults, receiptStore, restoreResults, assertKnownOrUnattempted, withReceipts } from "./posting-receipts.mjs";
 import { execSync } from "child_process";
 import { copyFileSync, existsSync, readFileSync } from "fs";
 import { join, dirname, basename } from "path";
@@ -179,7 +180,13 @@ async function main() {
 
   // Never post the same day twice (scripts/posted-guard.mjs): the live record decides per platform.
   const day = videoDate(videoPath);
-  const plan = postPlan(postedOn(liveHistory(rootDir), day));
+  clearLocalResults(rootDir);
+  const history = liveHistory(rootDir);
+  const receipts = receiptStore(rootDir, day).read();
+  const known = withReceipts(postedOn(history, day), receipts);
+  restoreResults(rootDir, receipts);
+  assertKnownOrUnattempted(receipts, day, known);
+  const plan = postPlan(known);
   if (plan.why) console.log(`::notice title=Already posted::${day}: ${plan.why}`);
   if (!plan.youtube && !plan.instagram) return;
 
