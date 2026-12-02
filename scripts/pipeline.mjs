@@ -226,8 +226,7 @@ function main() {
   // Step 7 runs even when Step 6 fails part-way: a YouTube post followed by an
   // Instagram error still aired today's episode, and an unrecorded episode would
   // air again tomorrow (the series picks the episode after the last recorded one).
-  // ponytail: record-upload still needs the YouTube videoId, so an IG-only day
-  // is not recorded and repeats — record IG-only posts if that ever happens often.
+  // Either platform's result records the day, including an Instagram-only success.
   try {
     if (snsEnabled) {
       console.log(`\n=== Step 6: Post to SNS ===`);

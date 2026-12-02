@@ -61,8 +61,7 @@ async function createGitHubRelease(videoPath, coverPath) {
     return null;
   }
 
-  const today = new Date();
-  const dateStr = `${today.getFullYear()}${String(today.getMonth() + 1).padStart(2, "0")}${String(today.getDate()).padStart(2, "0")}`;
+  const dateStr = videoDate(videoPath).replaceAll("-", "");
   const tag = `v${dateStr}`;
   const title = `Coffee Daily ${dateStr}`;
   const videoFileName = basename(videoPath);

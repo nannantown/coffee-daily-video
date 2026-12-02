@@ -25,10 +25,6 @@ function readJSON(path) {
 function main() {
   // Read upload result
   const uploadResult = readJSON(join(outputDir, "upload-result.json"));
-  if (!uploadResult || !uploadResult.videoId) {
-    console.log("record-upload: no upload-result.json found, skipping.");
-    return;
-  }
 
   // Read trending data for project info
   const trendingData = readJSON(join(outputDir, "trending-data.json"));
@@ -49,6 +45,11 @@ function main() {
     console.error(`record-upload: unreadable instagram-result.json (${err.message}), instagram: null`);
   }
 
+  if (!uploadResult?.videoId && !igResult?.mediaId) {
+    console.log("record-upload: neither YouTube nor Instagram produced a result, skipping.");
+    return;
+  }
+
   // Calculate total duration
   let durationSeconds = 0;
   if (audioDurations) {
@@ -67,25 +68,28 @@ function main() {
     ? dateArg
     : `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, "0")}-${String(today.getDate()).padStart(2, "0")}`;
 
+  const history = readJSON(historyPath) || { schemaVersion: 1, videos: [], optimizationLog: [] };
+  const existing = history.videos.find((v) => v.date === dateStr);
   const entry = {
-    videoId: uploadResult.videoId,
-    videoUrl: uploadResult.videoUrl,
+    ...existing,
+    videoId: uploadResult?.videoId || existing?.videoId || null,
+    videoUrl: uploadResult?.videoUrl || existing?.videoUrl || null,
     date: dateStr,
-    title: captions?.youtube?.title || "",
-    titleTemplate: captions?.youtube?.titleTemplate || "standard",
-    hashtags: captions?.youtube?.tags || [],
+    title: captions?.youtube?.title || existing?.title || "",
+    titleTemplate: captions?.youtube?.titleTemplate || existing?.titleTemplate || "standard",
+    hashtags: captions?.youtube?.tags || existing?.hashtags || [],
     languages: trendingData?.projects
       ? [...new Set(trendingData.projects.map((p) => p.language).filter(Boolean))]
-      : [],
+      : existing?.languages || [],
     projects: trendingData?.projects
       ? trendingData.projects.map((p) => p.fullName)
-      : [],
-    durationSeconds: Math.round(durationSeconds),
+      : existing?.projects || [],
+    durationSeconds: Math.round(durationSeconds) || existing?.durationSeconds || 0,
     // 「今日の抽出メモ」summary (format, trial, fallback, pillar, topic, method,
     // scene, tipProblems) — scripts/pdca-summary.mjs groups IG saves by these.
     // null = a post from before the card formats existed.
-    content: contentRecord(trendingData),
-    stats: {
+    content: contentRecord(trendingData) || existing?.content || null,
+    stats: existing?.stats || {
       views: 0,
       likes: 0,
       comments: 0,
@@ -106,17 +110,12 @@ function main() {
           shares: null,
           saved: null,
           updatedAt: null,
+          ...(existing?.instagram?.mediaId === igResult.mediaId ? existing.instagram : {}),
         }
-      : null,
+      : existing?.instagram || null,
   };
 
-  // Load or initialize history
-  let history = readJSON(historyPath);
-  if (!history) {
-    history = { schemaVersion: 1, videos: [], optimizationLog: [] };
-  }
-
-  // Avoid duplicates (same date)
+  // A partial success fills the same day's entry without erasing the other platform.
   history.videos = history.videos.filter((v) => v.date !== dateStr);
 
   // Append
