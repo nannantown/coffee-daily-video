@@ -1,65 +1,83 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-04",
   "format": "brew-lesson",
   "trial": "coffee-trial-2-brew-basics",
   "lesson": {
-    "episode": "i06-bloom-water",
-    "pillar": "pour",
+    "episode": "i08-cone-flat",
+    "pillar": "gear",
     "method": "kalita-wave",
     "scene": "hot",
-    "word": "蒸らし湯",
-    "ask": "を多めに？",
-    "hook": "蒸らしの湯を多めにする",
-    "topic": "ムラが減り甘く感じる",
-    "why": "少ないと粉全体が湿らず、ムラが出る",
-    "core": "粉全体が湿ると、ムラなく溶ける",
-    "premise": {
-      "term": "蒸らし",
-      "say": "注ぎ始めに少しの湯で粉を湿らせる一手",
-      "visual": {
-        "type": "flow",
-        "caption": "最初に少しの湯で湿らせる",
-        "brewers": [
-          { "shape": "cone", "label": "蒸らし", "note": "粉全体を湿らせる" }
-        ]
-      },
-      "ref": "b08-bloom"
-    },
+    "word": "平底",
+    "ask": "に替えると？",
+    "hook": "円すいを平底に替える",
+    "topic": "甘さがそろって、まろやか",
+    "why": "ドリッパーの底が平らで湯だまりが広がる",
+    "core": "平底は湯だまりが広がり、甘さがそろう",
     "motion": {
-      "type": "dissolve",
-      "shade": { "from": 45, "to": 60 },
+      "type": "compare",
+      "shade": {
+        "from": 45,
+        "to": 60
+      },
       "meters": [
-        { "label": "ムラ", "from": 70, "to": 25 },
-        { "label": "甘味", "from": 40, "to": 60 }
+        {
+          "label": "甘味",
+          "from": 40,
+          "to": 65
+        },
+        {
+          "label": "ムラ",
+          "from": 60,
+          "to": 25
+        }
       ]
     },
     "effect": [
-      { "label": "多めにする", "taste": "むらなく甘く感じる" },
-      { "label": "少なくする", "taste": "甘みが揃わない" }
+      {
+        "label": "平底にする",
+        "taste": "甘さが広がり、まろやか"
+      },
+      {
+        "label": "円すいにする",
+        "taste": "酸が立ち、クリアに"
+      }
     ],
     "tips": [
-      { "problem": "乾いた粉が残る", "fix": "湯を増やして注ぐ" },
-      { "problem": "湯がすぐ落ちる", "fix": "湯の量を少し減らす" }
+      {
+        "problem": "平底で落ちが遅い時",
+        "fix": "挽き目を少し粗くする"
+      },
+      {
+        "problem": "平底で薄い時",
+        "fix": "ゆっくり注ぐ"
+      }
     ],
     "visual": {
-      "type": "scale",
-      "caption": "粉全体が湿る量にする",
-      "label": "蒸らし湯",
-      "zones": ["少ない", "ちょうど", "多い"],
-      "from": 20,
-      "to": 50
+      "type": "flow",
+      "caption": "底の形で湯の通り方が変わる",
+      "brewers": [
+        {
+          "shape": "cone",
+          "label": "円すい",
+          "note": "中心に湯が集まる"
+        },
+        {
+          "shape": "flat",
+          "label": "平底",
+          "note": "全体に均一に落ちる"
+        }
+      ]
     },
     "narration": {
-      "title": "蒸らしの湯を多めにすると、どうなる？",
-      "why": "少ないと、粉の湿らない所が残るからです。",
-      "visual": "粉全体が湿る量にすると、ムラがぐっと減ります。",
-      "effect": "多めにすると、むらなく甘く。少ないと、甘みが揃いません。",
-      "tips": "乾いた粉には湯を増やし、湯がすぐ落ちるなら少し減らします。"
+      "title": "円すいを平底に替えると、どうなる？甘さがそろい、まろやかになりやすいです。",
+      "why": "底が平らだと湯だまりが広がり、粉を均一に浸すので、甘さがそろいやすくなります。",
+      "visual": "円すいは中心に集まり、平底は全体に均一に落ちます。",
+      "effect": "平底にすると、甘さが広がってまろやか。円すいに戻すと、酸が立ってクリアになりやすいです。",
+      "tips": "平底で落ちが遅ければ、挽き目を少し粗く。薄ければ、ゆっくり注ぎます。"
     },
     "sources": [
-      "https://methodicalcoffee.com/blogs/coffee-culture/coffee-bloom-explained",
-      "https://ratiocoffee.com/blogs/coffee-guides/the-one-coffee-brewing-step-that-shouldn-t-be-rushed",
-      "https://www.seattlecoffeegear.com/blogs/learning-center/what-is-coffee-bloom"
+      "https://sca.coffee/sca-news/25-magazine/issue-8/english/flat-vs-cone-basket-shape-is-as-important-as-grind-size-in-drip-brew-coffee-25-magazine-issue-8",
+      "https://perfectdailygrind.com/2021/11/which-filter-coffee-brewing-method-is-best-for-you-six-years-on/"
     ]
   }
 }
