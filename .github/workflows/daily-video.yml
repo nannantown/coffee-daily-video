@@ -80,11 +80,33 @@ jobs:
     # Runs when the gate was skipped (not a schedule run) or said go; a failed gate posts nothing.
     if: ${{ !cancelled() && (needs.backup-gate.result == 'skipped' || needs.backup-gate.outputs.skip == 'false') }}
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    # Five-minute engine startup overlaps apt/npm; narration retries share four minutes.
+    # Allow the cold-cache setup without reducing the existing render/post time.
+    timeout-minutes: 20
+    env:
+      AIVIS_VERSION: cpu-1.3.0
+      AIVIS_MORIOKI_UUID: baaae3c0-7b22-4605-8ba5-80c959b41a48
+      TTS_VOICE: morioki
 
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
+      # Same pinned engine and bounded startup used by AI Trend Daily.
+      - name: Restore AivisSpeech models cache
+        id: aivis-cache
+        timeout-minutes: 3
+        continue-on-error: true
+        uses: actions/cache/restore@v5
+        with:
+          path: |
+            ~/aivis-data/Models
+            ~/aivis-data/BertModelCaches
+          key: aivis-${{ env.AIVIS_VERSION }}-${{ env.AIVIS_MORIOKI_UUID }}
+
+      - name: Start AivisSpeech Engine (background)
+        timeout-minutes: 1
+        run: node scripts/aivis-engine.mjs start
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -164,6 +186,11 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Wait for AivisSpeech Engine (morioki)
+        id: aivis-wait
+        timeout-minutes: 5
+        run: node scripts/aivis-engine.mjs wait
+
       - name: Decide mode
         id: mode
         env:
@@ -187,6 +214,7 @@ jobs:
         run: node scripts/pipeline.mjs ${{ steps.mode.outputs.args }}
         env:
           TZ: Asia/Tokyo
+          AIVIS_READY: ${{ steps.aivis-wait.outcome }}
           DRY_RUN: ${{ steps.mode.outputs.dry_run }}
           SNS_POST_ENABLED: ${{ steps.mode.outputs.dry_run != 'true' && secrets.SNS_POST_ENABLED || 'false' }}
           # YouTube
@@ -209,7 +237,7 @@ jobs:
       - name: Commit performance history
         # always(): a post that failed part-way still recorded what aired (pipeline Step 7),
         # and the series needs that record to move on to the next episode tomorrow.
-        if: always() && steps.mode.outputs.dry_run != 'true'
+        if: always() && steps.mode.outcome == 'success' && steps.mode.outputs.dry_run != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -258,3 +286,24 @@ jobs:
             output/trending-data.json
             output/previews/*.png
           retention-days: 30
+
+      - name: Check AivisSpeech models for the cache
+        id: aivis-final
+        if: always() && steps.aivis-wait.outcome == 'success' && steps.aivis-cache.outputs.cache-hit != 'true'
+        timeout-minutes: 1
+        continue-on-error: true
+        run: |
+          curl -sf -m 10 localhost:10101/speakers | jq -e 'any(.[]; .name == "morioki")' >/dev/null
+          sudo chmod -R a+rX ~/aivis-data
+          echo "ok=true" >> "$GITHUB_OUTPUT"
+
+      - name: Save AivisSpeech models cache
+        if: always() && steps.aivis-final.outputs.ok == 'true'
+        timeout-minutes: 3
+        continue-on-error: true
+        uses: actions/cache/save@v5
+        with:
+          path: |
+            ~/aivis-data/Models
+            ~/aivis-data/BertModelCaches
+          key: aivis-${{ env.AIVIS_VERSION }}-${{ env.AIVIS_MORIOKI_UUID }}
