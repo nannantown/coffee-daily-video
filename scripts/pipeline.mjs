@@ -132,6 +132,8 @@ function main() {
 
   // Step 3: Generate TTS audio + BGM
   console.log("\n=== Step 3: Generate Audio ===");
+  // One budget for the first pass AND every existing faster/short-template retry.
+  process.env.MORIOKI_DEADLINE_MS = String(Date.now() + 4 * 60_000);
   run("node scripts/generate-audio.mjs --data=output/trending-data.json");
   run("node scripts/generate-bgm.mjs");
 
