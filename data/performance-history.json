@@ -2,63 +2,6 @@
   "schemaVersion": 1,
   "videos": [
     {
-      "videoId": "CCwFYZV_l8Y",
-      "videoUrl": "https://youtube.com/shorts/CCwFYZV_l8Y",
-      "date": "2026-09-04",
-      "title": "【コーヒー豆知識】ICEアラビカ認証在庫が1999年以来の26年ぶり低水準・9/2先物+5.9%急騰、でもRabobankは年末3割安予測で市場は綱引き相場｜2026/09/04 #Shorts",
-      "titleTemplate": "standard",
-      "hashtags": [
-        "コーヒー",
-        "Coffee",
-        "コーヒー豆知識",
-        "スペシャルティコーヒー",
-        "カフェ",
-        "珈琲",
-        "CoffeeLovers",
-        "コーヒー好き",
-        "Shorts"
-      ],
-      "languages": [],
-      "projects": [
-        "精製方法",
-        "精製方法",
-        "精製方法"
-      ],
-      "durationSeconds": 53,
-      "discovery": {
-        "method": "market-data",
-        "description": "9/2 のアラビカ先物急騰 (12月限 +5.89%) と ICE 認証在庫が 1999 年以来の 26 年ぶり低水準に沈む足元強気材料を、Reuters/PDG 8/28 recap と barchart / cocoaintel の 9 月序盤市況で確認。同時に Marex 75.9M / Sucafina 75.4M / StoneX 75.3M・USDA 71.9M と 2026/27 ブラジル記録的豊作予想が並び、Rabobank は年末までに $2.50-3.00 (現水準比 -3 割) を予想。単発の値動き報道 (8/20 6.5ヶ月ぶり高値 0v・8/26 341.65¢ 0v) が連続 0v で終わった反省を踏まえ、market-data の subtype として『短期強気 vs 長期弱気の綱引き構造』テンプレを新規投入。直近 2 日 (9/3 news-en, 9/2 official-src) と method 連続違反なし、market-data は 8/26 以来 9 日空き。Pillar ①市況 14d 過少寄りへ寄与、③業界 36% 過多の分散も兼ねる。",
-        "sources": [
-          "https://perfectdailygrind.com/2026/08/coffee-news-recap-28-august-2026/",
-          "https://www.cocoaintel.com/coffee-futures-advance-as-technical-buying-returns-and-supply-concerns-persist/",
-          "https://cropgpt.ai/global-coffee-ice-certified-stock-depletion-and-brazilian-harvest-delays",
-          "https://www.comunicaffe.com/coffee-futures-set-to-fall-by-a-third-by-the-end-of-2026-say-analysts/",
-          "https://www.fas.usda.gov/data/gain-report/2026/06/Coffee%20Annual_Brasilia_Brazil_BR2026-0025.pdf",
-          "https://www.stonex.com/en-us/insights/brazil-harvest-pressures-coffee-market-as-arabica-futures-fall-to-19-month-lows/",
-          "https://www.barchart.com/story/news/3956273/arabica-coffee-settles-higher-on-supply-concerns"
-        ],
-        "query": "arabica coffee futures September 2 3 2026 ICE certified stocks 26 year low Brazil harvest Rabobank forecast fall by third year end",
-        "freshness_hours": 48
-      },
-      "stats": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "updatedAt": "2026-09-18T01:21:30.537Z"
-      },
-      "instagram": {
-        "mediaId": "17908903419531656",
-        "permalink": "https://www.instagram.com/reel/Dc2LI8djvBs/",
-        "views": 2,
-        "reach": 2,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0,
-        "updatedAt": "2026-09-18T01:21:30.538Z"
-      }
-    },
-    {
       "videoId": "HMEYpS-LZWA",
       "videoUrl": "https://youtube.com/shorts/HMEYpS-LZWA",
       "date": "2026-09-05",
