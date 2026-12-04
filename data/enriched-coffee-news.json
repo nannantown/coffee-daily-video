@@ -1,83 +1,71 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "format": "brew-lesson",
   "trial": "coffee-trial-2-brew-basics",
   "lesson": {
-    "episode": "i08-cone-flat",
-    "pillar": "gear",
-    "method": "kalita-wave",
+    "episode": "i09-press-time",
+    "pillar": "time",
+    "method": "french-press",
     "scene": "hot",
-    "word": "平底",
-    "ask": "に替えると？",
-    "hook": "円すいを平底に替える",
-    "topic": "甘さがそろって、まろやか",
-    "why": "ドリッパーの底が平らで湯だまりが広がる",
-    "core": "平底は湯だまりが広がり、甘さがそろう",
+    "word": "浸す時間",
+    "ask": "を延ばすと？",
+    "hook": "浸す時間を長くする",
+    "topic": "コクが増して重くなる",
+    "why": "長く浸すほど、味の成分が多く溶け出す",
+    "core": "長く浸すほど、コクが増して重くなる",
     "motion": {
-      "type": "compare",
-      "shade": {
-        "from": 45,
-        "to": 60
-      },
+      "type": "liquid",
+      "shade": { "from": 50, "to": 75 },
       "meters": [
-        {
-          "label": "甘味",
-          "from": 40,
-          "to": 65
-        },
-        {
-          "label": "ムラ",
-          "from": 60,
-          "to": 25
-        }
+        { "label": "コク", "from": 40, "to": 75 },
+        { "label": "重さ", "from": 35, "to": 65 }
       ]
     },
     "effect": [
-      {
-        "label": "平底にする",
-        "taste": "甘さが広がり、まろやか"
-      },
-      {
-        "label": "円すいにする",
-        "taste": "酸が立ち、クリアに"
-      }
+      { "label": "長くする", "taste": "コクが増し、重くなる" },
+      { "label": "短くする", "taste": "軽く、すっきり" }
     ],
     "tips": [
-      {
-        "problem": "平底で落ちが遅い時",
-        "fix": "挽き目を少し粗くする"
-      },
-      {
-        "problem": "平底で薄い時",
-        "fix": "ゆっくり注ぐ"
-      }
+      { "problem": "重すぎる時", "fix": "プレスを早めに下げる" },
+      { "problem": "粉っぽい時", "fix": "プレスで底を残す" }
     ],
     "visual": {
-      "type": "flow",
-      "caption": "底の形で湯の通り方が変わる",
-      "brewers": [
-        {
-          "shape": "cone",
-          "label": "円すい",
-          "note": "中心に湯が集まる"
-        },
-        {
-          "shape": "flat",
-          "label": "平底",
-          "note": "全体に均一に落ちる"
-        }
-      ]
+      "type": "graph",
+      "caption": "浸すほどコクが増し重くなる",
+      "xLabel": "浸す時間",
+      "yLabel": "味の濃さ",
+      "points": [
+        { "label": "短い", "value": 2 },
+        { "label": "長い", "value": 4 },
+        { "label": "長すぎ", "value": 5 }
+      ],
+      "mark": 1,
+      "zones": ["軽い", "ちょうど", "苦い"]
+    },
+    "premise": {
+      "term": "浸漬式と透過式",
+      "say": "粉をお湯に浸すか、上から注いで通すか",
+      "visual": {
+        "type": "flow",
+        "caption": "フレンチプレスは浸漬式",
+        "brewers": [
+          { "shape": "immersion", "label": "浸漬式", "note": "浸して待つ" },
+          { "shape": "cone", "label": "透過式", "note": "注ぎ続けて通す" }
+        ]
+      }
     },
     "narration": {
-      "title": "円すいを平底に替えると、どうなる？甘さがそろい、まろやかになりやすいです。",
-      "why": "底が平らだと湯だまりが広がり、粉を均一に浸すので、甘さがそろいやすくなります。",
-      "visual": "円すいは中心に集まり、平底は全体に均一に落ちます。",
-      "effect": "平底にすると、甘さが広がってまろやか。円すいに戻すと、酸が立ってクリアになりやすいです。",
-      "tips": "平底で落ちが遅ければ、挽き目を少し粗く。薄ければ、ゆっくり注ぎます。"
+      "premise": "まず前提。淹れ方は大きく2つ。粉をお湯に浸して待つ浸漬式と、ドリッパーに注ぎ続けて通す透過式。フレンチプレスは浸漬式です。",
+      "title": "浸す時間を延ばすと？コクが増して、重くなります。",
+      "why": "長く浸すほど、味の成分が多く溶け出すからです。",
+      "visual": "短いと軽く、ちょうどでコク。長すぎると重く苦くなります。",
+      "effect": "長くすると、コクが増し重くなる。短くすると、軽くすっきり。",
+      "tips": "重ければプレスを早めに下げる。粉っぽければプレスで底を残します。"
     },
     "sources": [
-      "https://sca.coffee/sca-news/25-magazine/issue-8/english/flat-vs-cone-basket-shape-is-as-important-as-grind-size-in-drip-brew-coffee-25-magazine-issue-8",
-      "https://perfectdailygrind.com/2021/11/which-filter-coffee-brewing-method-is-best-for-you-six-years-on/"
+      "https://www.drinktrade.com/blogs/how-to/french-press-coffee-brewing-guide",
+      "https://prima-coffee.com/learn/article/blog/understanding-your-french-press/understanding-french-press",
+      "https://www.americastestkitchen.com/how-tos/6700-how-to-make-better-french-press-coffee"
     ]
   }
 }
