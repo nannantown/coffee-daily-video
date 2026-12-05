@@ -1,53 +1,48 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "format": "brew-lesson",
   "trial": "coffee-trial-2-brew-basics",
   "lesson": {
-    "episode": "i09-press-time",
-    "pillar": "time",
-    "method": "french-press",
+    "episode": "i10-clever",
+    "pillar": "gear",
+    "method": "clever",
     "scene": "hot",
-    "word": "浸す時間",
-    "ask": "を延ばすと？",
-    "hook": "浸す時間を長くする",
-    "topic": "コクが増して重くなる",
-    "why": "長く浸すほど、味の成分が多く溶け出す",
-    "core": "長く浸すほど、コクが増して重くなる",
+    "word": "クレバー",
+    "ask": "で待つと？",
+    "hook": "しっかり待ってから落とす",
+    "topic": "甘みが後から出てくる",
+    "why": "酸は溶けやすく、甘みは少し遅れる",
+    "core": "待つほど、酸の後に甘みが溶け出す",
     "motion": {
       "type": "liquid",
-      "shade": { "from": 50, "to": 75 },
+      "shade": { "from": 40, "to": 65 },
       "meters": [
-        { "label": "コク", "from": 40, "to": 75 },
-        { "label": "重さ", "from": 35, "to": 65 }
+        { "label": "酸味", "from": 65, "to": 45 },
+        { "label": "甘味", "from": 30, "to": 65 }
       ]
     },
     "effect": [
-      { "label": "長くする", "taste": "コクが増し、重くなる" },
-      { "label": "短くする", "taste": "軽く、すっきり" }
+      { "label": "待つ", "taste": "甘くて、まろやか" },
+      { "label": "すぐ落とす", "taste": "酸が立ち、すっきり" }
     ],
     "tips": [
-      { "problem": "重すぎる時", "fix": "プレスを早めに下げる" },
-      { "problem": "粉っぽい時", "fix": "プレスで底を残す" }
+      { "problem": "苦くて重い時", "fix": "待つ時間を短くする" },
+      { "problem": "酸っぱい時", "fix": "もう少し長く待つ" }
     ],
     "visual": {
-      "type": "graph",
-      "caption": "浸すほどコクが増し重くなる",
-      "xLabel": "浸す時間",
-      "yLabel": "味の濃さ",
-      "points": [
-        { "label": "短い", "value": 2 },
-        { "label": "長い", "value": 4 },
-        { "label": "長すぎ", "value": 5 }
-      ],
-      "mark": 1,
-      "zones": ["軽い", "ちょうど", "苦い"]
+      "type": "flow",
+      "caption": "待ってから一気に落とす",
+      "brewers": [
+        { "shape": "immersion", "label": "浸して待つ", "note": "弁が閉じて湯がたまる" },
+        { "shape": "immersion", "label": "弁が開く", "note": "下から一気に落ちる" }
+      ]
     },
     "premise": {
-      "term": "浸漬式と透過式",
-      "say": "粉をお湯に浸すか、上から注いで通すか",
+      "term": "クレバー",
+      "say": "浸して待ち、最後に下から落とすドリッパー",
       "visual": {
         "type": "flow",
-        "caption": "フレンチプレスは浸漬式",
+        "caption": "クレバーは浸漬式の仲間",
         "brewers": [
           { "shape": "immersion", "label": "浸漬式", "note": "浸して待つ" },
           { "shape": "cone", "label": "透過式", "note": "注ぎ続けて通す" }
@@ -55,17 +50,13 @@
       }
     },
     "narration": {
-      "premise": "まず前提。淹れ方は大きく2つ。粉をお湯に浸して待つ浸漬式と、ドリッパーに注ぎ続けて通す透過式。フレンチプレスは浸漬式です。",
-      "title": "浸す時間を延ばすと？コクが増して、重くなります。",
-      "why": "長く浸すほど、味の成分が多く溶け出すからです。",
-      "visual": "短いと軽く、ちょうどでコク。長すぎると重く苦くなります。",
-      "effect": "長くすると、コクが増し重くなる。短くすると、軽くすっきり。",
-      "tips": "重ければプレスを早めに下げる。粉っぽければプレスで底を残します。"
+      "premise": "まず前提。クレバーは、粉をお湯に浸して待ち、最後に下から落とすドリッパー。注ぎ続けて通す透過式ではなく、浸して待つ浸漬式の仲間です。"
     },
     "sources": [
-      "https://www.drinktrade.com/blogs/how-to/french-press-coffee-brewing-guide",
-      "https://prima-coffee.com/learn/article/blog/understanding-your-french-press/understanding-french-press",
-      "https://www.americastestkitchen.com/how-tos/6700-how-to-make-better-french-press-coffee"
+      "https://clivecoffee.com/blogs/learn/how-coffee-extraction-works",
+      "https://www.diffordsguide.com/g/1113/coffee/coffee-flavours",
+      "https://sca.coffee/sca-news/25/issue-17/how-strong-is-the-coffee-youre-cupping-new-model-captures-the-equilibrium-extraction-nature-of-full-immersion-brewing",
+      "https://www.baristahustle.com/blog/coffee-extraction-and-how-to-taste-it/"
     ]
   }
 }
