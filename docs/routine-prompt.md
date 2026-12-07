@@ -19,6 +19,7 @@
 
 ## 変更履歴
 
+- **2026-12-07 日本語の校閲（オーナー発注）**: 「金属フィルターだとコクが出て舌に厚い…日本語としてどう思いますか」→「こういった日本語の表現の間違ったところを直す仕組みをroutineに入れておきましょう」。その日の記録では C・D が「舌に厚い」の二重言い・独自表現に気づいていたのに「軽い」にして直さず、A の重い指摘も「常用表現」として持ち越していた。読み手に **F 日本語の校閲**を足して 6 人にし（不自然な日本語は重い。F の重い指摘は、`word` / `ask` / `hook` / `premise` / 台本の回 / テンプレートの固定文でなければ持ち越せない — `check-review.mjs` が検査）、オーナーが見つけた言い回しを溜める**直し帳** `data/ja-phrasebook.json` を作って、画面・読み上げ・タイトル・キャプションに当たったら検証 NG にした（`scripts/ja-guard.mjs`）。第24回の常備原稿の `topic` / `why` / `core` も自然な言い方に直した
 - **2026-10-28 理論の柱「抽出の理屈」（オーナー発注）**: 「『収率って何』っていうポストがめっちゃバズってます。多分みんなドリップの時の理論とかそういうのも結構興味あるんじゃないかな」→「よく分析して、なんでバズったか、どこが良かったのかとかも全部見て、今後のポストに参考にしてください」。分析（sns-hub `docs/operations/2026-10-28-coffee-theory-pillar.md`）で分かったこと: 伸びた 10/12・10/27 はどちらも答えが「甘くなる / 甘みが出る」で、10/27 は図で「低いと酸っぱい・ちょうどで甘い・高すぎると苦い」と**自分の一杯の位置**を見せた。伸びなかった 10/26（TDS）は、前の晩の原稿が入らず常備原稿と機械の読み上げ文（「今日の用語は、TDS。…」）で出た日で、答えも「TDSが上がり濃く感じる」（言葉の言い換え）だった。いまは柱 `theory`（抽出の理屈）の回が 2〜3 日に 1 回入り（カリキュラムの並びで決まる。ルーチンは選ばない）、手順 2 の 4・9・10 に「答えは味の言葉」「図で一杯の位置を見せる」「理論の回は下書きのナレーションを基に書く」を足した
 - **2026-10-27 絵と文章を合わせる（オーナー発注）**: 「最後から 2 番目ぐらいの画像。下にだいたいグラインダーの画像が写ってる。それって文章と画像が合ってない…完成版を作った時に、画像と文章の内容が合ってるかという観点でもちゃんとチェックしてください」。原因は「うまくいかない時」の場面の挿絵が行の中身に関係なく [その回の絵, グラインダー, カップ] で決め打ちだったこと。いまは**各行の挿絵をその行の言葉から選ぶ**（`src/looks/art-words.mjs`。言葉が何も指さない行は無難なカップ）。検証（`validate-content`）は各行の絵がその行の言葉から選ばれたものかを確かめ（決め打ちや別の行の絵が混ざると `picture does not match its text` で止まる）、言葉の取り違え（「ミルク」を「ミル」と読むなど）が無いかは、`print-script.mjs --art` が書き出す表紙の絵・図解の横の絵・コツの各行の絵を読み手 E が場面ごとに文章と照らして見る（手順 3.5）
 - **2026-10-20 台本パイプライン（オーナー発注・案 v1 OK）**: 「リサーチして台本を作って、台本をレビューする観点があるよね…そのレビューを通して台本をもう一回やりますと。で、最後にそれを全部図解とかしてデザインにして」。原稿は `docs/script-pipeline.md` の順（① 調べる → ② 台本 → ③ 5 人で読む → ④ 直す → ⑤ 図解 → ⑥ 届ける）で作る。読み手は A 初見の人・B 編集者・C 見出しと言葉・D 事実確認・E 絵。直しは最大 10 周、通らなければ原稿を入れず常備原稿で出す。記録は `data/reviews/<放送日>.json`、`scripts/check-review.mjs` が通らないと main に入れない。初見レビューは読み手 A としてこの中に入った（`docs/first-viewer-review.md` は `docs/script-pipeline.md` に統合して削除）。あわせて原稿づくりを**前の晩 23:00 JST** に移し、日付は放送日（`scripts/air-date.mjs`）に
@@ -69,8 +70,8 @@ TODAY=$(node scripts/air-date.mjs); echo "$TODAY"   # 正午より前は今日�
 - `docs/curriculum.md` — シリーズ地図（回の並びと、図解の型の使い分け）
 - `data/curriculum.json` — 各回の常備原稿。**今日の回の原稿が下書き**（`node scripts/next-episode.mjs --json`）
 - `docs/pdca/` の直近 14 日のレポート — 前回モードと、最近使った柱・抽出法
-- `docs/script-pipeline.md` — 原稿づくりの順番と、5 人の読み手への依頼文（手順 2〜3.5 で使う）
-- **編集しないファイル**: `data/coffee-lineup.json`・`data/curriculum.json`・`docs/strategy.md`・`docs/routine-prompt.md`・`docs/script-pipeline.md`（読むだけ。変更は人間の PR で。足したいネタはレポートの「戦略更新提案」に書く。手順 5 は変更を見つけると失敗する）
+- `docs/script-pipeline.md` — 原稿づくりの順番と、6 人の読み手への依頼文（手順 2〜3.5 で使う）
+- **編集しないファイル**: `data/coffee-lineup.json`・`data/curriculum.json`・`docs/strategy.md`・`docs/routine-prompt.md`・`docs/script-pipeline.md`・`data/ja-phrasebook.json`（読むだけ。変更は人間の PR で。足したいネタ・直し帳に足したい言い回しはレポートの「戦略更新提案」に書く。手順 5 は変更を見つけると失敗する）
 
 #### 1. PDCA
 
@@ -187,11 +188,12 @@ node scripts/pdca-summary.mjs --today=$(node scripts/air-date.mjs)   # 放送日
 
 （この見本は `data/samples/brew-lesson.sample.json` と同じ。**`date` は必ず放送日（`$TODAY`）に書き換える** — 見本の日付のままだと手順 4 の検証が `date … is not today` で落ちる。`episode` も見本のままにしない — 今日の回（手順 2 の 0）に書き換える。中身は今日の回の下書きから作る。）
 
-#### 3.5 5 人で読む → 直す（必須・`docs/script-pipeline.md` ③④）
+#### 3.5 6 人で読む → 直す（必須・`docs/script-pipeline.md` ③④）
 
-`node scripts/print-script.mjs`（A〜D 用）と `node scripts/print-script.mjs --art`（E 用）で今日の原稿を場面ごとの台本に書き出し、**A 初見の人・B 編集者・C 見出しと言葉・D 事実確認・E 絵**の 5 人に読ませる。依頼文と渡すものは `docs/script-pipeline.md` のとおり（**Agent ツールが使えるなら 5 人を別のエージェントとして同じ応答で並べて起こす**。使えないなら自分で 1 人ずつ、依頼文と渡すものだけを見て読む）。指摘ごとに「直した／直さない／持ち越し」を決めて直し、`node scripts/validate-content.mjs` が `OK:` なのを確かめてから、書き出し直して 5 人にもう一度読ませる。**最後の周で持ち越し以外の重い指摘がゼロ**になるまで、**最大 10 周**。
+`node scripts/print-script.mjs`（A〜D・F 用）と `node scripts/print-script.mjs --art`（E 用）で今日の原稿を場面ごとの台本に書き出し、**A 初見の人・B 編集者・C 見出しと言葉・D 事実確認・E 絵・F 日本語の校閲**の 6 人に読ませる。依頼文と渡すものは `docs/script-pipeline.md` のとおり（**Agent ツールが使えるなら 6 人を別のエージェントとして同じ応答で並べて起こす**。使えないなら自分で 1 人ずつ、依頼文と渡すものだけを見て読む）。指摘ごとに「直した／直さない／持ち越し」を決めて直し、`node scripts/validate-content.mjs` が `OK:` なのを確かめてから、書き出し直して 6 人にもう一度読ませる。**最後の周で持ち越し以外の重い指摘がゼロ**になるまで、**最大 10 周**。
 
 - **絵と文章が合っているか（2026-10-27 オーナー発注）**: `--art` の「絵:」の行（表紙の絵・図解・コツの各行の横の絵）を、その場面の画面の文字と 1 つずつ照らす。文章に出てこない道具（話に無いグラインダーなど）が描かれていたら重い指摘。コツの絵は行の言葉から決まるので、直すのは**その行の言葉**（道具や動作を具体的に書く）。表紙の絵・台本の絵、または言葉を直しても合う絵が出ないときは、絵や言葉の表（`src/looks/art-words.mjs`）の直し（人の PR）なので `持ち越し：` に書く
+- **日本語として自然か（2026-12-07 オーナー発注）**: F の指摘（言葉の組み合わせ・直訳調・二重言い・ねじれ）は重い。言い換え案を見て**言葉ごと選び直す**（字数が足りないなら別の言い方にする。「常用表現だから」「字数が足りない」で持ち越さない）。持ち越せるのは `word` / `ask` / `hook` / `premise` / 台本の回 / テンプレートの固定文にある言い回しだけで、どれかを持ち越しの文に書く。他の読み手（A〜E）が言葉の引っかかりを挙げたときも、日本語として不自然なら重いとして直す
 - 毎周の台本（`--art` の出力）・指摘・直しを `data/reviews/$TODAY.json` に書く（形は `docs/script-pipeline.md`「記録」）
 - **台本の回**（下書きに `script` がある日）と、下書きから変えてはいけない欄（`word` / `ask` / `hook` / `premise`）・絵の描き方は、ルーチンが直さない — その指摘は `持ち越し：` にしてレポートの「戦略更新提案」に書く
 - **10 周しても通らない日**は `"result": "fallback"` にする。原稿は main に入れず（手順 5 が記録とレポートだけを入れる）、08:30 は今日の回の常備原稿で出る
@@ -204,7 +206,7 @@ node scripts/pdca-summary.mjs --today=$(node scripts/air-date.mjs)   # 放送日
 node scripts/validate-content.mjs
 ```
 
-`OK:` が出るまで直す。`NG:` のまま commit しない（パイプラインが常備ネタ帳に差し替える）。`must not say` のエラーは禁止語（豆・産地・販促）が混ざっている合図なので、その語を消す。`tells it as our own experience, with no record` は実体験の語り（「淹れてみたら」「うちでは毎朝」など）の合図 — 文体ルールのとおり「〜になりやすい」「〜と言われます」に直す（この検査は他の検査が全部通ってから走るので、最後に出ることがある）。`is not today's episode` / `hook must stay` / `word must stay` は回を取り違えている合図 — `node scripts/next-episode.mjs` の回に合わせる。 `premise is required` / `premise.… must stay` は下書きの前提を外した・変えた合図 — 下書きの `premise` と `narration.premise` をそのまま戻す。 `script is required` / `script must stay` は台本の回で台本を外した・変えた合図 — 下書きの `script` をそのまま戻す。
+`OK:` が出るまで直す。`NG:` のまま commit しない（パイプラインが常備ネタ帳に差し替える）。`must not say` のエラーは禁止語（豆・産地・販促）が混ざっている合図なので、その語を消す。`tells it as our own experience, with no record` は実体験の語り（「淹れてみたら」「うちでは毎朝」など）の合図 — 文体ルールのとおり「〜になりやすい」「〜と言われます」に直す（この検査は他の検査が全部通ってから走るので、最後に出ることがある）。`は不自然な日本語` は直し帳（`data/ja-phrasebook.json`）に載った言い回しの合図 — エラーに出る言い換えの例を参考に、その文を言い直す（当たった欄がすべて出るので、読み上げ・タイトルに残っていないかも見る）。`is not today's episode` / `hook must stay` / `word must stay` は回を取り違えている合図 — `node scripts/next-episode.mjs` の回に合わせる。 `premise is required` / `premise.… must stay` は下書きの前提を外した・変えた合図 — 下書きの `premise` と `narration.premise` をそのまま戻す。 `script is required` / `script must stay` は台本の回で台本を外した・変えた合図 — 下書きの `script` をそのまま戻す。
 
 #### 4.5 読みの確認（必須・新しい難読語は読みを決めてから）
 
@@ -235,8 +237,8 @@ REVIEW="data/reviews/$TODAY.json"
 DATE_RE="\"date\"[[:space:]]*:[[:space:]]*\"$TODAY\""
 
 # 1) 人間が PR で変えるファイルは触っていないこと
-if ! git diff --quiet HEAD -- data/coffee-lineup.json data/curriculum.json docs/strategy.md docs/routine-prompt.md docs/script-pipeline.md; then
-  echo "FAIL: data/coffee-lineup.json / data/curriculum.json / docs/strategy.md / docs/routine-prompt.md / docs/script-pipeline.md が変更されている。git checkout -- <file> で戻す"; exit 1
+if ! git diff --quiet HEAD -- data/coffee-lineup.json data/curriculum.json docs/strategy.md docs/routine-prompt.md docs/script-pipeline.md data/ja-phrasebook.json; then
+  echo "FAIL: data/coffee-lineup.json / data/curriculum.json / docs/strategy.md / docs/routine-prompt.md / docs/script-pipeline.md / data/ja-phrasebook.json が変更されている。git checkout -- <file> で戻す"; exit 1
 fi
 # 2) レビューの記録（手順 3.5）。10 周で通らなかった日は原稿を入れない
 REVIEW_OUT=$(node scripts/check-review.mjs) || { echo "FAIL: レビューの記録 ($REVIEW) が NG。手順 3.5 で直す"; exit 1; }
@@ -286,6 +288,7 @@ fi
 ### 文体ルール
 
 - 自然な話し言葉、です・ます調
+- **日本語として自然に（2026-12-07 オーナー発注）**: ふだんの日本語でそう言う言葉の組み合わせだけを使う（「舌に厚い」ではなく「口当たりがとろっと重い」「厚みのある口当たり」）。英語の言い回しを直訳しない。1 つの見出し・1 つの文で同じ意味を 2 回言わない（「コクが出て、舌に厚い」はコクと厚みの二重言い）。主語をはっきりさせる（「紙が吸う油分が、そのままカップに入る」ではなく「金属は油分をそのままカップに通す」）。直し帳 `data/ja-phrasebook.json` に載った言い回しは検証 NG
 - **数字でレシピを言わない**（g・ml・秒・分・℃・度・%・比率・投・段・時刻 `2:30`。漢数字も同じ）。「少し」「高め」「長め」と言葉で言う。「第4回」「1つだけ」のような数え方はよい
 - ナレーション合計（自動で足される締めを含む）は **230 文字以内を目安**（上限 260。超えると IG が 60 秒超で拒否する。パイプラインは話速を上げ、それでも長ければ自動の短い読み上げ文に差し替える）
 - 健康効果・医療的な断定、「世界一」などの根拠のない最上級は書かない

@@ -35,6 +35,27 @@ test("a pass needs the committed content to be the last round's script, every re
   assert.deepEqual(reviewErrors(log([{ script, reviews: { ...none(), E: [heavy("持ち越し： 絵の補充が要る")] } }]), ctx), []);
 });
 
+test("reader F (日本語の校閲, owner 2026-12-07) reads every round, and unnatural Japanese is fixed rather than carried over", () => {
+  assert.deepEqual(READERS, ["A", "B", "C", "D", "E", "F"]);
+  const { F, ...five } = none();
+  assert.match(reviewErrors(log([{ script, reviews: five }]), ctx).join(), /reader F did not report/);
+  const odd = (fix) => ({ severity: "重い", where: "場面 1", point: "「舌に厚い」は言わない。→ 口当たりがとろっと重い", fix });
+  // 2026-12-07: the topic was the routine's own text, so "常用表現" is no reason to leave it
+  assert.match(
+    reviewErrors(log([{ script, reviews: { ...none(), F: [odd("持ち越し： 常用表現で字数内の定義は難しい")] } }]), ctx).join(),
+    /unnatural Japanese is fixed/
+  );
+  assert.match(reviewErrors(log([{ script, reviews: { ...none(), F: [odd("直さない： 意味は通じる")] } }]), ctx).join(), /heavy finding/);
+  // fixed in round 1, read again in round 2: passes
+  const fixed = { script: "前の台本", reviews: { ...none(), F: [odd("直した： 口当たりがとろっと重くなる に言い換えた")] } };
+  assert.deepEqual(reviewErrors(log([fixed, { script, reviews: none() }]), ctx), []);
+  // text the routine may not change (the draft's hook, the template) is carried over to a human, naming which
+  assert.deepEqual(reviewErrors(log([{ script, reviews: { ...none(), F: [odd("持ち越し： hook は下書きのまま変えられない")] } }]), ctx), []);
+  assert.deepEqual(reviewErrors(log([{ script, reviews: { ...none(), F: [odd("持ち越し： 締めのテンプレートの固定文")] } }]), ctx), []);
+  // a light finding (a matter of taste) may stay
+  assert.deepEqual(reviewErrors(log([{ script, reviews: { ...none(), F: [{ ...odd("直さない： 好みの範囲"), severity: "軽い" }] } }]), ctx), []);
+});
+
 test("every finding says what was done with it, and the fact memo has https sources", () => {
   const first = { script: "前", reviews: { ...none(), A: [heavy()] } };
   assert.match(reviewErrors(log([first, { script, reviews: none() }]), ctx).join(), /fix must start with/);

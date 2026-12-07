@@ -704,7 +704,7 @@ test("the YouTube title and the caption's first line never repeat the cover's wo
   const title = (id) => buildCardCaptions(buildCardsData(fallbackLessonContent(episodeById(id), "2026-10-21"), {}), "2026/10/21").youtube.title;
   // a script episode's cover only asks; the title still carries the answer (lesson.topic)
   assert.equal(title("i12-soft-water"), "【水】硬水と軟水で味はどう変わる？ 軟水は酸味、硬水は苦み #Shorts");
-  assert.equal(title("i11-metal-filter"), "【器具の違い】金属フィルターだと？ コクが増して舌に厚い #Shorts");
+  assert.equal(title("i11-metal-filter"), "【器具の違い】金属フィルターだと？ 口当たりがとろっと重くなる #Shorts");
   assert.equal(title("a01-tds"), "【用語「TDS」】TDSってなに？ TDSが上がり濃く感じる #Shorts");
 });
 
@@ -715,7 +715,7 @@ test("第24回 i11-metal-filter airs with its premise: the evergreen draft and a
   const routine = clone(evergreen);
   delete routine.fallback;
   Object.assign(routine.lesson, {
-    topic: "コクが増し、舌に厚く残る",
+    topic: "とろみのある重い口当たり",
     why: "紙が吸う油分が、カップまで届く",
     tips: [
       { problem: "粉っぽい時", fix: "最後のひと口は残す" },
@@ -725,7 +725,7 @@ test("第24回 i11-metal-filter airs with its premise: the evergreen draft and a
   });
   routine.lesson.narration = {
     ...routine.lesson.narration,
-    title: "金属フィルターにすると、コクが増して舌に厚く残ります。",
+    title: "金属フィルターにすると、とろみのある重い口当たりになります。",
     why: "紙が吸っていた油分が、そのままカップまで届くからです。",
   };
   assert.equal(routine.lesson.narration.premise, ep.lesson.narration.premise);
@@ -735,6 +735,21 @@ test("第24回 i11-metal-filter airs with its premise: the evergreen draft and a
     assert.equal(slides[1].kind, "lesson-premise");
     assert.equal(slides[1].term, "浸漬式と透過式");
   }
+});
+
+test("日本語の直し帳 (owner 2026-12-07): a phrase in data/ja-phrasebook.json fails the day's content wherever it shows", () => {
+  const ep = episodeById("i11-metal-filter");
+  const base = fallbackLessonContent(ep, "2026-12-07");
+  assert.deepEqual(errorsOf(base), []);
+  // the 2026-12-07 title, and the same phrase only in the narration
+  const topic = clone(base);
+  topic.lesson.topic = "コクが出て、舌に厚い";
+  const errs = errorsOf(topic);
+  assert.ok(errs.some((e) => e.startsWith("youtube.title の「舌に厚」は不自然な日本語")), errs.join("\n"));
+  assert.ok(errs.every((e) => e.includes("舌に厚")), errs.join("\n"));
+  const spoken = clone(base);
+  spoken.lesson.narration = { ...spoken.lesson.narration, title: "金属フィルターだと、どうなる？ 舌に 厚くなります。" };
+  assert.match(errorsOf(spoken).join("\n"), /slides\[0\]\.narration の「舌に厚」/);
 });
 
 // 2026-10-22 (第25回 i12-soft-water): the owner-approved script v2 (sns-hub
