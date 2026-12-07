@@ -2,64 +2,6 @@
   "schemaVersion": 1,
   "videos": [
     {
-      "videoId": "7W1HdceRVYs",
-      "videoUrl": "https://youtube.com/shorts/7W1HdceRVYs",
-      "date": "2026-09-07",
-      "title": "【コーヒー豆知識】マールケーニヒが初のエスプレッソマシン『ゼニア』発売・9/1独丁で52万円、専用ミルと通信し自動で挽き目を調整｜2026/09/07 #Shorts",
-      "titleTemplate": "standard",
-      "hashtags": [
-        "コーヒー",
-        "Coffee",
-        "コーヒー豆知識",
-        "スペシャルティコーヒー",
-        "カフェ",
-        "珈琲",
-        "CoffeeLovers",
-        "コーヒー好き",
-        "Shorts"
-      ],
-      "languages": [],
-      "projects": [
-        "焙煎",
-        "焙煎",
-        "焙煎"
-      ],
-      "durationSeconds": 52,
-      "discovery": {
-        "method": "news-en",
-        "description": "Perfect Daily Grind の 9/4 News Recap で Mahlkönig Home の初エスプレッソマシン Xenia Brew-by-Sync (9/1 独・丁発売) を確認、Mahlkönig 公式 newsroom を一次ソースとし Daily Coffee News・Sprudge・World Coffee Portal・Refreshment Magazine・Comunicaffe でクロスチェック。プロ用グラインダー本家 (EK43 / X54 で知られる) が創業以来初めて機械側に参戦する業界節目ニュース。14d Method TOP1 (news-en avg 1.00/n=4) を Exploit、直近 2 日 (09-05 news-en, 09-06 expert-blog) との連続選定は『3 日内 2 回目』の trade-off だが、平日ニュース優先原則 + 家淹れ Primary 層直撃の家庭向けプロダクトローンチという素材強度で正当化 (6/25 に同型 trade-off 実装済み)。Pillar ③ 業界・ビジネスニュース、家淹れ Primary 層が実際に欲しくなる/憧れる製品系ネタは 2 週間空白だった配分是正も同時実現。",
-        "sources": [
-          "https://perfectdailygrind.com/2026/09/coffee-news-recap-4-september-2026/",
-          "https://www.mahlkoenig.com/blogs/news/introducing-xenia-brew-by-sync-home-espresso-machine",
-          "https://dailycoffeenews.com/2025/10/27/mahlkonig-launches-xenia-home-espresso-machine-and-e64-ws-grinder/",
-          "https://sprudge.com/mahlkonig-enters-the-home-espresso-machine-market-with-the-new-xenia-457171.html",
-          "https://www.worldcoffeeportal.com/news/mahlkonig-makes-move-into-the-home-espresso-machine-market/",
-          "https://www.refreshmentmag.com/news/mahlk%C3%B6nig-enters-home-espresso-market-with-xenia-launch",
-          "https://www.mahlkoenig.us/blogs/news/mahlkonig-expands-into-home-espresso-machines",
-          "https://kaffeemacher.de/en/blogs/kaffeewissen/grind-by-sync"
-        ],
-        "query": "Mahlkonig Xenia Brew-by-Sync espresso machine 2026 September 1 launch Germany Denmark dual boiler pressure profiling Grind-by-Sync E64 WS 2999 euro",
-        "freshness_hours": 144
-      },
-      "stats": {
-        "views": 1,
-        "likes": 0,
-        "comments": 0,
-        "updatedAt": "2026-09-21T01:18:56.231Z"
-      },
-      "instagram": {
-        "mediaId": "18418140130155381",
-        "permalink": "https://www.instagram.com/reel/Dc95vJokfhv/",
-        "views": 2,
-        "reach": 2,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0,
-        "updatedAt": "2026-09-21T01:18:56.232Z"
-      }
-    },
-    {
       "videoId": "f3Ckjedfsds",
       "videoUrl": "https://youtube.com/shorts/f3Ckjedfsds",
       "date": "2026-09-08",
