@@ -35,6 +35,7 @@
 import { readFileSync } from "fs";
 import { scanBannedTerms } from "./brand-guard.mjs";
 import { experienceProblems } from "./experience-guard.mjs";
+import { phrasebookProblem, repoPhrasebook, scanPhrasebook } from "./ja-guard.mjs";
 import { YT_DESCRIPTION_MAX_BYTES, youtubeSafe, youtubeTitle } from "./youtube-limits.mjs";
 import { SCENE_ART, layoutProblems } from "../src/looks/safe-layout.mjs";
 import { artProblems, tipArts } from "../src/looks/art-words.mjs";
@@ -873,6 +874,10 @@ export function validateDailyContent(content, { today, expectedEpisode } = {}) {
     }
     // 実体験の語りは記録があるときだけ (owner 2026-10-24, docs/routine-prompt.md 文体ルール).
     errors.push(...experienceProblems(content, { texts: published, evidence: content.evidence }));
+    // 日本語の直し帳 (owner 2026-12-07): a phrase already found unnatural never airs again.
+    const phrasebook = repoPhrasebook();
+    if (phrasebook.warning) warnings.push(phrasebook.warning);
+    for (const hit of scanPhrasebook(published, phrasebook.book)) errors.push(phrasebookProblem(hit));
   }
   return { errors, warnings };
 }

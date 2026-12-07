@@ -17,9 +17,17 @@ import { fileURLToPath } from "url";
 import { airDate } from "./content-format.mjs";
 import { scriptOf } from "./print-script.mjs";
 
-// The checker is the same in kawagutsu-zukan-video (sns-hub: one repo's fix is ported to the other).
+// The checker is the same in kawagutsu-zukan-video (sns-hub: one repo's fix is ported to the other),
+// except reader F, added here first (2026-12-07).
 // A 初見の人 / B 編集者 / C 見出しと言葉 / D 事実確認 / E 絵 (owner 2026-10-20: four readers + the art reader)
-export const READERS = ["A", "B", "C", "D", "E"];
+// F 日本語の校閲 (owner 2026-12-07: 「舌に厚い」がレビューを通って出た — unnatural Japanese is fixed, not left as 軽い)
+export const READERS = ["A", "B", "C", "D", "E", "F"];
+/**
+ * Reader F's heavy finding may be carried over only when it sits in text the routine may not change
+ * (docs/script-pipeline.md ④): the draft's word / ask / hook / premise, an owner-approved script
+ * episode (台本の回), or the template's fixed wording (テンプレート). The carry-over names which.
+ */
+export const F_LOCKED = /word|ask|hook|premise|台本の回|テンプレート/;
 /** Posting deadline (JST) on the log's date: only after it may a run stop before MAX_ROUNDS. */
 export const DEADLINE = "08:10";
 export const MAX_ROUNDS = 10; // owner 2026-10-20: fix up to 10 times, then the evergreen draft airs
@@ -73,6 +81,8 @@ export function reviewErrors(log, { date, episode, script, now = new Date() }) {
         if (!giveUp && !FIX.test(f?.fix ?? "")) e.push(`${where}.fix must start with 直した： / 直さない： / 持ち越し： and say what or why`);
         // nothing reads the script after the last round, so a fix there is never checked
         if (last && log.result === "pass" && /^直した/.test(f?.fix ?? "")) e.push(`${where}: fixed after the last round — read it again (one more round)`);
+        if (who === "F" && f?.severity === "重い" && carried(f) && !F_LOCKED.test(f.fix))
+          e.push(`${where}: unnatural Japanese is fixed (直した), not carried over — carry it over only in word / ask / hook / premise / 台本の回 / テンプレート, and name which`);
       });
     }
   });
