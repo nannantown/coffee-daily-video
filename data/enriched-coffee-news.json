@@ -1,73 +1,62 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-09",
   "format": "brew-lesson",
   "trial": "coffee-trial-2-brew-basics",
   "lesson": {
-    "episode": "i11-metal-filter",
-    "pillar": "gear",
-    "method": "french-press",
-    "scene": "hot",
-    "word": "金属",
-    "ask": "フィルターだと？",
-    "hook": "金属フィルターで淹れる",
-    "topic": "コクが出て、舌に厚い",
-    "why": "金属は油分を通し、紙は吸う",
-    "core": "金属は油分をそのままカップに通す",
+    "episode": "i13-iced-ratio",
+    "pillar": "ratio",
+    "method": "origami",
+    "scene": "iced",
+    "word": "氷の分",
+    "ask": "だけ濃く？",
+    "hook": "氷の分だけ濃く淹れる",
+    "topic": "薄まらず、香りがしっかり残る",
+    "why": "氷が溶けて水が増え、味が薄まる",
+    "core": "溶ける氷の分、お湯を減らして濃く淹れる",
     "motion": {
-      "type": "compare",
-      "shade": { "from": 55, "to": 70 },
+      "type": "liquid",
+      "shade": { "from": 60, "to": 25 },
       "meters": [
-        { "label": "コク", "from": 40, "to": 75 },
-        { "label": "すっきり", "from": 70, "to": 40 }
+        { "label": "濃さ", "from": 60, "to": 25 },
+        { "label": "香り", "from": 55, "to": 25 }
       ]
     },
     "effect": [
-      { "label": "金属にする", "taste": "油分とコクが出る" },
-      { "label": "紙にする", "taste": "すっきり軽い" }
+      { "label": "濃く淹れる", "taste": "冷えても味がしっかり" },
+      { "label": "いつも通り", "taste": "氷で水っぽくなる" }
     ],
     "tips": [
-      { "problem": "粉っぽい時", "fix": "最後の一口を残す" },
-      { "problem": "薄すぎる時", "fix": "挽き目を少し細かくする" }
+      { "problem": "薄い時", "fix": "お湯を少し減らす" },
+      { "problem": "濃すぎる時", "fix": "氷を少し増やす" }
     ],
     "visual": {
       "type": "compare",
-      "caption": "油分が通るとコクが出る",
+      "caption": "氷の分だけ、お湯を減らす",
       "left": {
-        "label": "紙",
-        "result": "すっきり軽い",
-        "strength": 2
+        "label": "いつも通り",
+        "result": "氷で水っぽい",
+        "strength": 1
       },
       "right": {
-        "label": "金属",
-        "result": "油分とコク",
-        "strength": 4
+        "label": "濃く淹れる",
+        "result": "氷でちょうど",
+        "strength": 3
       },
       "pick": "right"
     },
-    "premise": {
-      "term": "浸漬式と透過式",
-      "say": "粉をお湯に浸すか、上から注いで通すか",
-      "visual": {
-        "type": "flow",
-        "caption": "フレンチプレスは浸漬式",
-        "brewers": [
-          { "shape": "immersion", "label": "浸漬式", "note": "浸して待つ" },
-          { "shape": "cone", "label": "透過式", "note": "注ぎ続けて通す" }
-        ]
-      }
-    },
     "narration": {
-      "premise": "まず前提。淹れ方は大きく2つ。粉をお湯に浸して待つ浸漬式と、ドリッパーに注ぎ続けて通す透過式。フレンチプレスは浸漬式です。",
-      "title": "金属フィルターだと、どうなる？コクが出て、舌に厚くなります。",
-      "why": "金属は油分を通し、紙は油分を吸ってしまうからです。",
-      "visual": "油分が通ると、コクが広がります。",
-      "effect": "金属は油分とコクが出て、紙はすっきり軽くなります。",
-      "tips": "粉っぽければ、最後の一口を残す。薄ければ、挽き目を細かくします。"
+      "title": "氷の分だけ濃く淹れると、どうなる？薄まらず、香りがしっかり残ります。",
+      "why": "氷が溶けると水が増えて味が薄まるので、先にお湯を減らして濃く淹れます。",
+      "visual": "いつも通りだと氷で水っぽくなりますが、濃く淹れると冷えてもちょうどよくなります。",
+      "effect": "濃く淹れると、冷えても味がしっかり残ります。いつも通りだと、氷で水っぽくなります。",
+      "tips": "薄ければ、お湯を少し減らします。濃ければ、氷を少し増やします。"
     },
     "sources": [
-      "https://www.americastestkitchen.com/cooksillustrated/how-tos/5632-the-final-word-on-coffee-filters",
-      "https://bluetokaicoffee.com/blogs/blue-tokai-coffee-roasters/18103240-how-your-choice-of-filter-affects-the-taste-of-your-coffee",
-      "https://www.tastingtable.com/1157430/metal-coffee-filters-could-be-preventing-you-from-a-well-rounded-brew"
+      "https://www.equatorcoffees.com/blogs/guides/flash-brew",
+      "https://blog.lacolombe.com/2015/09/17/7733",
+      "https://www.peets.com/blogs/peets/flash-chilled-off-the-grid-recipe",
+      "https://www.deathwishcoffee.com/blogs/recipes/flash-brewed-coffee",
+      "https://counterculturecoffee.com/pages/flash-brew"
     ]
   }
 }
