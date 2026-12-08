@@ -2,63 +2,6 @@
   "schemaVersion": 1,
   "videos": [
     {
-      "videoId": "f3Ckjedfsds",
-      "videoUrl": "https://youtube.com/shorts/f3Ckjedfsds",
-      "date": "2026-09-08",
-      "title": "【コーヒー豆知識】ジョリビー、コーヒービーン等17ブランドの海外事業を香港上場へ大転換・9/1発表で1月の米国計画を7ヶ月で白紙化｜2026/09/08 #Shorts",
-      "titleTemplate": "standard",
-      "hashtags": [
-        "コーヒー",
-        "Coffee",
-        "コーヒー豆知識",
-        "スペシャルティコーヒー",
-        "カフェ",
-        "珈琲",
-        "CoffeeLovers",
-        "コーヒー好き",
-        "Shorts"
-      ],
-      "languages": [],
-      "projects": [
-        "焙煎",
-        "焙煎",
-        "焙煎"
-      ],
-      "durationSeconds": 50,
-      "discovery": {
-        "method": "news-ja",
-        "description": "9/6 の World Coffee Portal 週報『The Week in Coffee 31 Aug-6 Sep 2026』でジョリビーの上場先変更ニュースを発見。日本語一次確認として日経『フィリピン外食大手ジョリビー、海外事業会社を香港上場へ』(9/1) を primary source に採用、WCP 英文記事および Jollibee 公式 IR で内容をクロスチェック。傘下に Coffee Bean & Tea Leaf・Compose Coffee・Highlands Coffee を持つコーヒー企業として、日本の視聴者に認知度の高いブランドが絡む海外 M&A/上場ニュースは、これまで Blank Street ($105M 調達, 08-27 v=1) や Chobani-La Colombe 系案件で仮説視してきた『具体金額 x 日本認知ブランド x 業界構造ニュース』のパターンに合致。Method-PDCA 面: news-en が 09-05/09-07 と 2 日連続採用ののち 09-08 に 3 日連続採用は多様性を損なうため回避。14 日内未使用の news-ja を Explore として初起用し、英語で走ったニュースを日本語ビジネス媒体が翻訳・要約している場合の情報の届き方を測定する。Pillar ③ 業界・ビジネスニュース (target 20%) を補充。",
-        "sources": [
-          "https://www.nikkei.com/article/DGXZQOGM0154L0R00C26A9000000/",
-          "https://www.worldcoffeeportal.com/news/jollibee-group-drops-us-listing-plan-in-favour-of-hong-kong/",
-          "https://www.worldcoffeeportal.com/news/the-week-in-coffee-31-august-6-september-2026/",
-          "https://www.jollibeegroup.com/news/jollibee-group-announces-continued-momentum-in-coffee-and-tea-and-chinese-cuisine-segments/",
-          "https://www.gmanetwork.com/news/money/companies/978701/jollibee-says-says-preliminary-work-underway-for-highlands-coffee-s-vietnam-ipo/story/",
-          "https://qsrmedia.com/news/jollibee-clarifies-news-report-moving-listing-hong-kong",
-          "https://en.sedaily.com/international/2026/06/06/philippines-jollibee-eyes-hong-kong-listing-over-us"
-        ],
-        "query": "ジョリビー 香港 上場 コーヒービーン 2026年9月 / Jollibee Coffee Bean Hong Kong listing Compose Highlands September 2026",
-        "freshness_hours": 168
-      },
-      "stats": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "updatedAt": "2026-09-22T01:41:25.856Z"
-      },
-      "instagram": {
-        "mediaId": "18014554076944501",
-        "permalink": "https://www.instagram.com/reel/DdAfPf1Dkqo/",
-        "views": 7,
-        "reach": 6,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0,
-        "updatedAt": "2026-09-22T01:41:25.857Z"
-      }
-    },
-    {
       "videoId": "zh5x0KvO3p0",
       "videoUrl": "https://youtube.com/shorts/zh5x0KvO3p0",
       "date": "2026-09-09",
@@ -4980,7 +4923,17 @@
         "updatedAt": null
       },
       "ytThumbnail": "set",
-      "instagram": null
+      "instagram": {
+        "mediaId": "18361137037169234",
+        "permalink": null,
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "updatedAt": null
+      }
     }
   ],
   "optimizationLog": [
