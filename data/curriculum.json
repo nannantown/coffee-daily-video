@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-10-28",
+  "updatedAt": "2026-12-09",
   "series": "味をコントロールする技術",
   "note": "シリーズ地図（カリキュラム）兼、常備ネタ帳。並び順がそのまま放送順で、初級 → 中級 → 上級。各回は「変えること 1 つ（lesson.hook）」と、表紙の大きい一言（lesson.word）＋問い（lesson.ask）、理由（why）、上げると / 下げると味がどう動くか（effect）を持つ。レシピの数字（g・ml・秒・℃・比率）は書かない（2026-09-26 オーナー決定。scripts/content-format.mjs の recipeNumberReason が弾く）。毎朝ルーチンは scripts/next-episode.mjs が出す『次の回』を作り、ルーチンが原稿を出せなかった朝は同じ回の lesson がそのまま出る（scripts/generate-data.mjs）。出た回の記録は data/performance-history.json の content.episode。解説は docs/curriculum.md。銘柄名・産地名・自社商品・販促の文言は入れない（scripts/brand-guard.mjs が機械的に弾く）。fixedMethod: true の回は、器具そのものが教える中身なので method を変えない。",
   "episodes": [
@@ -1995,6 +1995,496 @@
             "strength": 3
           },
           "pick": "right"
+        }
+      }
+    },
+    {
+      "id": "i15-bloom-fresh",
+      "level": "intermediate",
+      "teaser": "粉が膨らまない理由",
+      "lesson": {
+        "pillar": "trouble",
+        "method": "v60",
+        "scene": "hot",
+        "word": "膨らまない",
+        "ask": "時は？",
+        "hook": "膨らみで豆の古さを見る",
+        "topic": "香りが抜けた豆のサイン",
+        "why": "焙煎でできたガスが、日がたつと抜けるため",
+        "effect": [
+          {
+            "label": "よく膨らむ",
+            "taste": "香りが立つ"
+          },
+          {
+            "label": "膨らまない",
+            "taste": "香りが弱く、ぼやける"
+          }
+        ],
+        "tips": [
+          {
+            "problem": "膨らまない時",
+            "fix": "焙煎日の新しい豆にする"
+          },
+          {
+            "problem": "香りが弱い時",
+            "fix": "少しずつ買って早めに使う"
+          }
+        ],
+        "core": "膨らみが小さいのは、ガスが抜けた古い豆",
+        "motion": {
+          "type": "compare",
+          "shade": {
+            "from": 45,
+            "to": 55
+          },
+          "meters": [
+            {
+              "label": "香り",
+              "from": 30,
+              "to": 70
+            },
+            {
+              "label": "ガス",
+              "from": 20,
+              "to": 80
+            }
+          ]
+        },
+        "visual": {
+          "type": "compare",
+          "caption": "膨らみで豆の鮮度が分かる",
+          "left": {
+            "label": "古い豆",
+            "result": "膨らまない",
+            "strength": 2
+          },
+          "right": {
+            "label": "新しい豆",
+            "result": "よく膨らむ",
+            "strength": 3
+          },
+          "pick": "right"
+        }
+      }
+    },
+    {
+      "id": "i16-blade-grinder",
+      "level": "intermediate",
+      "teaser": "ミルの種類で変わる味",
+      "lesson": {
+        "pillar": "gear",
+        "method": "v60",
+        "scene": "hot",
+        "word": "臼式",
+        "ask": "のミルに替えると？",
+        "hook": "臼式のミルに替える",
+        "topic": "えぐみと酸っぱさが減る",
+        "why": "粒の大小が混ざると、溶け方がばらばらになる",
+        "effect": [
+          {
+            "label": "臼式で挽く",
+            "taste": "粒がそろい、澄んだ味"
+          },
+          {
+            "label": "刃で刻む",
+            "taste": "苦さと酸っぱさが同居"
+          }
+        ],
+        "tips": [
+          {
+            "problem": "プロペラ式の時",
+            "fix": "短く区切って挽き、途中で振る"
+          },
+          {
+            "problem": "えぐみが出る時",
+            "fix": "細かい粉を茶こしでふるう"
+          }
+        ],
+        "core": "粒の大きさがそろうと、溶け方もそろう",
+        "motion": {
+          "type": "dissolve",
+          "shade": {
+            "from": 55,
+            "to": 50
+          },
+          "meters": [
+            {
+              "label": "えぐみ",
+              "from": 65,
+              "to": 30
+            },
+            {
+              "label": "酸っぱさ",
+              "from": 55,
+              "to": 30
+            }
+          ]
+        },
+        "visual": {
+          "type": "compare",
+          "caption": "粒がそろうと味もそろう",
+          "left": {
+            "label": "プロペラ式",
+            "result": "粒がばらばら",
+            "strength": 2
+          },
+          "right": {
+            "label": "臼式",
+            "result": "粒がそろう",
+            "strength": 3
+          },
+          "pick": "right"
+        }
+      }
+    },
+    {
+      "id": "i17-cold-water",
+      "level": "intermediate",
+      "fixedMethod": true,
+      "teaser": "冷たい水でゆっくり出す",
+      "lesson": {
+        "pillar": "temp",
+        "method": "cold-brew",
+        "scene": "iced",
+        "word": "冷たい水",
+        "ask": "で淹れると？",
+        "hook": "冷蔵庫で水に浸して出す",
+        "topic": "酸がおだやかなアイスに",
+        "why": "冷たい水は、熱いお湯ほど酸を溶かし出さない",
+        "effect": [
+          {
+            "label": "水で浸す",
+            "taste": "酸がおだやか"
+          },
+          {
+            "label": "お湯で淹れる",
+            "taste": "酸がはっきり立つ"
+          }
+        ],
+        "tips": [
+          {
+            "problem": "薄い時",
+            "fix": "粉を増やして冷蔵庫で浸す"
+          },
+          {
+            "problem": "渋い時",
+            "fix": "冷蔵庫で浸す時間を短く"
+          }
+        ],
+        "core": "冷蔵庫でゆっくり浸すと、酸が控えめに出る",
+        "motion": {
+          "type": "compare",
+          "shade": {
+            "from": 60,
+            "to": 55
+          },
+          "meters": [
+            {
+              "label": "酸味",
+              "from": 65,
+              "to": 35
+            }
+          ]
+        },
+        "visual": {
+          "type": "compare",
+          "caption": "冷たい水だと酸が控えめ",
+          "left": {
+            "label": "お湯",
+            "result": "酸がはっきり",
+            "strength": 3
+          },
+          "right": {
+            "label": "冷たい水",
+            "result": "酸がおだやか",
+            "strength": 3
+          },
+          "pick": "right"
+        }
+      }
+    },
+    {
+      "id": "i18-press-bottom",
+      "level": "intermediate",
+      "fixedMethod": true,
+      "teaser": "フレンチプレスの最後の一杯",
+      "lesson": {
+        "pillar": "gear",
+        "method": "french-press",
+        "scene": "hot",
+        "word": "最後まで",
+        "ask": "注ぐと？",
+        "hook": "プレスの底の粉を残す",
+        "topic": "ざらつきと苦味が減る",
+        "why": "底にたまった細かい粉が、ざらつきと苦味になる",
+        "effect": [
+          {
+            "label": "底を残す",
+            "taste": "すっきり飲める"
+          },
+          {
+            "label": "最後まで注ぐ",
+            "taste": "ざらついて苦い"
+          }
+        ],
+        "tips": [
+          {
+            "problem": "苦くなる時",
+            "fix": "淹れたら別の器に移す"
+          },
+          {
+            "problem": "ざらつく時",
+            "fix": "プレスをゆっくり下げる"
+          }
+        ],
+        "core": "底の細かい粉を入れないと、口当たりが澄む",
+        "motion": {
+          "type": "liquid",
+          "shade": {
+            "from": 70,
+            "to": 55
+          },
+          "meters": [
+            {
+              "label": "ざらつき",
+              "from": 70,
+              "to": 25
+            },
+            {
+              "label": "苦味",
+              "from": 60,
+              "to": 40
+            }
+          ]
+        },
+        "visual": {
+          "type": "flow",
+          "caption": "底の粉はカップに入れない",
+          "brewers": [
+            {
+              "shape": "immersion",
+              "label": "底を残す",
+              "note": "澄んだ一杯"
+            },
+            {
+              "shape": "immersion",
+              "label": "最後まで",
+              "note": "底の粉が入る"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "i19-storage",
+      "level": "intermediate",
+      "teaser": "コーヒー豆の置き場所",
+      "lesson": {
+        "pillar": "nogear",
+        "method": "v60",
+        "scene": "hot",
+        "word": "冷蔵庫",
+        "ask": "に入れると？",
+        "hook": "豆を密閉して暗い所に置く",
+        "topic": "湿気とにおいを吸ってしまう",
+        "why": "豆は湿気とにおいを吸い、光と熱で香りが抜ける",
+        "effect": [
+          {
+            "label": "密閉して置く",
+            "taste": "香りが長持ち"
+          },
+          {
+            "label": "冷蔵庫に置く",
+            "taste": "湿ってにおいが移る"
+          }
+        ],
+        "tips": [
+          {
+            "problem": "香りが弱い時",
+            "fix": "買う量を減らして早めに使う"
+          },
+          {
+            "problem": "使い切れない時",
+            "fix": "小分けで密閉し冷凍する"
+          }
+        ],
+        "core": "豆の敵は、空気と光と湿気と熱",
+        "motion": {
+          "type": "meter",
+          "shade": {
+            "from": 50,
+            "to": 50
+          },
+          "meters": [
+            {
+              "label": "香り",
+              "from": 35,
+              "to": 70
+            },
+            {
+              "label": "湿気",
+              "from": 70,
+              "to": 20
+            }
+          ]
+        },
+        "visual": {
+          "type": "compare",
+          "caption": "置き場所で香りが変わる",
+          "left": {
+            "label": "冷蔵庫",
+            "result": "湿気とにおい",
+            "strength": 2
+          },
+          "right": {
+            "label": "密閉で暗所",
+            "result": "香りが続く",
+            "strength": 3
+          },
+          "pick": "right"
+        }
+      }
+    },
+    {
+      "id": "i20-big-batch",
+      "level": "intermediate",
+      "teaser": "たくさん淹れる日の挽き目",
+      "lesson": {
+        "pillar": "grind",
+        "method": "chemex",
+        "scene": "hot",
+        "word": "まとめて",
+        "ask": "淹れると？",
+        "hook": "多い日は少し粗く挽く",
+        "topic": "苦くならずに淹れられる",
+        "why": "粉の層が厚くなり、お湯が落ちるのが遅くなる",
+        "effect": [
+          {
+            "label": "少し粗く挽く",
+            "taste": "いつもの味のまま"
+          },
+          {
+            "label": "そのまま挽く",
+            "taste": "苦く、重くなる"
+          }
+        ],
+        "tips": [
+          {
+            "problem": "苦い時",
+            "fix": "もう少し粗く挽く"
+          },
+          {
+            "problem": "薄い時",
+            "fix": "挽き目を少し戻す"
+          }
+        ],
+        "core": "粉が多いほど落ちるのが遅い。挽き目で合わせる",
+        "motion": {
+          "type": "dissolve",
+          "shade": {
+            "from": 70,
+            "to": 55
+          },
+          "meters": [
+            {
+              "label": "苦味",
+              "from": 70,
+              "to": 40
+            },
+            {
+              "label": "落ちる",
+              "from": 30,
+              "to": 60
+            }
+          ]
+        },
+        "visual": {
+          "type": "flow",
+          "caption": "粉の層が厚いと落ちが遅い",
+          "brewers": [
+            {
+              "shape": "cone",
+              "label": "いつもの量",
+              "note": "すっと落ちる",
+              "speed": "fast",
+              "bed": "even"
+            },
+            {
+              "shape": "cone",
+              "label": "まとめて",
+              "note": "ゆっくり落ちる",
+              "speed": "slow",
+              "bed": "even"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "i21-acidity",
+      "level": "intermediate",
+      "term": "酸味",
+      "lesson": {
+        "pillar": "terms",
+        "method": "kalita-wave",
+        "scene": "hot",
+        "word": "酸味",
+        "ask": "ってなに？",
+        "hook": "酸っぱい時は細かく挽く",
+        "topic": "果物のような明るい味",
+        "why": "酸味＝甘さを伴う、心地よい酸のこと",
+        "effect": [
+          {
+            "label": "甘さがある",
+            "taste": "果物のような酸味"
+          },
+          {
+            "label": "甘さがない",
+            "taste": "とがった酸っぱさ"
+          }
+        ],
+        "tips": [
+          {
+            "problem": "酸っぱい時",
+            "fix": "挽き目を少し細かくする"
+          },
+          {
+            "problem": "酸味が苦手な時",
+            "fix": "深煎りの豆を選ぶ"
+          }
+        ],
+        "core": "甘さのある酸は、豆の持ち味",
+        "motion": {
+          "type": "meter",
+          "shade": {
+            "from": 45,
+            "to": 50
+          },
+          "meters": [
+            {
+              "label": "甘さ",
+              "from": 30,
+              "to": 65
+            },
+            {
+              "label": "酸っぱさ",
+              "from": 65,
+              "to": 30
+            }
+          ]
+        },
+        "visual": {
+          "type": "scale",
+          "caption": "甘さがあれば酸味になる",
+          "label": "酸の感じ方",
+          "zones": [
+            "酸っぱい",
+            "酸味",
+            "ぼやける"
+          ],
+          "from": 15,
+          "to": 50
         }
       }
     },
