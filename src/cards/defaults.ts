@@ -78,7 +78,7 @@ export const defaultCardsProps: CoffeeCardsProps = {
     kind: "lesson-cta",
     heading: "次に淹れる時に、試してみよう",
     topic: "苦味が引いて酸が立つ",
-    lead: "毎朝ひとつ、味を動かすコツ",
+    lead: "毎朝ひとつ、淹れ方のコツ",
     lines: ["保存すると、淹れる前に見返せる", "フォローで、明日もひとつ届く"],
     next: "早く止めるとどうなる？",
     narration: "",

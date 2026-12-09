@@ -1045,7 +1045,7 @@ export function buildLessonSlides(content, { dateDisplay = "" } = {}) {
     kind: "lesson-cta",
     heading: "次に淹れる時に、試してみよう",
     topic: r.topic,
-    lead: "毎朝ひとつ、味を動かすコツ",
+    lead: "毎朝ひとつ、淹れ方のコツ",
     lines: growthCtaSlideLines(),
     // The series teaser, so a follow has a reason: the next episode's own
     // teaser line when its cover alone does not read (owner 2026-10-20:
