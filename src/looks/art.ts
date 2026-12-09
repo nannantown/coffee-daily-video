@@ -93,6 +93,14 @@ export const EPISODE_SUBJECT: Record<string, Subject> = {
   "i11-metal-filter": "metal-filter",
   "i12-soft-water": "water",
   "i13-iced-ratio": "iced",
+  // season two's new episodes (2026-12-09), aired right after i13
+  "i15-bloom-fresh": "bloom",
+  "i16-blade-grinder": "grinder",
+  "i17-cold-water": "iced",
+  "i18-press-bottom": "press",
+  "i19-storage": "cup",
+  "i20-big-batch": "drawdown",
+  "i21-acidity": "grinder",
   "i14-swirl": "dripper-top",
   "a01-tds": "cup",
   "a02-extraction-yield": "bed",
@@ -135,7 +143,7 @@ const PILLAR_TONES: Record<string, Tone> = {
 };
 
 // Term episodes, in curriculum order, each its own colour (cycled; neighbours differ).
-const TERM_EPISODES = ["b01-extraction", "b03-ratio", "b08-bloom", "b11-percolation-immersion", "i01-underextraction", "i02-overextraction", "a01-tds", "a02-extraction-yield", "a03-brew-chart", "a05-fines"];
+const TERM_EPISODES = ["b01-extraction", "b03-ratio", "b08-bloom", "b11-percolation-immersion", "i01-underextraction", "i02-overextraction", "i21-acidity", "a01-tds", "a02-extraction-yield", "a03-brew-chart", "a05-fines"];
 const TERM_TONES: Tone[] = [
   { accent: "#8A6A4A", field: "#D4C3B0", deep: "#4F3E2E" },
   { accent: "#5E7048", field: "#CBD3BD", deep: "#3E4A30" },
