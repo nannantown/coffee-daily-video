@@ -2,60 +2,6 @@
   "schemaVersion": 1,
   "videos": [
     {
-      "videoId": "zh5x0KvO3p0",
-      "videoUrl": "https://youtube.com/shorts/zh5x0KvO3p0",
-      "date": "2026-09-09",
-      "title": "【コーヒー豆知識】コロンビア8月生産が前年比12%減の速報・FNCが発表、豪雨とエルニーニョで通年1250万袋の見通し｜2026/09/09 #Shorts",
-      "titleTemplate": "standard",
-      "hashtags": [
-        "コーヒー",
-        "Coffee",
-        "コーヒー豆知識",
-        "スペシャルティコーヒー",
-        "カフェ",
-        "珈琲",
-        "CoffeeLovers",
-        "コーヒー好き",
-        "Shorts"
-      ],
-      "languages": [],
-      "projects": [
-        "品種",
-        "品種",
-        "品種"
-      ],
-      "durationSeconds": 56,
-      "discovery": {
-        "method": "official-src",
-        "description": "コロンビア連盟(FNC)月次生産統計と代表発言を確認、Cepea/USDA/現地報道でクロスチェック",
-        "sources": [
-          "https://www.investing.com/news/commodities-news/colombia-coffee-output-drops-12-in-august-on-weather-delays-93CH-4889955",
-          "https://federaciondecafeteros.org/estadisticas-cafeteras/",
-          "https://kfgo.com/2026/08/21/el-nino-not-quake-to-hit-colombian-coffee-harvest-sector-leader-says/",
-          "https://www.gcrmag.com/against-the-odds-where-coffee-production-is-booming/"
-        ],
-        "query": "FNC Colombia coffee production August 2026 Bahamon El Nino",
-        "freshness_hours": 96
-      },
-      "stats": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "updatedAt": "2026-09-23T01:36:01.158Z"
-      },
-      "instagram": {
-        "mediaId": "17918912088433624",
-        "permalink": "https://www.instagram.com/reel/DdDEn2oCunH/",
-        "views": 2,
-        "reach": 2,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0,
-        "updatedAt": "2026-09-23T01:36:01.159Z"
-      }
-    },
-    {
       "videoId": "5GFSvGc9fFY",
       "videoUrl": "https://youtube.com/shorts/5GFSvGc9fFY",
       "date": "2026-09-10",
@@ -4982,7 +4928,17 @@
         "updatedAt": null
       },
       "ytThumbnail": "set",
-      "instagram": null
+      "instagram": {
+        "mediaId": "18645515275042815",
+        "permalink": null,
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "updatedAt": null
+      }
     }
   ],
   "optimizationLog": [
