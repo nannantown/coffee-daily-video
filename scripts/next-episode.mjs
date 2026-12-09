@@ -32,6 +32,9 @@ if (process.argv.includes("--json")) {
   console.log(`  表紙 (word + ask, 変えない): ${ep.lesson.word}${ep.lesson.ask}`);
   console.log(`  変えること (hook, 変えない): ${ep.lesson.hook}`);
   console.log(`  こう変わる (topic): ${ep.lesson.topic}`);
+  // a second lap must not air the one-liner this episode aired with before (owner 2026-12-09; validate-content checks)
+  const before = (history.videos || []).filter((v) => v?.content?.episode === ep.id && typeof v.date === "string" && v.date < date);
+  for (const v of before) console.log(`  前に出た時 (${v.date}${v.content.fallback ? "・常備原稿" : ""}): 「${v.content.topic}」— この一言は使えない。別の言い方・別の切り口で`);
   console.log(`  理屈 (why): ${ep.lesson.why}`);
   console.log(`  抽出法: ${ep.lesson.method}${ep.fixedMethod ? "（固定。変えない）" : "（変えてよい）"}`);
   console.log(`  図解の型（案）: ${ep.lesson.visual.type}（${VISUAL_TYPES[ep.lesson.visual.type]}）`);

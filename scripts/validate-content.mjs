@@ -12,7 +12,8 @@
  * caption is an error (owner decision 2026-09-22, audience-growth phase).
  *
  * With the date check on, the lesson must also be today's episode of the series
- * (scripts/next-episode.mjs, from data/performance-history.json).
+ * (scripts/next-episode.mjs, from data/performance-history.json), and its
+ * one-liner (lesson.topic) must not be the one that episode already aired with.
  *
  * Exit 0 = renderable as-is. Exit 1 = fix the listed errors (the pipeline
  * would otherwise fall back to the evergreen lesson of today's episode).
@@ -26,6 +27,7 @@ import {
   episodeNumber,
   nextEpisode,
   validateDailyContent,
+  repeatProblems,
   buildCardsData,
   narrationLength,
   airDate,
@@ -52,6 +54,8 @@ try {
   const historyPath = join(rootDir, "data", "performance-history.json");
   const history = existsSync(historyPath) ? JSON.parse(readFileSync(historyPath, "utf-8")) : { videos: [] };
   result = validateDailyContent(content, skipDate ? {} : { today, expectedEpisode: nextEpisode(history, today)?.id });
+  // a second lap of an episode must not air the one-liner it aired with before (owner 2026-12-09)
+  if (!skipDate) result.errors.push(...repeatProblems(content, history, today));
 } catch (err) {
   console.error(`NG: validation crashed on ${contentPath}: ${JSON.stringify(String(err?.message ?? err))}`);
   process.exit(1);
