@@ -1,0 +1,69 @@
+# Puts the night routine's branch (routine-content-<air date>) on main.
+#
+# Why (owner 2026-12-09「おすすめで」): since the night of 2026-12-07 the cloud routine
+# can push a branch but cannot open or merge a pull request any more (GitHub API writes
+# are refused there) — 12-08 the PR stayed open (#280), 12-09 only the branch arrived,
+# and both mornings aired the stock lesson. Now the writer (Claude's routine, later
+# Muse) only pushes the branch; this job checks it with main's own scripts
+# (check-review, validate-content: scripts/merge-routine-content.mjs) and puts the
+# allowed files on main, then deletes the branch.
+#
+# Safe on purpose: the checkout is main and the branch's code is never run — the
+# script only `git show`s the few data files a routine may write. (A push-triggered
+# workflow file comes from the pushed commit; routine branches are cut from main, and
+# anyone who can push could already run a workflow, so this adds no new way in.)
+#
+# Not merged: an old or future date, after 08:10 JST on the air date, a file outside
+# the routine's list, a failed check, or the day already on main. Then 08:30 posts
+# the stock lesson of the day, as before.
+#
+# Off switch: repo variable ROUTINE_AUTO_MERGE=off.
+# By hand (e.g. a run that failed for a passing reason):
+#   gh workflow run merge-routine-content.yml -f branch=routine-content-YYYY-MM-DD
+name: Merge routine content
+
+on:
+  push:
+    branches: ["routine-content-*"]
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: "routine-content-YYYY-MM-DD"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: merge-routine-content
+  cancel-in-progress: false
+
+jobs:
+  merge:
+    if: vars.ROUTINE_AUTO_MERGE != 'off'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      BRANCH: ${{ github.event_name == 'workflow_dispatch' && inputs.branch || github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch the routine branch (read only — its code is never run)
+        id: fetch
+        run: |
+          if ! [[ "$BRANCH" =~ ^routine-content-[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
+            echo "::error title=Not merged::\"$BRANCH\" is not routine-content-YYYY-MM-DD"; exit 1
+          fi
+          if ! git fetch --no-tags --quiet origin "+refs/heads/$BRANCH:refs/remotes/origin/$BRANCH"; then
+            echo "::notice title=Nothing to do::$BRANCH is gone (already merged and deleted)"
+            echo "gone=true" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          echo "sha=$(git rev-parse "refs/remotes/origin/$BRANCH")" >> "$GITHUB_OUTPUT"
+      - name: Check with main's scripts and put it on main
+        if: steps.fetch.outputs.gone != 'true'
+        run: node scripts/merge-routine-content.mjs --branch="$BRANCH" --sha="${{ steps.fetch.outputs.sha }}"
