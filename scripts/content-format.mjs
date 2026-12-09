@@ -583,6 +583,24 @@ export function episodeQueue(history, today, curriculum = CURRICULUM) {
   return eps.map((_, i) => eps[(start + i) % eps.length]);
 }
 
+/**
+ * The day's one-liner (`lesson.topic`) must not be the one this episode already
+ * aired with (owner 2026-12-09: 12-08 re-aired 10-22's video word for word).
+ * A second lap of an episode says its answer another way, from another angle.
+ * Checked where the script is written (validate-content.mjs, and the merge of
+ * the routine's branch), not on the stock lesson, which stays as it is.
+ */
+export function repeatProblems(content, history, today) {
+  const lesson = content?.lesson;
+  if (!lesson?.episode || typeof lesson.topic !== "string") return [];
+  const norm = (t) => String(t).replace(/[\s、。，．,.!！?？・「」『』（）()]/g, "");
+  const videos = Array.isArray(history?.videos) ? history.videos : [];
+  return videos
+    .filter((v) => typeof v?.date === "string" && (!today || v.date < today) && v?.content?.episode === lesson.episode)
+    .filter((v) => typeof v.content.topic === "string" && norm(v.content.topic) === norm(lesson.topic))
+    .map((v) => `lesson.topic ${quote(lesson.topic)} is what this episode already aired with on ${v.date} — say the answer another way, from another angle (a second lap must not look like a re-post)`);
+}
+
 export function nextEpisode(history, today, curriculum = CURRICULUM) {
   return episodeQueue(history, today, curriculum)[0];
 }

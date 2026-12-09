@@ -27,6 +27,7 @@ import {
   followingEpisode,
   teaserOf,
   nextEpisode,
+  repeatProblems,
   growthCtaCaptionLines,
   kanjiNumber,
   recipeNumberReason,
@@ -226,6 +227,22 @@ test("200 days of posts air the whole series in order, season after season, unde
     history.videos.push({ date: iso(i), content: { episode: ep.id } });
     history.videos = history.videos.filter((v) => v.date >= iso(i - 90)); // record-upload keeps 90 days
   }
+});
+
+test("a second lap of an episode cannot air the one-liner it aired with before (owner 2026-12-09)", () => {
+  const history = {
+    videos: [
+      { date: "2026-10-22", content: { episode: "i12-soft-water", topic: "軟水は酸味、硬水は苦み" } },
+      { date: "2026-10-23", content: { episode: "i13-iced-ratio", topic: "冷やしても薄まりにくい" } },
+    ],
+  };
+  const lesson = (episode, topic) => ({ lesson: { episode, topic } });
+  // 12-08 re-aired 10-22 word for word
+  assert.match(repeatProblems(lesson("i12-soft-water", "軟水は酸味、硬水は苦み"), history, "2026-12-08").join(), /already aired with on 2026-10-22/);
+  assert.equal(repeatProblems(lesson("i12-soft-water", "軟水は酸味 硬水は苦み。"), history, "2026-12-08").length, 1, "spaces and marks do not make it new");
+  assert.deepEqual(repeatProblems(lesson("i12-soft-water", "硬水だと苦みが目立つ"), history, "2026-12-08"), []);
+  assert.deepEqual(repeatProblems(lesson("i13-iced-ratio", "軟水は酸味、硬水は苦み"), history, "2026-12-08"), [], "only the same episode counts");
+  assert.deepEqual(repeatProblems(lesson("i12-soft-water", "軟水は酸味、硬水は苦み"), history, "2026-10-22"), [], "today's own post is not a repeat");
 });
 
 test("a missed routine airs the next episode's own lesson (the fallback follows the curriculum)", () => {
