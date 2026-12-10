@@ -1,84 +1,84 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "format": "brew-lesson",
+  "trial": "coffee-trial-2-brew-basics",
   "lesson": {
-    "ask": "時は？",
-    "core": "ガスが抜けた豆はあまり膨らまない",
-    "effect": [
-      {
-        "label": "よく膨らむ",
-        "taste": "香りが立つ"
-      },
-      {
-        "label": "膨らまない",
-        "taste": "香りが抜けて味がぼやける"
-      }
-    ],
-    "episode": "i15-bloom-fresh",
-    "hook": "膨らみで豆の古さを見る",
-    "method": "origami",
+    "episode": "i16-blade-grinder",
+    "pillar": "gear",
+    "method": "paper-drip",
+    "scene": "hot",
+    "word": "臼式",
+    "ask": "のミルに替えると？",
+    "hook": "臼式のミルに替える",
+    "topic": "苦みと酸味がやわらぎやすい",
+    "why": "粒の大きさがばらつくと、成分の出方もばらつく",
+    "core": "粒がそろうと、成分の出方が安定する",
     "motion": {
+      "type": "dissolve",
+      "shade": {
+        "from": 60,
+        "to": 45
+      },
       "meters": [
         {
-          "from": 30,
-          "label": "香り",
-          "to": 70
+          "label": "苦み",
+          "from": 65,
+          "to": 30
         },
         {
-          "from": 20,
-          "label": "ガス",
-          "to": 80
+          "label": "酸味",
+          "from": 55,
+          "to": 30
         }
-      ],
-      "shade": {
-        "from": 45,
-        "to": 55
+      ]
+    },
+    "effect": [
+      {
+        "label": "臼式で挽く",
+        "taste": "味がまとまる"
       },
-      "type": "meter"
-    },
-    "narration": {
-      "effect": "よく膨らむ豆は香りが立ちます。膨らまない豆は古くて、味がぼやけます。",
-      "tips": "膨らまない時は焙煎日を見て新しい豆にしましょう。味がぼやけた時はミルクを合わせましょう。",
-      "title": "挽きたての粉でも膨らまないのは、豆が古いサインです。香りが抜けて味がぼやけます。",
-      "visual": "新しい豆はよく膨らみます。古い豆はほとんど膨らみません。",
-      "why": "お湯を注ぐとガスが出て膨らみます。日がたつとガスも香りも抜けます。"
-    },
-    "pillar": "trouble",
-    "scene": "hot",
-    "sources": [
-      "https://methodicalcoffee.com/blogs/coffee-culture/coffee-bloom-explained?srsltid=AfmBOorAwePBfQp8JVEgw8R7AYK_Z3ulUJsfiSqW9qJCQq79BqQE5zBv",
-      "https://caffeinenco.com/journal/why-is-my-coffee-foamy/",
-      "https://dailybrewer.com/how-long-do-coffee-beans-last/",
-      "https://www.homecoffeeexperts.com/articles/storing-coffee-beans.html"
+      {
+        "label": "刃で刻む",
+        "taste": "苦みも酸味も出る"
+      }
     ],
     "tips": [
       {
-        "fix": "焙煎日を見て新しい豆にする",
-        "problem": "膨らまない時"
+        "problem": "プロペラ式なら",
+        "fix": "短時間ずつ挽いて合間に振る"
       },
       {
-        "fix": "ミルクでまろやかにする",
-        "problem": "味がぼやけた時"
+        "problem": "苦みが強い時",
+        "fix": "茶こしで細かい粉を取り除く"
       }
     ],
-    "topic": "香りが抜けて、味がぼやける",
     "visual": {
-      "caption": "膨らむほど新しい豆",
+      "type": "compare",
+      "caption": "粒がそろうほど、味が安定する",
       "left": {
-        "label": "古い豆",
-        "result": "ほとんど膨らまない",
+        "label": "プロペラ式",
+        "result": "粒がばらつく",
         "strength": 2
       },
-      "pick": "right",
       "right": {
-        "label": "新しい豆",
-        "result": "よく膨らむ",
+        "label": "臼式",
+        "result": "粒がそろいやすい",
         "strength": 3
       },
-      "type": "compare"
+      "pick": "right"
     },
-    "why": "ガスが出て膨らむが、焙煎から日がたつと抜ける",
-    "word": "膨らまない"
-  },
-  "trial": "coffee-trial-2-brew-basics"
+    "narration": {
+      "title": "臼式に替えると、苦みと酸味がやわらぎやすくなります。",
+      "why": "臼式は豆を一定のすき間で挽き、プロペラ式は刃で刻みます。",
+      "visual": "プロペラ式で刻むと粒がばらつき、細かい粒からは苦みが、粗い粒からは酸味が出やすくなります。",
+      "effect": "臼式だと粒がそろいやすく、味がまとまりやすくなります。プロペラ式で刻むと苦みも酸味も出やすくなります。",
+      "tips": "プロペラ式なら、短時間ずつ挽き、合間にミルを振りましょう。苦みが強ければ、茶こしで細かい粉を取り除きましょう。"
+    },
+    "sources": [
+      "https://www.seattlecoffeegear.com/blogs/learning-center/burr-grinder-vs-blade-grinder",
+      "https://www.breville.com/en-us/blog/coffee-and-espresso/how-to-make-the-best-coffee-at-home",
+      "https://coffeegrinderguide.com/blade-for-grinder/",
+      "https://kruveincer.com/blog/how-to-use-coffee-bean-sifter-even-extraction"
+    ]
+  }
 }
