@@ -1,84 +1,76 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "format": "brew-lesson",
-  "trial": "coffee-trial-2-brew-basics",
   "lesson": {
-    "episode": "i16-blade-grinder",
-    "pillar": "gear",
-    "method": "paper-drip",
-    "scene": "hot",
-    "word": "臼式",
-    "ask": "のミルに替えると？",
-    "hook": "臼式のミルに替える",
-    "topic": "苦みと酸味がやわらぎやすい",
-    "why": "粒の大きさがばらつくと、成分の出方もばらつく",
-    "core": "粒がそろうと、成分の出方が安定する",
-    "motion": {
-      "type": "dissolve",
-      "shade": {
-        "from": 60,
-        "to": 45
-      },
-      "meters": [
-        {
-          "label": "苦み",
-          "from": 65,
-          "to": 30
-        },
-        {
-          "label": "酸味",
-          "from": 55,
-          "to": 30
-        }
-      ]
-    },
+    "episode": "i17-cold-water",
+    "pillar": "temp",
+    "method": "cold-brew",
+    "scene": "iced",
+    "word": "冷たい水",
+    "ask": "で淹れると？",
+    "hook": "冷蔵庫で水に浸して出す",
+    "topic": "酸味が穏やかなアイスに",
+    "why": "冷たい水では酸味の成分が出にくい",
     "effect": [
       {
-        "label": "臼式で挽く",
-        "taste": "味がまとまる"
+        "label": "水に浸す",
+        "taste": "酸味が穏やか"
       },
       {
-        "label": "刃で刻む",
-        "taste": "苦みも酸味も出る"
+        "label": "お湯で淹れる",
+        "taste": "酸味が際立つ"
       }
     ],
     "tips": [
       {
-        "problem": "プロペラ式なら",
-        "fix": "短時間ずつ挽いて合間に振る"
+        "problem": "薄い時",
+        "fix": "次は粉を多めにする"
       },
       {
-        "problem": "苦みが強い時",
-        "fix": "茶こしで細かい粉を取り除く"
+        "problem": "濃い時",
+        "fix": "次は水を多めにする"
       }
     ],
-    "visual": {
+    "core": "冷たい水でゆっくり出すと酸味が穏やかに",
+    "motion": {
       "type": "compare",
-      "caption": "粒がそろうほど、味が安定する",
-      "left": {
-        "label": "プロペラ式",
-        "result": "粒がばらつく",
-        "strength": 2
+      "shade": {
+        "from": 60,
+        "to": 55
       },
-      "right": {
-        "label": "臼式",
-        "result": "粒がそろいやすい",
-        "strength": 3
-      },
-      "pick": "right"
+      "meters": [
+        {
+          "label": "酸味",
+          "from": 65,
+          "to": 35
+        }
+      ]
+    },
+    "visual": {
+      "type": "scale",
+      "caption": "冷たい水だと酸味は控えめな側",
+      "label": "酸味",
+      "zones": [
+        "控えめ",
+        "ふつう",
+        "際立つ"
+      ],
+      "from": 65,
+      "to": 35
     },
     "narration": {
-      "title": "臼式に替えると、苦みと酸味がやわらぎやすくなります。",
-      "why": "臼式は豆を一定のすき間で挽き、プロペラ式は刃で刻みます。",
-      "visual": "プロペラ式で刻むと粒がばらつき、細かい粒からは苦みが、粗い粒からは酸味が出やすくなります。",
-      "effect": "臼式だと粒がそろいやすく、味がまとまりやすくなります。プロペラ式で刻むと苦みも酸味も出やすくなります。",
-      "tips": "プロペラ式なら、短時間ずつ挽き、合間にミルを振りましょう。苦みが強ければ、茶こしで細かい粉を取り除きましょう。"
+      "title": "粉を冷たい水に浸すと？酸味が穏やかなアイスコーヒーになりやすいです。",
+      "why": "粉と水の割合が同じでも、冷たい水では酸味の成分が出にくいからです。粉を水に浸し、容器ごと冷蔵庫に入れてゆっくり抽出します。",
+      "visual": "酸味はお湯では際立つ側に、冷たい水では控えめな側に寄りやすいです。",
+      "effect": "水に浸すと、酸味が穏やかになりやすいです。お湯で淹れると、酸味が際立ちやすいです。",
+      "tips": "薄ければ、次回は粉を多めにします。濃ければ、次回は水を多めにします。"
     },
     "sources": [
-      "https://www.seattlecoffeegear.com/blogs/learning-center/burr-grinder-vs-blade-grinder",
-      "https://www.breville.com/en-us/blog/coffee-and-espresso/how-to-make-the-best-coffee-at-home",
-      "https://coffeegrinderguide.com/blade-for-grinder/",
-      "https://kruveincer.com/blog/how-to-use-coffee-bean-sifter-even-extraction"
+      "https://www.nature.com/articles/s41598-018-34392-w",
+      "https://www.takashimaya.co.jp/shopping/product.html?p_cd=0001081994&sub_cd=003&n_cd=0",
+      "https://www.coffee.wiki/articles/brewing-methods/coffee-to-water-ratios/",
+      "https://www.nature.com/articles/s41598-019-44886-w"
     ]
-  }
+  },
+  "trial": "coffee-trial-2-brew-basics"
 }
