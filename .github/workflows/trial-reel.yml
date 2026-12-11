@@ -1,0 +1,61 @@
+name: Post Trial Reel (manual)
+
+# Posts one Trial Reel (shown to non-followers first) to
+# @open_ground_coffee_roasters via the Graph API trial_params.
+# Manual dispatch only; the daily pipeline is untouched.
+
+on:
+  workflow_dispatch:
+    inputs:
+      video_url:
+        description: "Public URL of the MP4 to post as a trial reel"
+        required: true
+      caption:
+        description: "Caption text"
+        required: true
+      strategy:
+        description: "Graduation strategy"
+        type: choice
+        options:
+          - MANUAL
+          - SS_PERFORMANCE
+        default: MANUAL
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  trial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Download video
+        run: |
+          mkdir -p output
+          curl -fL "$VIDEO_URL" -o output/trial.mp4
+          ls -la output/trial.mp4
+        env:
+          VIDEO_URL: ${{ inputs.video_url }}
+
+      - name: Write caption file
+        run: printf '%s' "$CAPTION" > output/trial-caption.txt
+        env:
+          CAPTION: ${{ inputs.caption }}
+
+      - name: Post trial reel
+        run: >-
+          node scripts/post-trial-reel.mjs
+          --file=output/trial.mp4
+          --caption-file=output/trial-caption.txt
+          --strategy=${{ inputs.strategy }}
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+          FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
