@@ -10,8 +10,8 @@ on:
       video_url:
         description: "Public URL of the MP4 to post as a trial reel"
         required: true
-      caption:
-        description: "Caption text"
+      caption_url:
+        description: "Public URL of a UTF-8 text file with the caption"
         required: true
       strategy:
         description: "Graduation strategy"
@@ -44,10 +44,12 @@ jobs:
         env:
           VIDEO_URL: ${{ inputs.video_url }}
 
-      - name: Write caption file
-        run: printf '%s' "$CAPTION" > output/trial-caption.txt
+      - name: Download caption
+        run: |
+          curl -fL "$CAPTION_URL" -o output/trial-caption.txt
+          head -c 200 output/trial-caption.txt
         env:
-          CAPTION: ${{ inputs.caption }}
+          CAPTION_URL: ${{ inputs.caption_url }}
 
       - name: Post trial reel
         run: >-
