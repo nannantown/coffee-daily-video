@@ -1,76 +1,96 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "format": "brew-lesson",
   "lesson": {
-    "episode": "i17-cold-water",
-    "pillar": "temp",
-    "method": "cold-brew",
-    "scene": "iced",
-    "word": "冷たい水",
-    "ask": "で淹れると？",
-    "hook": "冷蔵庫で水に浸して出す",
-    "topic": "酸味が穏やかなアイスに",
-    "why": "冷たい水では酸味の成分が出にくい",
+    "episode": "i18-press-bottom",
+    "pillar": "gear",
+    "method": "french-press",
+    "scene": "hot",
+    "word": "最後まで",
+    "ask": "注ぐと？",
+    "hook": "プレスの底の粉を残す",
+    "topic": "ざらつきや苦味を感じる",
+    "why": "底に細かい粉がたまっている",
     "effect": [
       {
-        "label": "水に浸す",
-        "taste": "酸味が穏やか"
+        "label": "一口分残す",
+        "taste": "ざらつきが減る"
       },
       {
-        "label": "お湯で淹れる",
-        "taste": "酸味が際立つ"
+        "label": "最後まで注ぐ",
+        "taste": "ざらつきと苦味"
       }
     ],
     "tips": [
       {
-        "problem": "薄い時",
-        "fix": "次は粉を多めにする"
+        "problem": "ざらつきが気になる時",
+        "fix": "金属の網をゆっくり下げる"
       },
       {
-        "problem": "濃い時",
-        "fix": "次は水を多めにする"
+        "problem": "苦味が気になる時",
+        "fix": "淹れたらすぐ別の器へ"
       }
     ],
-    "core": "冷たい水でゆっくり出すと酸味が穏やかに",
+    "core": "最後の一口分を残すとざらつきが減る",
     "motion": {
-      "type": "compare",
+      "type": "liquid",
       "shade": {
-        "from": 60,
+        "from": 70,
         "to": 55
       },
       "meters": [
         {
-          "label": "酸味",
-          "from": 65,
-          "to": 35
+          "label": "ざらつき",
+          "from": 70,
+          "to": 25
+        },
+        {
+          "label": "苦味",
+          "from": 60,
+          "to": 40
         }
       ]
     },
     "visual": {
       "type": "scale",
-      "caption": "冷たい水だと酸味は控えめな側",
-      "label": "酸味",
+      "caption": "最後の一口分を残す",
+      "label": "ざらつき",
       "zones": [
-        "控えめ",
+        "少ない",
         "ふつう",
-        "際立つ"
+        "多い"
       ],
-      "from": 65,
-      "to": 35
+      "from": 70,
+      "to": 25
     },
     "narration": {
-      "title": "粉を冷たい水に浸すと？酸味が穏やかなアイスコーヒーになりやすいです。",
-      "why": "粉と水の割合が同じでも、冷たい水では酸味の成分が出にくいからです。粉を水に浸し、容器ごと冷蔵庫に入れてゆっくり抽出します。",
-      "visual": "酸味はお湯では際立つ側に、冷たい水では控えめな側に寄りやすいです。",
-      "effect": "水に浸すと、酸味が穏やかになりやすいです。お湯で淹れると、酸味が際立ちやすいです。",
-      "tips": "薄ければ、次回は粉を多めにします。濃ければ、次回は水を多めにします。"
+      "premise": "フレンチプレスは粉をお湯に浸し、金属の網で押さえてから注ぐ器具です。",
+      "title": "底にたまった粉までカップに入り、ざらつきや苦味を感じやすくなります。",
+      "why": "底の細かい粉が最後に流れ込み、カップでも味が出続けます。",
+      "visual": "注ぎ切るとざらつきが多くなり、一口分残すと少なくなります。",
+      "effect": "一口分残すとざらつきが減り、注ぎ切ると苦味も感じやすくなります。",
+      "tips": "網はゆっくり下げ、苦味が気になる時はすぐに別の器へ移します。そのときも一口分残します。"
     },
     "sources": [
-      "https://www.nature.com/articles/s41598-018-34392-w",
-      "https://www.takashimaya.co.jp/shopping/product.html?p_cd=0001081994&sub_cd=003&n_cd=0",
-      "https://www.coffee.wiki/articles/brewing-methods/coffee-to-water-ratios/",
-      "https://www.nature.com/articles/s41598-019-44886-w"
-    ]
+      "https://fronkeyworks.com/coffeecorner/guides/french-press/",
+      "https://dripanddose.com/guides/how-to-make-french-press-coffee",
+      "https://podiumcoffeeclub.com/blogs/blog/french-press-sediment"
+    ],
+    "premise": {
+      "term": "フレンチプレス",
+      "say": "粉を浸し、金属の網で押さえて淹れる",
+      "visual": {
+        "type": "flow",
+        "caption": "網で粉を押さえる",
+        "brewers": [
+          {
+            "shape": "immersion",
+            "label": "プレス",
+            "note": "底に粉がたまる"
+          }
+        ]
+      }
+    }
   },
   "trial": "coffee-trial-2-brew-basics"
 }
