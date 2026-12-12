@@ -211,7 +211,18 @@ jobs:
           esac
 
       - name: Run pipeline
-        run: node scripts/pipeline.mjs ${{ steps.mode.outputs.args }}
+        run: |
+          node scripts/build-asairi-followup.mjs
+          node scripts/generate-audio.mjs --data=data/asairi-followup-v1.json
+          node scripts/generate-bgm.mjs
+          node scripts/build-asairi-followup.mjs --durations=output/audio-durations.json
+          npx remotion render CoffeeCardsVideo output/coffee-asairi.mp4 --props=output/asairi-followup-props.json
+          mkdir -p output/previews
+          ffmpeg -v error -ss 2 -i output/coffee-asairi.mp4 -frames:v 1 output/previews/01.png
+          ffmpeg -v error -ss 15 -i output/coffee-asairi.mp4 -frames:v 1 output/previews/02.png
+          ffmpeg -v error -ss 30 -i output/coffee-asairi.mp4 -frames:v 1 output/previews/03.png
+          cp data/asairi-followup-v1.json output/trending-data.json
+          echo '{}' > output/captions.json
         env:
           TZ: Asia/Tokyo
           AIVIS_READY: ${{ steps.aivis-wait.outcome }}
