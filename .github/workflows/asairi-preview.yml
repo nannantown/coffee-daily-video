@@ -1,0 +1,130 @@
+name: Asairi Follow-up Preview
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      AIVIS_VERSION: cpu-1.3.0
+      AIVIS_MORIOKI_UUID: baaae3c0-7b22-4605-8ba5-80c959b41a48
+      TTS_VOICE: morioki
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Restore AivisSpeech models cache
+        id: aivis-cache
+        timeout-minutes: 3
+        continue-on-error: true
+        uses: actions/cache/restore@v5
+        with:
+          path: |
+            ~/aivis-data/Models
+            ~/aivis-data/BertModelCaches
+          key: aivis-${{ env.AIVIS_VERSION }}-${{ env.AIVIS_MORIOKI_UUID }}
+
+      - name: Start AivisSpeech Engine (background)
+        timeout-minutes: 1
+        run: node scripts/aivis-engine.mjs start
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install Japanese fonts and ffmpeg
+        timeout-minutes: 6
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-cjk fonts-noto-cjk-extra ffmpeg
+          fc-cache -f
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build initial props
+        run: node scripts/build-asairi-followup.mjs
+
+      - name: Wait for AivisSpeech Engine (morioki)
+        id: aivis-wait
+        timeout-minutes: 5
+        run: node scripts/aivis-engine.mjs wait
+
+      - name: Generate narration and background music
+        env:
+          AIVIS_READY: ${{ steps.aivis-wait.outcome }}
+        run: |
+          node scripts/generate-audio.mjs --data=data/asairi-followup-v2.json
+          node scripts/generate-bgm.mjs
+
+      - name: Rebuild props with narration durations
+        run: node scripts/build-asairi-followup.mjs --durations=output/audio-durations.json
+
+      - name: Render preview
+        run: npx remotion render CoffeeCardsVideo output/asairi-followup-v2.mp4 --props=output/asairi-followup-props.json
+
+      - name: Verify video frames and narration
+        run: |
+          set -euo pipefail
+          mkdir -p output/asairi-followup-v2-frames
+          node --input-type=module <<'NODE' > output/asairi-followup-v2-frame-times.txt
+          import { readFileSync } from 'node:fs';
+          const { timeline } = JSON.parse(readFileSync('output/asairi-followup-props.json', 'utf8'));
+          let start = 0;
+          for (const frames of [...timeline.slides, timeline.ending]) {
+            console.log((start + frames / 2) / 30);
+            start += frames;
+          }
+          NODE
+          i=0
+          while read -r time; do
+            i=$((i + 1))
+            ffmpeg -v error -ss "$time" -i output/asairi-followup-v2.mp4 -frames:v 1 "output/asairi-followup-v2-frames/$(printf '%02d' "$i").png"
+            test -s "output/asairi-followup-v2-frames/$(printf '%02d' "$i").png"
+          done < output/asairi-followup-v2-frame-times.txt
+          for file in public/audio/project-{1..5}.mp3 public/audio/ending.mp3 output/asairi-followup-v2.mp4; do
+            volume=$(ffmpeg -hide_banner -i "$file" -vn -af volumedetect -f null - 2>&1 | sed -n 's/.*max_volume: \([^ ]*\) dB.*/\1/p')
+            if ! awk -v volume="$volume" 'BEGIN { exit !(volume != "" && volume != "-inf" && volume + 0 > -50) }'; then
+              echo "::error::Missing or silent audio: $file (max volume: $volume dB)"
+              exit 1
+            fi
+          done
+
+      - name: Upload preview artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: asairi-followup-v2
+          path: |
+            output/asairi-followup-v2.mp4
+            output/asairi-followup-v2-frames/*.png
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Check AivisSpeech models for the cache
+        id: aivis-final
+        if: always() && steps.aivis-wait.outcome == 'success' && steps.aivis-cache.outputs.cache-hit != 'true'
+        timeout-minutes: 1
+        continue-on-error: true
+        run: |
+          curl -sf -m 10 localhost:10101/speakers | jq -e 'any(.[]; .name == "morioki")' >/dev/null
+          sudo chmod -R a+rX ~/aivis-data
+          echo "ok=true" >> "$GITHUB_OUTPUT"
+
+      - name: Save AivisSpeech models cache
+        if: always() && steps.aivis-final.outputs.ok == 'true'
+        timeout-minutes: 3
+        continue-on-error: true
+        uses: actions/cache/save@v5
+        with:
+          path: |
+            ~/aivis-data/Models
+            ~/aivis-data/BertModelCaches
+          key: aivis-${{ env.AIVIS_VERSION }}-${{ env.AIVIS_MORIOKI_UUID }}

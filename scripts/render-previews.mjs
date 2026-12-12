@@ -47,8 +47,9 @@ async function main() {
   let start = 0;
   const files = [];
   for (let i = 0; i < segments.length; i++) {
-    // late enough that every Reveal has finished, early enough to stay in the segment
-    const frame = start + Math.min(segments[i] - 1, 48);
+    // Lab diagrams and the why card reveal their final text as late as frame
+    // 118. Capture the completed card while staying inside short segments.
+    const frame = start + Math.min(segments[i] - 1, 120);
     const output = join(outDir, `slide-${String(i + 1).padStart(2, "0")}.png`);
     await renderStill({ composition, serveUrl, output, frame, inputProps: props, imageFormat: "png", browserExecutable });
     console.log(`  segment ${i + 1}/${segments.length} (frame ${frame}) → ${output}`);

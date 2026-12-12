@@ -98,6 +98,8 @@ export const DIAGRAM_HEIGHT = { compare: 585, graph: 576, flow: 580, scale: 0 };
 export const DIAGRAM_TOP = 650;
 /** The hand-drawn gauge (scale diagrams): centre, radius; its caption starts under the needle hub. */
 export const GAUGE = { cy: 1090, r: 360 };
+/** Leave room above the gauge's upper zone label for a wrapped heading. */
+export const scaleHeadingSize = (heading) => headingBottom(heading) > 590 ? 72 : HEADING.size;
 export const SCALE_CAPTION_TOP = GAUGE.cy + 34 + 26;
 export const captionSize = (type) => (type === "scale" ? 64 : 48); // under a tall diagram the caption steps down
 export const NOTE_SIZE = 40; // the reason line (30pt minimum)
@@ -416,7 +418,7 @@ export function layoutProblems(data, vessels) {
     const h = classicSceneHeight(scenes[i]);
     if (h > CLASSIC.column) out.push(`classic cards: scene ${i + 1} is ${h}px tall (max ${CLASSIC.column})`);
   });
-  box("ending: next", { top: L.end.nextTop, bottom: L.end.nextBottom, left: MARGIN, right: L.end.lowRight });
+  if (data.ending.next) box("ending: next", { top: L.end.nextTop, bottom: L.end.nextBottom, left: MARGIN, right: L.end.lowRight });
   box("ending: signature", { top: L.end.signatureTop, bottom: L.end.bottom, left: MARGIN, right: L.end.lowRight });
   return out;
 }

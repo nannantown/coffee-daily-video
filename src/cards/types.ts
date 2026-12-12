@@ -44,7 +44,8 @@ export interface LessonMotion {
 export interface LessonEffectSlide {
   kind: "lesson-effect";
   heading: string;
-  sides: { label: string; taste: string }[]; // [today's move, the other way]
+  sides: { label: string; taste: string }[]; // today's move first unless todaySide is set
+  todaySide?: 0 | 1;
   narration: string;
 }
 

@@ -179,6 +179,7 @@ export function lookEpisode(look: Look, slides: CardSlide[]): LookEpisode {
     core: why?.kind === "lesson-why" ? why.core : undefined,
     motion: why?.kind === "lesson-why" ? why.motion : undefined,
     effect: effect?.kind === "lesson-effect" ? effect.sides : [],
+    todaySide: effect?.kind === "lesson-effect" ? effect.todaySide : undefined,
     ...tone,
     plate: `${look}-${subjectFor(title.episode)}.png`,
     art: title.art,

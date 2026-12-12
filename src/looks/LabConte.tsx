@@ -10,7 +10,7 @@ import { PaperGrain, PencilMotion } from "./PencilMotion";
 import { SceneArt } from "./SceneArt";
 import { NEUTRAL_ART } from "./art-words.mjs";
 import { subjectFor, withTo } from "./art";
-import { COLUMN, DIAGRAM_SIZE, DIAGRAM_TOP, GAUGE, SCALE_DOODLE, EFFECT, END, LOW_COLUMN, LOW_Y, MARGIN, NOTE_SIZE, SCENE, TIPS, effectLayout, endLayout, sceneLayout, tipsLayout, visualLayout } from "./safe-layout.mjs";
+import { COLUMN, DIAGRAM_SIZE, DIAGRAM_TOP, GAUGE, SCALE_DOODLE, EFFECT, END, LOW_COLUMN, LOW_Y, MARGIN, NOTE_SIZE, SCENE, TIPS, effectLayout, endLayout, scaleHeadingSize, sceneLayout, tipsLayout, visualLayout } from "./safe-layout.mjs";
 
 /**
  * The lab look (ラボノート, owner's pick 2026-09-26), every scene after the
@@ -70,7 +70,7 @@ export const LabFrame: React.FC<{ children: React.ReactNode; beans?: boolean; sp
 };
 
 /** Small grey label + hairline, then the big heading with the accent underline. */
-export const LabHeading: React.FC<{ label: string; heading: string; accent: string; centerLabel?: boolean }> = ({ label, heading, accent, centerLabel }) => (
+export const LabHeading: React.FC<{ label: string; heading: string; accent: string; centerLabel?: boolean; headingSize?: number }> = ({ label, heading, accent, centerLabel, headingSize = LAB_TYPE.head }) => (
   <>
     <In at={0} style={{ top: 290, left: 96, right: 96 }}>
       {centerLabel ? (
@@ -87,7 +87,7 @@ export const LabHeading: React.FC<{ label: string; heading: string; accent: stri
       )}
     </In>
     <In at={4} style={{ top: 372, left: 96, right: 96 }}>
-      <span style={{ ...T(LAB_TYPE.head, 700, INK), borderBottom: `4px solid ${accent}`, paddingBottom: 6 }}>{heading}</span>
+      <span style={{ ...T(headingSize, 700, INK), borderBottom: `4px solid ${accent}`, paddingBottom: 6 }}>{heading}</span>
     </In>
   </>
 );
@@ -167,9 +167,10 @@ const Gauge: React.FC<{ v: Extract<LessonVisualSlide["visual"], { type: "scale" 
 export const LabVisualConte: React.FC<{ ep: LookEpisode; slide: Pick<LessonVisualSlide, "heading" | "visual">; title?: string; note?: string }> = ({ ep, slide, title, note = ep.why }) => {
   const v = slide.visual;
   const L = visualLayout({ type: v.type, caption: v.caption, why: note });
+  const heading = title ?? `${ep.word}${ep.ask}`;
   return (
     <LabFrame sprig={false}>
-      <LabHeading label={slide.heading} heading={title ?? `${ep.word}${ep.ask}`} accent={ep.accent} />
+      <LabHeading label={slide.heading} heading={heading} accent={ep.accent} headingSize={v.type === "scale" ? scaleHeadingSize(heading) : undefined} />
       {v.type === "scale" ? (
         <Gauge v={v} accent={ep.accent} />
       ) : (
@@ -224,8 +225,8 @@ export const LabEffectConte: React.FC<{ ep: LookEpisode }> = ({ ep }) => {
   const today = m ? m.shade.to : 45;
   const other = m ? Math.max(5, Math.min(95, 2 * m.shade.from - m.shade.to)) : 70;
   const rows = [
-    { ...ep.effect[0], shade: interpolate(f, [20, 70], [m?.shade.from ?? today, today], { ...clamp, easing: inOut }) },
-    { ...ep.effect[1], shade: interpolate(f, [34, 84], [m?.shade.from ?? other, other], { ...clamp, easing: inOut }) },
+    { ...ep.effect[0], shade: interpolate(f, [20, 70], [m?.shade.from ?? today, ep.todaySide === 1 ? other : today], { ...clamp, easing: inOut }) },
+    { ...ep.effect[1], shade: interpolate(f, [34, 84], [m?.shade.from ?? other, ep.todaySide === 1 ? today : other], { ...clamp, easing: inOut }) },
   ];
   const L = effectLayout(rows);
   return (

@@ -41,6 +41,7 @@ export interface LookEpisode {
   hook: string;
   why: string;
   effect: { label: string; taste: string }[];
+  todaySide?: 0 | 1; // index of the recommended move; defaults to the first row
   accent: string; // lab: the one accent colour
   field: string; // still: background
   deep: string; // still: text in a deeper shade of the same hue
@@ -168,7 +169,7 @@ const LabCover: React.FC<{ ep: LookEpisode }> = ({ ep }) => (
       <div style={type("aux", 500, GREY)}>いつも</div>
       <svg width={40} height={110} viewBox="0 0 40 110"><path d="M20 6 V100 M8 86 L20 102 L32 86" stroke={GREY} strokeWidth={3} fill="none" strokeLinecap="round" /></svg>
       <svg width={60} height={60} viewBox="0 0 60 60"><path d="M26 52 c 8 -10 -8 -16 0 -26" stroke={GREY} strokeWidth={3} fill="none" strokeLinecap="round" opacity={0.6} /></svg>
-      <div style={type("aux", 500, ep.accent)}>{ep.effect[0]?.label}</div>
+      <div style={type("aux", 500, ep.accent)}>{ep.effect[ep.todaySide ?? 0]?.label}</div>
     </In>
     ) : null}
   </AbsoluteFill>

@@ -110,6 +110,7 @@ export const EPISODE_SUBJECT: Record<string, Subject> = {
   "a06-drawdown": "drawdown",
   "a07-pour-height": "pour-high",
   "a08-light-roast-hot": "beans-light",
+  "asairi-followup-v2": "beans-light",
   "a09-one-change": "notebook",
   "a10-uneven": "dripper-top",
   "a11-flow-speed": "drawdown",
