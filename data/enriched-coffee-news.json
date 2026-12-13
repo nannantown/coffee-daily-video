@@ -1,96 +1,82 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "format": "brew-lesson",
   "lesson": {
-    "episode": "i18-press-bottom",
-    "pillar": "gear",
-    "method": "french-press",
-    "scene": "hot",
-    "word": "最後まで",
-    "ask": "注ぐと？",
-    "hook": "プレスの底の粉を残す",
-    "topic": "ざらつきや苦味を感じる",
-    "why": "底に細かい粉がたまっている",
+    "ask": "に入れると？",
+    "core": "冷えたまま開けると水滴が付く",
     "effect": [
       {
-        "label": "一口分残す",
-        "taste": "ざらつきが減る"
+        "label": "暗所に置く",
+        "taste": "香りが残りやすい"
       },
       {
-        "label": "最後まで注ぐ",
-        "taste": "ざらつきと苦味"
+        "label": "冷蔵庫に置く",
+        "taste": "香りも味もぼやける"
       }
     ],
-    "tips": [
-      {
-        "problem": "ざらつきが気になる時",
-        "fix": "金属の網をゆっくり下げる"
-      },
-      {
-        "problem": "苦味が気になる時",
-        "fix": "淹れたらすぐ別の器へ"
-      }
-    ],
-    "core": "最後の一口分を残すとざらつきが減る",
+    "episode": "i19-storage",
+    "hook": "豆を密閉して暗い所に置く",
+    "method": "v60",
     "motion": {
-      "type": "liquid",
+      "type": "meter",
       "shade": {
-        "from": 70,
-        "to": 55
+        "from": 50,
+        "to": 50
       },
       "meters": [
         {
-          "label": "ざらつき",
-          "from": 70,
-          "to": 25
+          "label": "香り",
+          "from": 45,
+          "to": 65
         },
         {
-          "label": "苦味",
+          "label": "湿気",
           "from": 60,
-          "to": 40
+          "to": 30
         }
       ]
     },
-    "visual": {
-      "type": "scale",
-      "caption": "最後の一口分を残す",
-      "label": "ざらつき",
-      "zones": [
-        "少ない",
-        "ふつう",
-        "多い"
-      ],
-      "from": 70,
-      "to": 25
-    },
     "narration": {
-      "premise": "フレンチプレスは粉をお湯に浸し、金属の網で押さえてから注ぐ器具です。",
-      "title": "底にたまった粉までカップに入り、ざらつきや苦味を感じやすくなります。",
-      "why": "底の細かい粉が最後に流れ込み、カップでも味が出続けます。",
-      "visual": "注ぎ切るとざらつきが多くなり、一口分残すと少なくなります。",
-      "effect": "一口分残すとざらつきが減り、注ぎ切ると苦味も感じやすくなります。",
-      "tips": "網はゆっくり下げ、苦味が気になる時はすぐに別の器へ移します。そのときも一口分残します。"
+      "title": "豆を冷蔵庫に入れると香りと味がぼやけやすくなります。",
+      "why": "豆は湿気やにおいを吸いやすく、冷えたまま開けると水滴が付きやすいです。",
+      "visual": "暗所の方が香りが残りやすいです。",
+      "effect": "密閉して暗所に置くと香りが残りやすく、冷蔵庫では香りも味もぼやけます。",
+      "tips": "温まるまで開けずに待ち、暗所へ移します。冷凍保存については意見が分かれます。長く置く時だけ小分けにして密閉し、使う分を出し、開けないまま温まるまで待ってから使います。余った豆は冷凍庫に戻しません。"
     },
+    "pillar": "nogear",
+    "scene": "hot",
     "sources": [
-      "https://fronkeyworks.com/coffeecorner/guides/french-press/",
-      "https://dripanddose.com/guides/how-to-make-french-press-coffee",
-      "https://podiumcoffeeclub.com/blogs/blog/french-press-sediment"
+      "https://www.kitchenaid.co.uk/blog/how-to-store-coffee-beans",
+      "https://www.pactcoffee.com/blog/should-you-store-coffee-in-the-fridge"
     ],
-    "premise": {
-      "term": "フレンチプレス",
-      "say": "粉を浸し、金属の網で押さえて淹れる",
-      "visual": {
-        "type": "flow",
-        "caption": "網で粉を押さえる",
-        "brewers": [
-          {
-            "shape": "immersion",
-            "label": "プレス",
-            "note": "底に粉がたまる"
-          }
-        ]
+    "tips": [
+      {
+        "problem": "冷蔵庫にある時",
+        "fix": "開けずに温まってから暗所へ"
+      },
+      {
+        "problem": "長く置く時",
+        "fix": "小分けにして密閉し冷凍"
       }
-    }
+    ],
+    "topic": "香りと味がぼやけやすい",
+    "visual": {
+      "type": "compare",
+      "caption": "置き場所で香りが変わる",
+      "left": {
+        "label": "冷蔵庫",
+        "result": "香りがぼやけやすい",
+        "strength": 2
+      },
+      "right": {
+        "label": "涼しい暗所",
+        "result": "香りが残りやすい",
+        "strength": 3
+      },
+      "pick": "right"
+    },
+    "why": "豆は湿気や周りのにおいを吸いやすい",
+    "word": "冷蔵庫"
   },
   "trial": "coffee-trial-2-brew-basics"
 }
