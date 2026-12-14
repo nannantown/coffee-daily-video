@@ -1,82 +1,82 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "format": "brew-lesson",
+  "trial": "coffee-trial-2-brew-basics",
   "lesson": {
-    "ask": "に入れると？",
-    "core": "冷えたまま開けると水滴が付く",
-    "effect": [
-      {
-        "label": "暗所に置く",
-        "taste": "香りが残りやすい"
-      },
-      {
-        "label": "冷蔵庫に置く",
-        "taste": "香りも味もぼやける"
-      }
-    ],
-    "episode": "i19-storage",
-    "hook": "豆を密閉して暗い所に置く",
-    "method": "v60",
+    "episode": "i20-big-batch",
+    "pillar": "grind",
+    "method": "paper-drip",
+    "scene": "hot",
+    "word": "まとめて",
+    "ask": "淹れると？",
+    "hook": "多い日は少し粗く挽く",
+    "topic": "粗く挽いて味をそろえる",
+    "why": "粉とお湯を増やすと層が厚くなる",
+    "core": "粉がお湯に触れる時間が長くなる",
     "motion": {
       "type": "meter",
       "shade": {
-        "from": 50,
-        "to": 50
+        "from": 60,
+        "to": 60
       },
       "meters": [
         {
-          "label": "香り",
-          "from": 45,
-          "to": 65
+          "label": "苦み",
+          "from": 70,
+          "to": 40
+        }
+      ]
+    },
+    "effect": [
+      {
+        "label": "少し粗く挽く",
+        "taste": "いつもの味に近づく"
+      },
+      {
+        "label": "いつものまま",
+        "taste": "苦くて渋くなりやすい"
+      }
+    ],
+    "tips": [
+      {
+        "problem": "苦い時",
+        "fix": "挽き目をもう少し粗くする"
+      },
+      {
+        "problem": "薄くて酸っぱい時",
+        "fix": "挽き目を少し細かくする"
+      }
+    ],
+    "visual": {
+      "type": "flow",
+      "caption": "層が厚いと、お湯が落ちにくい",
+      "brewers": [
+        {
+          "shape": "cone",
+          "label": "いつもの量",
+          "note": "すっと落ちる",
+          "speed": "fast"
         },
         {
-          "label": "湿気",
-          "from": 60,
-          "to": 30
+          "shape": "cone",
+          "label": "多めの量",
+          "note": "ゆっくり落ちる",
+          "speed": "slow"
         }
       ]
     },
     "narration": {
-      "title": "豆を冷蔵庫に入れると香りと味がぼやけやすくなります。",
-      "why": "豆は湿気やにおいを吸いやすく、冷えたまま開けると水滴が付きやすいです。",
-      "visual": "暗所の方が香りが残りやすいです。",
-      "effect": "密閉して暗所に置くと香りが残りやすく、冷蔵庫では香りも味もぼやけます。",
-      "tips": "温まるまで開けずに待ち、暗所へ移します。冷凍保存については意見が分かれます。長く置く時だけ小分けにして密閉し、使う分を出し、開けないまま温まるまで待ってから使います。余った豆は冷凍庫に戻しません。"
+      "title": "同じドリッパーで粉もお湯も同じ割合で増やすときは、少し粗く挽きましょう。いつもの味に近づきます。",
+      "why": "粉の層が厚くなるとお湯がゆっくり落ちて、苦みと渋みが出やすくなります。",
+      "visual": "いつもの量だとすっと落ち、多めの量だとゆっくり落ちます。粗く挽くと、お湯が通りやすくなります。",
+      "effect": "少し粗く挽くと、いつもの味に近づきます。いつもの挽き目のままだと、苦くて渋くなりやすいです。",
+      "tips": "苦い時は、挽き目をもう少し粗くします。薄くて酸っぱい時は、挽き目を少し細かくします。"
     },
-    "pillar": "nogear",
-    "scene": "hot",
     "sources": [
-      "https://www.kitchenaid.co.uk/blog/how-to-store-coffee-beans",
-      "https://www.pactcoffee.com/blog/should-you-store-coffee-in-the-fridge"
-    ],
-    "tips": [
-      {
-        "problem": "冷蔵庫にある時",
-        "fix": "開けずに温まってから暗所へ"
-      },
-      {
-        "problem": "長く置く時",
-        "fix": "小分けにして密閉し冷凍"
-      }
-    ],
-    "topic": "香りと味がぼやけやすい",
-    "visual": {
-      "type": "compare",
-      "caption": "置き場所で香りが変わる",
-      "left": {
-        "label": "冷蔵庫",
-        "result": "香りがぼやけやすい",
-        "strength": 2
-      },
-      "right": {
-        "label": "涼しい暗所",
-        "result": "香りが残りやすい",
-        "strength": 3
-      },
-      "pick": "right"
-    },
-    "why": "豆は湿気や周りのにおいを吸いやすい",
-    "word": "冷蔵庫"
-  },
-  "trial": "coffee-trial-2-brew-basics"
+      "https://chemex-canada.ca/blogs/news/chemex-brew-guide",
+      "https://support.bluebottlecoffee.com/hc/en-us/articles/13154617368219-Can-you-brew-two-cups-of-coffee-in-the-Blue-Bottle-Dripper",
+      "https://pourtal.coffee/blog/how-to-brew-pour-over-for-guests/",
+      "https://perfectdailygrind.com/2020/08/using-the-right-grind-size-for-your-brewing-method-an-experiment/"
+    ]
+  }
 }
