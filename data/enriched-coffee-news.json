@@ -1,85 +1,84 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "format": "brew-lesson",
   "trial": "coffee-trial-2-brew-basics",
   "lesson": {
-    "episode": "i21-acidity",
-    "pillar": "terms",
-    "method": "kalita-wave",
+    "episode": "i14-swirl",
+    "pillar": "pour",
+    "method": "v60",
     "scene": "hot",
-    "word": "酸味",
-    "ask": "ってなに？",
-    "hook": "酸っぱい時は細かく挽く",
-    "topic": "りんごのような明るい酸味",
-    "why": "甘さが足りないと酸が目立つ",
-    "core": "細かく挽くと甘さが出やすい",
+    "word": "回す",
+    "ask": "とどうなる？",
+    "hook": "最後にドリッパーを回す",
+    "topic": "抽出のむらが出にくい",
+    "why": "壁の粉も浸かり、層が平らになる",
+    "core": "平らな層では湯がまんべんなく通る",
     "motion": {
-      "type": "meter",
+      "type": "dissolve",
       "shade": {
-        "from": 50,
-        "to": 50
+        "from": 55,
+        "to": 55
       },
       "meters": [
         {
-          "label": "甘さ",
-          "from": 30,
-          "to": 65
+          "label": "ムラ",
+          "from": 65,
+          "to": 25
         },
         {
-          "label": "酸っぱさ",
-          "from": 65,
-          "to": 30
+          "label": "そろい",
+          "from": 45,
+          "to": 65
         }
       ]
     },
     "effect": [
       {
-        "label": "甘さが出る",
-        "taste": "明るい酸味"
+        "label": "回す",
+        "taste": "味がまとまりやすい"
       },
       {
-        "label": "甘さ少なめ",
-        "taste": "とがった酸っぱさ"
+        "label": "回さない",
+        "taste": "偏りが残ることがある"
       }
     ],
     "tips": [
       {
-        "problem": "酸っぱさが目立つ時",
-        "fix": "挽き目を少し細かくする"
+        "problem": "壁に粉が残る時",
+        "fix": "注ぎ終えたら軽く回す"
       },
       {
-        "problem": "豆で酸味を抑えたい",
-        "fix": "深煎りの豆を選ぶ"
+        "problem": "お湯が落ちるのが遅い",
+        "fix": "次は軽く回す程度に"
       }
     ],
     "visual": {
-      "type": "compare",
-      "caption": "同じ豆でも甘さで感じ方が変わる",
-      "left": {
-        "label": "甘さ少なめ",
-        "result": "とがって酸っぱい",
-        "strength": 3
-      },
-      "right": {
-        "label": "甘さも出た",
-        "result": "明るい酸味",
-        "strength": 3
-      },
-      "pick": "right"
+      "type": "flow",
+      "caption": "偏った層と平らな層",
+      "brewers": [
+        {
+          "shape": "cone",
+          "label": "回さない",
+          "note": "粉が偏って残る",
+          "bed": "uneven"
+        },
+        {
+          "shape": "cone",
+          "label": "軽く回す",
+          "note": "粉の層が平らになる"
+        }
+      ]
     },
     "narration": {
-      "title": "心地よい酸味は、りんごのような果物の味を伴うことがあります。",
-      "why": "甘さなどの味わいが十分に引き出せていないことがあります。細かく挽くと甘さが出やすくなります。",
-      "visual": "同じ豆でも、甘さが少ないと酸っぱさが目立ちやすく、甘さが出ると酸味と甘さのバランスが良くなります。",
-      "effect": "甘さが出れば酸味がやわらぎ、少ないと酸っぱさが目立ちます。",
-      "tips": "挽き目を少し細かくしてみてください。豆選びで酸っぱさを抑えたい時は、深煎りの豆を選ぶのもおすすめです。"
+      "title": "注ぎ終わったら、ドリッパーを軽く回して揺らすと、抽出のむらが出にくくなります。",
+      "why": "壁の粉もお湯に浸かり、層が平らになります。抽出のむらが少なくなります。",
+      "visual": "偏った層ではお湯が粉の薄いところに集まって流れ、平らな層では全体をまんべんなく通ります。",
+      "effect": "回すと味がまとまりやすくなり、回さないと抽出の偏りが残ることがあります。",
+      "tips": "壁に粉が残ったら軽く回します。回しすぎると目詰まりすることがあるので、お湯が落ちるのが遅ければ次は軽く回す程度にします。"
     },
     "sources": [
-      "https://support.bluebottlecoffee.com/hc/en-us/articles/12899978013851-What-is-acidity-in-coffee",
-      "https://www.lavazzausa.com/en/recipes-and-coffee-hacks/light-medium-dark-roast-guide",
-      "https://www.baratza.com/en-au/blog/coffee-education/celebrate-international-coffee-day-holistically",
-      "https://www.lavazzausa.com/en/recipes-and-coffee-hacks/how-to-make-espresso-italian-way",
-      "https://perfectdailygrind.com/2018/05/why-are-some-coffees-more-acidic-than-others-a-brew-roast-guide/"
+      "https://www.baristahustle.com/the-rao-spin/",
+      "https://coffeebrewguide.com/v60/"
     ]
   }
 }
