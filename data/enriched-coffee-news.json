@@ -1,84 +1,76 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "format": "brew-lesson",
   "trial": "coffee-trial-2-brew-basics",
   "lesson": {
-    "episode": "i14-swirl",
-    "pillar": "pour",
-    "method": "v60",
+    "episode": "a01-tds",
+    "pillar": "terms",
+    "method": "paper-drip",
     "scene": "hot",
-    "word": "回す",
-    "ask": "とどうなる？",
-    "hook": "最後にドリッパーを回す",
-    "topic": "抽出のむらが出にくい",
-    "why": "壁の粉も浸かり、層が平らになる",
-    "core": "平らな層では湯がまんべんなく通る",
+    "word": "TDS",
+    "ask": "ってなに？",
+    "hook": "粉を少し増やす",
+    "topic": "味が少し濃くなる",
+    "why": "一杯の中に溶けている成分の濃さ",
+    "core": "粉が多いほど、味が濃くなりやすい",
     "motion": {
-      "type": "dissolve",
+      "type": "compare",
       "shade": {
-        "from": 55,
-        "to": 55
+        "from": 50,
+        "to": 58
       },
       "meters": [
         {
-          "label": "ムラ",
-          "from": 65,
-          "to": 25
-        },
-        {
-          "label": "そろい",
-          "from": 45,
-          "to": 65
+          "label": "濃さ",
+          "from": 50,
+          "to": 58
         }
       ]
     },
     "effect": [
       {
-        "label": "回す",
-        "taste": "味がまとまりやすい"
+        "label": "粉を増やす",
+        "taste": "味が少し濃くなる"
       },
       {
-        "label": "回さない",
-        "taste": "偏りが残ることがある"
+        "label": "粉を減らす",
+        "taste": "味が少し薄くなる"
       }
     ],
     "tips": [
       {
-        "problem": "壁に粉が残る時",
-        "fix": "注ぎ終えたら軽く回す"
+        "problem": "味が薄い時",
+        "fix": "次は粉を少し増やす"
       },
       {
-        "problem": "お湯が落ちるのが遅い",
-        "fix": "次は軽く回す程度に"
+        "problem": "味が濃すぎる時",
+        "fix": "お湯を少し足して薄める"
       }
     ],
     "visual": {
-      "type": "flow",
-      "caption": "偏った層と平らな層",
-      "brewers": [
-        {
-          "shape": "cone",
-          "label": "回さない",
-          "note": "粉が偏って残る",
-          "bed": "uneven"
-        },
-        {
-          "shape": "cone",
-          "label": "軽く回す",
-          "note": "粉の層が平らになる"
-        }
-      ]
+      "type": "scale",
+      "caption": "低ければ薄く、高ければ濃い",
+      "label": "TDS",
+      "zones": [
+        "薄い",
+        "ちょうど",
+        "濃い"
+      ],
+      "from": 50,
+      "to": 58
     },
     "narration": {
-      "title": "注ぎ終わったら、ドリッパーを軽く回して揺らすと、抽出のむらが出にくくなります。",
-      "why": "壁の粉もお湯に浸かり、層が平らになります。抽出のむらが少なくなります。",
-      "visual": "偏った層ではお湯が粉の薄いところに集まって流れ、平らな層では全体をまんべんなく通ります。",
-      "effect": "回すと味がまとまりやすくなり、回さないと抽出の偏りが残ることがあります。",
-      "tips": "壁に粉が残ったら軽く回します。回しすぎると目詰まりすることがあるので、お湯が落ちるのが遅ければ次は軽く回す程度にします。"
+      "title": "TDSは、一杯に溶けている成分の割合で、濃さを表します。お湯の量はそのままで粉を少し増やすと、味が少し濃くなりやすいです。",
+      "why": "溶け出す割合が同じなら、濃さが上がります。",
+      "visual": "粉を増やすと、針は濃い側へ動きます。数値が低いほど薄く、高いほど濃く感じます。",
+      "effect": "粉を増やすと少し濃くなり、減らすと少し薄くなります。",
+      "tips": "淹れた後は粉を足せないので、薄ければ次回は粉を少し増やしてみてください。濃すぎたら、お湯を少し足して薄めてください。"
     },
     "sources": [
-      "https://www.baristahustle.com/the-rao-spin/",
-      "https://coffeebrewguide.com/v60/"
+      "https://sca.coffee/sca-news/coffee-decoded-14-dialling-in",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7536440/",
+      "https://sca.coffee/sca-news/25/issue-17/how-strong-is-the-coffee-youre-cupping-new-model-captures-the-equilibrium-extraction-nature-of-full-immersion-brewing-992ht",
+      "https://coffearium.org/entries/brew-ratio-and-strength/"
     ]
   }
 }
