@@ -2,65 +2,6 @@
   "schemaVersion": 1,
   "videos": [
     {
-      "videoId": "R-xoDdW5Xo4",
-      "videoUrl": "https://youtube.com/shorts/R-xoDdW5Xo4",
-      "date": "2026-09-18",
-      "title": "【今日の一杯】ルワンダ フムレ×カリタウェーブ｜豆15g・92℃・3:00 #Shorts",
-      "titleTemplate": "recipe",
-      "hashtags": [
-        "今日の一杯",
-        "コーヒーレシピ",
-        "カリタウェーブ",
-        "スペシャルティコーヒー",
-        "自家焙煎",
-        "コーヒー豆",
-        "おうちカフェ",
-        "OpenGroundCoffee",
-        "Shorts"
-      ],
-      "languages": [],
-      "projects": [
-        "recipe-title",
-        "recipe-steps",
-        "recipe-taste",
-        "recipe-tips"
-      ],
-      "durationSeconds": 39,
-      "discovery": null,
-      "content": {
-        "format": "recipe",
-        "trial": "coffee-trial-1-recipe-card",
-        "fallback": false,
-        "beanId": "rwanda-humure",
-        "beanName": "ルワンダ フムレ",
-        "method": "kalita-wave",
-        "scene": "hot",
-        "angle": "season",
-        "tipProblems": [
-          "落ちが遅い時",
-          "薄い時",
-          "苦い時"
-        ]
-      },
-      "stats": {
-        "views": 2,
-        "likes": 0,
-        "comments": 0,
-        "updatedAt": "2026-10-02T02:23:24.227Z"
-      },
-      "instagram": {
-        "mediaId": "18073991681460719",
-        "permalink": "https://www.instagram.com/reel/DdaPwo9ksPl/",
-        "views": 8,
-        "reach": 10,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0,
-        "updatedAt": "2026-10-02T02:23:24.228Z"
-      }
-    },
-    {
       "videoId": "qAhwjW2WdR0",
       "videoUrl": "https://youtube.com/shorts/qAhwjW2WdR0",
       "date": "2026-09-19",
