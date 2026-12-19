@@ -1,81 +1,83 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "format": "brew-lesson",
   "trial": "coffee-trial-2-brew-basics",
   "lesson": {
-    "episode": "a02-extraction-yield",
+    "episode": "a03-brew-chart",
     "pillar": "terms",
-    "method": "v60",
+    "method": "paper-drip",
     "scene": "hot",
-    "word": "収率",
-    "ask": "ってなに？",
-    "hook": "挽き目を少し細かくする",
-    "topic": "酸っぱさが和らいで、丸い味に",
-    "why": "粉の重さに対する溶け出した成分の割合",
-    "core": "細かく挽くと、溶け出す割合が上がる",
+    "word": "濃さと収率",
+    "ask": "の違い？",
+    "hook": "お湯の量だけを動かす",
+    "topic": "濃さと収率は違います",
+    "why": "粉はそのまま、お湯の量で濃さが変わる",
+    "core": "収率が低ければ、濃くても酸っぱい",
     "motion": {
-      "type": "dissolve",
+      "type": "compare",
       "shade": {
         "from": 45,
-        "to": 65
+        "to": 70
       },
       "meters": [
         {
-          "label": "酸味",
-          "from": 65,
-          "to": 40
-        },
-        {
-          "label": "苦味",
-          "from": 35,
-          "to": 50
+          "label": "濃さ",
+          "from": 45,
+          "to": 70
         }
       ]
     },
     "effect": [
       {
-        "label": "細かくする",
-        "taste": "酸っぱさが和らぐ"
+        "label": "お湯を減らす",
+        "taste": "濃くなる"
       },
       {
-        "label": "粗くする",
-        "taste": "酸っぱさが目立つ"
+        "label": "お湯を増やす",
+        "taste": "薄くなる"
       }
     ],
     "tips": [
       {
-        "problem": "苦くなった時",
-        "fix": "挽き目を少し粗くする"
+        "problem": "味はいいのに薄い",
+        "fix": "お湯を少し減らす"
       },
       {
-        "problem": "まだ酸っぱい時",
-        "fix": "挽き目を少し細かくする"
+        "problem": "濃いのに酸っぱい",
+        "fix": "挽き目を細かくする"
+      },
+      {
+        "problem": "苦みが強い時",
+        "fix": "挽き目を少し粗くする"
       }
     ],
     "visual": {
-      "type": "scale",
-      "caption": "割合が変わると味も変わる",
-      "label": "収率",
-      "zones": [
-        "酸っぱい",
-        "丸い味",
-        "苦い"
-      ],
-      "from": 30,
-      "to": 50
+      "type": "compare",
+      "caption": "何を変えるかで変わるものが違う",
+      "left": {
+        "label": "お湯の量",
+        "result": "主に濃さが変わる",
+        "strength": 4
+      },
+      "right": {
+        "label": "挽き目",
+        "result": "主に収率が変わる",
+        "strength": 3
+      },
+      "pick": "left"
     },
     "narration": {
-      "title": "収率は、粉の重さに対して、溶け出した成分がどれくらいあるかという割合です。挽き目をいつもより少し細かくすると、酸っぱさが和らぎやすくなります。",
-      "why": "細かく挽くと粉全体の表面積が大きくなって、成分が溶け出しやすくなります。",
-      "visual": "収率が低いと酸っぱさが目立ち、ちょうどよいと味が丸くなり、高いと苦みが目立ちがちです。",
-      "effect": "細かくすると酸っぱさが和らぎ、粗くすると目立ちやすくなります。",
-      "tips": "苦くなったときは少し粗くし、まだ酸っぱいときは少し細かくします。"
+      "title": "濃さは液体に成分がどれだけ溶けているか、収率は粉からどれだけ溶け出したかを示します。",
+      "why": "粉の量はそのままでお湯を減らすと濃くなります。収率が低いと濃くても酸っぱくなりやすいです。",
+      "visual": "細かく挽くと触れる面積が増えて収率が上がりやすく、粗くすると下がります。",
+      "effect": "お湯を減らすと濃くなり、増やすと薄くなります。濃くて収率も高いと苦みが目立ちます。",
+      "tips": "味はいいのに薄いときはお湯を少し減らします。濃いのに酸っぱいときは細かく、苦い時は粗く挽きます。"
     },
     "sources": [
       "https://sca.coffee/sca-news/coffee-decoded-14-dialling-in",
       "https://sca.coffee/sca-news/25/issue-15/manipulating-and-measuring-a-key-attribute-in-drip-brew-coffee-zwlhz",
-      "https://en.wikipedia.org/wiki/Coffee_extraction",
-      "https://www.cupengineering.com/wiki/extraction-and-tds"
+      "https://www.nature.com/articles/s41598-021-85787-1",
+      "https://coffee.hsfi.jp/%e3%82%b3%e3%83%bc%e3%83%92%e3%83%bc%e3%81%ae%e6%8a%bd%e5%87%ba%e7%90%86%e8%ab%96%e3%82%92%e7%9f%a5%e3%82%8c%e3%81%b0%e5%91%b3%e3%81%8c%e5%a4%89%e3%82%8f%e3%82%8b%ef%bc%81tds%e3%83%bb%e5%8f%8e/"
     ]
   }
 }
