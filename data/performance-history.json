@@ -2,65 +2,6 @@
   "schemaVersion": 1,
   "videos": [
     {
-      "videoId": "qAhwjW2WdR0",
-      "videoUrl": "https://youtube.com/shorts/qAhwjW2WdR0",
-      "date": "2026-09-19",
-      "title": "【今日の一杯】ブルンジ マバンザ×V60｜豆15g・92℃・2:45 #Shorts",
-      "titleTemplate": "recipe",
-      "hashtags": [
-        "今日の一杯",
-        "コーヒーレシピ",
-        "V60",
-        "スペシャルティコーヒー",
-        "自家焙煎",
-        "コーヒー豆",
-        "おうちカフェ",
-        "OpenGroundCoffee",
-        "Shorts"
-      ],
-      "languages": [],
-      "projects": [
-        "recipe-title",
-        "recipe-steps",
-        "recipe-taste",
-        "recipe-tips"
-      ],
-      "durationSeconds": 38,
-      "discovery": null,
-      "content": {
-        "format": "recipe",
-        "trial": "coffee-trial-1-recipe-card",
-        "fallback": true,
-        "beanId": "burundi-mabanza",
-        "beanName": "ブルンジ マバンザ",
-        "method": "v60",
-        "scene": "hot",
-        "angle": "bean",
-        "tipProblems": [
-          "酸っぱい時",
-          "苦い時",
-          "薄い時"
-        ]
-      },
-      "stats": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "updatedAt": "2026-10-03T02:10:02.991Z"
-      },
-      "instagram": {
-        "mediaId": "18141506812584981",
-        "permalink": "https://www.instagram.com/reel/Ddc0fEmiBLx/",
-        "views": 24,
-        "reach": 18,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saved": 1,
-        "updatedAt": "2026-10-03T02:10:02.992Z"
-      }
-    },
-    {
       "videoId": "nX8rvVaxkaA",
       "videoUrl": "https://youtube.com/shorts/nX8rvVaxkaA",
       "date": "2026-09-20",
