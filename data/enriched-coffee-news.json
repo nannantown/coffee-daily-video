@@ -1,83 +1,79 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "format": "brew-lesson",
   "trial": "coffee-trial-2-brew-basics",
   "lesson": {
-    "episode": "a03-brew-chart",
-    "pillar": "terms",
-    "method": "paper-drip",
+    "episode": "a04-bypass",
+    "pillar": "ratio",
+    "method": "v60",
     "scene": "hot",
-    "word": "濃さと収率",
-    "ask": "の違い？",
-    "hook": "お湯の量だけを動かす",
-    "topic": "濃さと収率は違います",
-    "why": "粉はそのまま、お湯の量で濃さが変わる",
-    "core": "収率が低ければ、濃くても酸っぱい",
-    "motion": {
-      "type": "compare",
-      "shade": {
-        "from": 45,
-        "to": 70
-      },
-      "meters": [
-        {
-          "label": "濃さ",
-          "from": 45,
-          "to": 70
-        }
-      ]
-    },
+    "word": "足し湯",
+    "ask": "で薄めると？",
+    "hook": "淹れた後にお湯を足す",
+    "topic": "薄くて軽い味になる",
+    "why": "粉を通さず、味の成分は増えない",
     "effect": [
       {
-        "label": "お湯を減らす",
-        "taste": "濃くなる"
+        "label": "足す",
+        "taste": "酸味も苦みも弱まる"
       },
       {
-        "label": "お湯を増やす",
-        "taste": "薄くなる"
+        "label": "足さない",
+        "taste": "濃さはそのまま"
       }
     ],
     "tips": [
       {
-        "problem": "味はいいのに薄い",
-        "fix": "お湯を少し減らす"
+        "problem": "味はよいが濃い時",
+        "fix": "お湯を少しずつ足す"
       },
       {
-        "problem": "濃いのに酸っぱい",
-        "fix": "挽き目を細かくする"
+        "problem": "苦みが目立つ時",
+        "fix": "次回は少し粗く挽く"
       },
       {
-        "problem": "苦みが強い時",
-        "fix": "挽き目を少し粗くする"
+        "problem": "もともと薄い時",
+        "fix": "次回は粉を少し増やす"
       }
     ],
+    "core": "液体が増えて、濃度が下がる",
+    "motion": {
+      "type": "liquid",
+      "shade": {
+        "from": 80,
+        "to": 55
+      },
+      "meters": [
+        {
+          "label": "濃さ",
+          "from": 80,
+          "to": 55
+        }
+      ]
+    },
     "visual": {
-      "type": "compare",
-      "caption": "何を変えるかで変わるものが違う",
-      "left": {
-        "label": "お湯の量",
-        "result": "主に濃さが変わる",
-        "strength": 4
-      },
-      "right": {
-        "label": "挽き目",
-        "result": "主に収率が変わる",
-        "strength": 3
-      },
-      "pick": "left"
+      "type": "scale",
+      "caption": "濃い一杯を飲みやすくする",
+      "label": "濃さ",
+      "zones": [
+        "薄い",
+        "適量",
+        "濃い"
+      ],
+      "from": 80,
+      "to": 55
     },
     "narration": {
-      "title": "濃さは液体に成分がどれだけ溶けているか、収率は粉からどれだけ溶け出したかを示します。",
-      "why": "粉の量はそのままでお湯を減らすと濃くなります。収率が低いと濃くても酸っぱくなりやすいです。",
-      "visual": "細かく挽くと触れる面積が増えて収率が上がりやすく、粗くすると下がります。",
-      "effect": "お湯を減らすと濃くなり、増やすと薄くなります。濃くて収率も高いと苦みが目立ちます。",
-      "tips": "味はいいのに薄いときはお湯を少し減らします。濃いのに酸っぱいときは細かく、苦い時は粗く挽きます。"
+      "title": "淹れた後にカップにお湯を足すと、薄くなります。",
+      "why": "淹れ終わったら器具を外し、粉を通さず足すと、成分は増えず液体が増えて薄まります。",
+      "visual": "目盛りでは濃い側から、ちょうどいい濃さへ近づけられます。",
+      "effect": "足すと酸味も苦みも弱まります。酸味と苦みの割合は大きく変わらないので、苦みの目立ち方はあまり変わりません。",
+      "tips": "味はよいが濃い時は少しずつ足し、味を確かめてください。苦みが目立つ時は次回少し粗く挽いて抽出を抑え、薄い時は湯量そのままで粉を少し増やしてください。"
     },
     "sources": [
       "https://sca.coffee/sca-news/coffee-decoded-14-dialling-in",
-      "https://sca.coffee/sca-news/25/issue-15/manipulating-and-measuring-a-key-attribute-in-drip-brew-coffee-zwlhz",
-      "https://www.nature.com/articles/s41598-021-85787-1",
-      "https://coffee.hsfi.jp/%e3%82%b3%e3%83%bc%e3%83%92%e3%83%bc%e3%81%ae%e6%8a%bd%e5%87%ba%e7%90%86%e8%ab%96%e3%82%92%e7%9f%a5%e3%82%8c%e3%81%b0%e5%91%b3%e3%81%8c%e5%a4%89%e3%82%8f%e3%82%8b%ef%bc%81tds%e3%83%bb%e5%8f%8e/"
+      "https://chem.libretexts.org/Courses/Western_Oregon_University/Chemistry_for_Health_Professions/09:_Solutions_and_Homeostasis/9.04:_Dilution_of_Solutions",
+      "https://commercial.bunn.com/mastering-brewing-levers"
     ]
   }
 }
