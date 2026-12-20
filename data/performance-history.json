@@ -2,65 +2,6 @@
   "schemaVersion": 1,
   "videos": [
     {
-      "videoId": "nX8rvVaxkaA",
-      "videoUrl": "https://youtube.com/shorts/nX8rvVaxkaA",
-      "date": "2026-09-20",
-      "title": "【今日の一杯】ルワンダ フムレ×フレンチプレス｜豆15g・94℃・4:30 #Shorts",
-      "titleTemplate": "recipe",
-      "hashtags": [
-        "今日の一杯",
-        "コーヒーレシピ",
-        "フレンチプレス",
-        "スペシャルティコーヒー",
-        "自家焙煎",
-        "コーヒー豆",
-        "おうちカフェ",
-        "OpenGroundCoffee",
-        "Shorts"
-      ],
-      "languages": [],
-      "projects": [
-        "recipe-title",
-        "recipe-steps",
-        "recipe-taste",
-        "recipe-tips"
-      ],
-      "durationSeconds": 39,
-      "discovery": null,
-      "content": {
-        "format": "recipe",
-        "trial": "coffee-trial-1-recipe-card",
-        "fallback": true,
-        "beanId": "rwanda-humure",
-        "beanName": "ルワンダ フムレ",
-        "method": "french-press",
-        "scene": "hot",
-        "angle": "method",
-        "tipProblems": [
-          "粉っぽい時",
-          "渋い時",
-          "ぬるい時"
-        ]
-      },
-      "stats": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "updatedAt": "2026-10-04T02:47:43.254Z"
-      },
-      "instagram": {
-        "mediaId": "18070537547733178",
-        "permalink": "https://www.instagram.com/reel/DdfZPdqjG-_/",
-        "views": 38,
-        "reach": 37,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0,
-        "updatedAt": "2026-10-04T02:47:43.255Z"
-      }
-    },
-    {
       "videoId": "43-JP0v7rAA",
       "videoUrl": "https://youtube.com/shorts/43-JP0v7rAA",
       "date": "2026-09-21",
