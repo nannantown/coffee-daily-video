@@ -2,66 +2,6 @@
   "schemaVersion": 1,
   "videos": [
     {
-      "videoId": "43-JP0v7rAA",
-      "videoUrl": "https://youtube.com/shorts/43-JP0v7rAA",
-      "date": "2026-09-21",
-      "title": "【今日の一杯】イルガチェフェ コチャレ×V60｜豆20g・93℃・2:15 #Shorts",
-      "titleTemplate": "recipe",
-      "hashtags": [
-        "今日の一杯",
-        "コーヒーレシピ",
-        "V60",
-        "アイスコーヒー",
-        "スペシャルティコーヒー",
-        "自家焙煎",
-        "コーヒー豆",
-        "おうちカフェ",
-        "OpenGroundCoffee",
-        "Shorts"
-      ],
-      "languages": [],
-      "projects": [
-        "recipe-title",
-        "recipe-steps",
-        "recipe-taste",
-        "recipe-tips"
-      ],
-      "durationSeconds": 40,
-      "discovery": null,
-      "content": {
-        "format": "recipe",
-        "trial": "coffee-trial-1-recipe-card",
-        "fallback": true,
-        "beanId": "ethiopia-yirgacheffe-kochere",
-        "beanName": "イルガチェフェ コチャレ",
-        "method": "v60",
-        "scene": "iced",
-        "angle": "season",
-        "tipProblems": [
-          "氷で薄まる時",
-          "酸っぱい時",
-          "香りが弱い時"
-        ]
-      },
-      "stats": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "updatedAt": "2026-10-05T02:12:03.787Z"
-      },
-      "instagram": {
-        "mediaId": "18291185986295663",
-        "permalink": "https://www.instagram.com/reel/Ddh924akiAe/",
-        "views": 28,
-        "reach": 24,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saved": 1,
-        "updatedAt": "2026-10-05T02:12:03.788Z"
-      }
-    },
-    {
       "videoId": "eJk8lyti0PQ",
       "videoUrl": "https://youtube.com/shorts/eJk8lyti0PQ",
       "date": "2026-09-22",
