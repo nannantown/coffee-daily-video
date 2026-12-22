@@ -2,65 +2,6 @@
   "schemaVersion": 1,
   "videos": [
     {
-      "videoId": "eJk8lyti0PQ",
-      "videoUrl": "https://youtube.com/shorts/eJk8lyti0PQ",
-      "date": "2026-09-22",
-      "title": "【今日の一杯】中国 デーホン×ORIGAMI｜豆15g・91℃・3:00 #Shorts",
-      "titleTemplate": "recipe",
-      "hashtags": [
-        "今日の一杯",
-        "コーヒーレシピ",
-        "オリガミドリッパー",
-        "スペシャルティコーヒー",
-        "自家焙煎",
-        "コーヒー豆",
-        "おうちカフェ",
-        "OpenGroundCoffee",
-        "Shorts"
-      ],
-      "languages": [],
-      "projects": [
-        "recipe-title",
-        "recipe-steps",
-        "recipe-taste",
-        "recipe-tips"
-      ],
-      "durationSeconds": 39,
-      "discovery": null,
-      "content": {
-        "format": "recipe",
-        "trial": "coffee-trial-1-recipe-card",
-        "fallback": false,
-        "beanId": "china-dehong-east-fermentation",
-        "beanName": "中国 デーホン",
-        "method": "origami",
-        "scene": "hot",
-        "angle": "bean",
-        "tipProblems": [
-          "香りが弱い時",
-          "渋い時",
-          "薄い時"
-        ]
-      },
-      "stats": {
-        "views": 1,
-        "likes": 0,
-        "comments": 0,
-        "updatedAt": "2026-10-06T03:11:03.960Z"
-      },
-      "instagram": {
-        "mediaId": "17985764535076749",
-        "permalink": "https://www.instagram.com/reel/DdklOC4DhXx/",
-        "views": 64,
-        "reach": 60,
-        "likes": 2,
-        "comments": 0,
-        "shares": 0,
-        "saved": 1,
-        "updatedAt": "2026-10-06T03:11:03.960Z"
-      }
-    },
-    {
       "videoId": "V6fZCWS-zoQ",
       "videoUrl": "https://youtube.com/shorts/V6fZCWS-zoQ",
       "date": "2026-09-23",
