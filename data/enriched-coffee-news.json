@@ -1,79 +1,89 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-23",
   "format": "brew-lesson",
   "trial": "coffee-trial-2-brew-basics",
   "lesson": {
-    "episode": "a04-bypass",
-    "pillar": "ratio",
-    "method": "v60",
+    "episode": "a10-uneven",
+    "pillar": "theory",
+    "method": "paper-drip",
     "scene": "hot",
-    "word": "足し湯",
-    "ask": "で薄めると？",
-    "hook": "淹れた後にお湯を足す",
-    "topic": "薄くて軽い味になる",
-    "why": "粉を通さず、味の成分は増えない",
+    "word": "酸味と苦味",
+    "ask": "が同時に？",
+    "hook": "粉全体を均一に濡らす",
+    "topic": "甘みが出て味が丸くなる",
+    "why": "流れが偏ると溶け方に差が出る",
+    "core": "全体が均等に溶けると、味がまとまる",
+    "motion": {
+      "type": "dissolve",
+      "shade": {
+        "from": 55,
+        "to": 60
+      },
+      "meters": [
+        {
+          "label": "甘味",
+          "from": 40,
+          "to": 65
+        },
+        {
+          "label": "酸味",
+          "from": 60,
+          "to": 40
+        },
+        {
+          "label": "苦味",
+          "from": 60,
+          "to": 40
+        }
+      ]
+    },
     "effect": [
       {
-        "label": "足す",
-        "taste": "酸味も苦みも弱まる"
+        "label": "ムラがない",
+        "taste": "甘みが出て味が丸くなる"
       },
       {
-        "label": "足さない",
-        "taste": "濃さはそのまま"
+        "label": "ムラがある",
+        "taste": "酸味と苦味が際立つ"
       }
     ],
     "tips": [
       {
-        "problem": "味はよいが濃い時",
-        "fix": "お湯を少しずつ足す"
+        "problem": "流れが片方に偏る時",
+        "fix": "ドリッパーを軽く回してください"
       },
       {
-        "problem": "苦みが目立つ時",
-        "fix": "次回は少し粗く挽く"
-      },
-      {
-        "problem": "もともと薄い時",
-        "fix": "次回は粉を少し増やす"
+        "problem": "乾いた粉が残る時",
+        "fix": "粉全体を濡らしてください"
       }
     ],
-    "core": "液体が増えて、濃度が下がる",
-    "motion": {
-      "type": "liquid",
-      "shade": {
-        "from": 80,
-        "to": 55
-      },
-      "meters": [
-        {
-          "label": "濃さ",
-          "from": 80,
-          "to": 55
-        }
-      ]
-    },
     "visual": {
-      "type": "scale",
-      "caption": "濃い一杯を飲みやすくする",
-      "label": "濃さ",
-      "zones": [
-        "薄い",
-        "適量",
-        "濃い"
-      ],
-      "from": 80,
-      "to": 55
+      "type": "compare",
+      "caption": "行き渡ると甘みが出る",
+      "left": {
+        "label": "ムラあり",
+        "result": "酸っぱくて苦い",
+        "strength": 3
+      },
+      "right": {
+        "label": "ムラなし",
+        "result": "甘みが出て味が丸い",
+        "strength": 4
+      },
+      "pick": "right"
     },
     "narration": {
-      "title": "淹れた後にカップにお湯を足すと、薄くなります。",
-      "why": "淹れ終わったら器具を外し、粉を通さず足すと、成分は増えず液体が増えて薄まります。",
-      "visual": "目盛りでは濃い側から、ちょうどいい濃さへ近づけられます。",
-      "effect": "足すと酸味も苦みも弱まります。酸味と苦みの割合は大きく変わらないので、苦みの目立ち方はあまり変わりません。",
-      "tips": "味はよいが濃い時は少しずつ足し、味を確かめてください。苦みが目立つ時は次回少し粗く挽いて抽出を抑え、薄い時は湯量そのままで粉を少し増やしてください。"
+      "title": "酸っぱくて、しかも苦い。そんな一杯は、お湯の流れが偏ることが原因かもしれません。",
+      "why": "お湯が多く流れた所は苦味が強くなります。お湯が届かない所は酸味が残り、苦味と重なって一杯に残ります。",
+      "visual": "粉全体にお湯が行き渡ると、甘みが出て、味が丸くなります。",
+      "effect": "ムラがないと、甘みが出て味が丸くなりやすいです。ムラがあると、酸味と苦味が際立ちます。"
     },
     "sources": [
-      "https://sca.coffee/sca-news/coffee-decoded-14-dialling-in",
-      "https://chem.libretexts.org/Courses/Western_Oregon_University/Chemistry_for_Health_Professions/09:_Solutions_and_Homeostasis/9.04:_Dilution_of_Solutions",
-      "https://commercial.bunn.com/mastering-brewing-levers"
+      "https://roastopedia.com/why-does-channeling-cause-uneven-espresso-extraction-results/",
+      "https://perfectdailygrind.com/2021/01/swirl-or-stir-achieving-even-extraction-with-filter-coffee-drippers/",
+      "https://www.coffee.wiki/articles/science-and-health/extraction-science/",
+      "https://dialyourshot.com/blog/extraction-science",
+      "https://qarf.de/en/guides/understanding-extraction-why-coffee-tastes-sour-or-bitter-and-how-to/"
     ]
   }
 }
