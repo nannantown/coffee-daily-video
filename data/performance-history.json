@@ -2,65 +2,6 @@
   "schemaVersion": 1,
   "videos": [
     {
-      "videoId": "V6fZCWS-zoQ",
-      "videoUrl": "https://youtube.com/shorts/V6fZCWS-zoQ",
-      "date": "2026-09-23",
-      "title": "【今日の一杯】デカフェ ニカラグア×クレバー｜豆15g・92℃・4:00 #Shorts",
-      "titleTemplate": "recipe",
-      "hashtags": [
-        "今日の一杯",
-        "コーヒーレシピ",
-        "クレバードリッパー",
-        "スペシャルティコーヒー",
-        "自家焙煎",
-        "コーヒー豆",
-        "おうちカフェ",
-        "OpenGroundCoffee",
-        "Shorts"
-      ],
-      "languages": [],
-      "projects": [
-        "recipe-title",
-        "recipe-steps",
-        "recipe-taste",
-        "recipe-tips"
-      ],
-      "durationSeconds": 37,
-      "discovery": null,
-      "content": {
-        "format": "recipe",
-        "trial": "coffee-trial-1-recipe-card",
-        "fallback": false,
-        "beanId": "decaf-nicaragua-gold-mountain",
-        "beanName": "デカフェ ニカラグア",
-        "method": "clever",
-        "scene": "hot",
-        "angle": "trouble",
-        "tipProblems": [
-          "濃すぎる時",
-          "薄い時",
-          "苦い時"
-        ]
-      },
-      "stats": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "updatedAt": "2026-10-07T02:33:48.642Z"
-      },
-      "instagram": {
-        "mediaId": "18111347096606211",
-        "permalink": "https://www.instagram.com/reel/DdnJgX3Dl3c/",
-        "views": 21,
-        "reach": 19,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0,
-        "updatedAt": "2026-10-07T02:33:48.642Z"
-      }
-    },
-    {
       "videoId": "aZP_i3c_lTU",
       "videoUrl": "https://youtube.com/shorts/aZP_i3c_lTU",
       "date": "2026-09-24",
