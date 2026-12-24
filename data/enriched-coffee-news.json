@@ -1,92 +1,86 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "format": "brew-lesson",
-  "trial": "coffee-trial-2-brew-basics",
   "lesson": {
-    "episode": "a06-drawdown",
-    "pillar": "time",
-    "method": "v60",
-    "scene": "hot",
-    "word": "最後の湯",
-    "ask": "を残すと？",
-    "hook": "最後の湯を落とし切らない",
-    "topic": "渋みが和らぎやすい",
-    "why": "後になるほど、苦みや渋みの成分の割合が高い",
-    "core": "残すと、その湯がカップに入らない",
-    "motion": {
-      "type": "meter",
-      "shade": {
-        "from": 65,
-        "to": 60
+    "ask": "を低くすると？",
+    "core": "低く注ぐと、粉が混ざりすぎない",
+    "effect": [
+      {
+        "label": "低くする",
+        "taste": "軽く、渋みが控えめ"
       },
+      {
+        "label": "高くする",
+        "taste": "濃く、渋みも出やすい"
+      }
+    ],
+    "episode": "a07-pour-height",
+    "hook": "注ぐ高さを低くする",
+    "method": "v60",
+    "motion": {
       "meters": [
         {
           "label": "渋み",
-          "from": 60,
+          "from": 55,
           "to": 30
         },
         {
           "label": "苦み",
-          "from": 65,
+          "from": 60,
           "to": 35
         }
-      ]
-    },
-    "effect": [
-      {
-        "label": "残す",
-        "taste": "渋みや苦みが減りやすい"
+      ],
+      "shade": {
+        "from": 60,
+        "to": 50
       },
-      {
-        "label": "落とし切る",
-        "taste": "渋みや苦みも出やすい"
-      }
+      "type": "dissolve"
+    },
+    "narration": {
+      "title": "注ぐ高さを低くすると、どうなる？渋みや苦みが出にくくなります。",
+      "why": "粉が混ざるほど、苦みや渋みの成分が溶け出しやすくなるからです。",
+      "visual": "高く注ぐと粉がよく混ざり、低く注ぐと粉が混ざりにくくなります。",
+      "effect": "低くすると軽くなり、渋みや苦みが控えめになります。高くすると濃くなり、渋みも出やすくなります。",
+      "tips": "薄ければ少し高くから注ぎます。渋みが出れば、低く注ぎます。"
+    },
+    "pillar": "pour",
+    "scene": "hot",
+    "sources": [
+      "https://phys.org/news/2025-04-cup-coffee-physics.html",
+      "https://doi.org/10.1063/5.0257924",
+      "https://www.coffee.wiki/articles/science-and-health/extraction-science/"
     ],
     "tips": [
       {
-        "problem": "残し過ぎた時",
-        "fix": "次はドリッパーを外すのを遅らせる"
+        "fix": "少し高くから注ぐ",
+        "problem": "薄い時"
       },
       {
-        "problem": "まだ渋い時",
-        "fix": "挽き目を少し粗くする"
+        "fix": "低く注ぐ",
+        "problem": "渋みが出る時"
       }
     ],
+    "topic": "渋みや苦みが出にくい",
     "visual": {
-      "type": "graph",
-      "caption": "後半ほど苦み渋みの割合が高い",
-      "xLabel": "落ちる順",
-      "yLabel": "苦み渋み",
-      "points": [
+      "brewers": [
         {
-          "label": "最初",
-          "value": 1
+          "height": "high",
+          "label": "高く注ぐ",
+          "note": "粉がよく混ざる",
+          "shape": "cone"
         },
         {
-          "label": "中盤",
-          "value": 2
-        },
-        {
-          "label": "後半",
-          "value": 3
-        },
-        {
-          "label": "最後",
-          "value": 5
+          "height": "low",
+          "label": "低く注ぐ",
+          "note": "粉が混ざりにくい",
+          "shape": "cone"
         }
       ],
-      "mark": 2
+      "caption": "高さで粉の混ざり方が変わる",
+      "type": "flow"
     },
-    "sources": [
-      "https://veagroup.com/knowledge/how-coffee-solubility-governs-extraction",
-      "https://www.coffee.wiki/articles/science-and-health/extraction-science/"
-    ],
-    "narration": {
-      "title": "最後の湯を残すと、どうなる？渋みが和らぎやすくなります。",
-      "why": "後半に落ちる湯は、前の湯より苦みや渋みの成分の割合が高くなるからです。",
-      "visual": "後半に落ちる湯は、前の湯より苦みや渋みの成分の割合が高くなります。",
-      "effect": "残すと、渋みや苦みが減りやすくなります。落とし切ると、渋みや苦みが出やすくなります。",
-      "tips": "湯を残し過ぎたら、次はドリッパーを外すタイミングを遅らせます。まだ渋ければ、挽き目を少し粗くします。"
-    }
-  }
+    "why": "粉が混ざるほど、苦みや渋みの成分が出やすい",
+    "word": "注ぐ高さ"
+  },
+  "trial": "coffee-trial-2-brew-basics"
 }
