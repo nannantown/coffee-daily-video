@@ -2,65 +2,6 @@
   "schemaVersion": 1,
   "videos": [
     {
-      "videoId": "aZP_i3c_lTU",
-      "videoUrl": "https://youtube.com/shorts/aZP_i3c_lTU",
-      "date": "2026-09-24",
-      "title": "【今日の一杯】イルガチェフェ コチャレ×ケメックス｜豆30g・93℃・4:00 #Shorts",
-      "titleTemplate": "recipe",
-      "hashtags": [
-        "今日の一杯",
-        "コーヒーレシピ",
-        "ケメックス",
-        "スペシャルティコーヒー",
-        "自家焙煎",
-        "コーヒー豆",
-        "おうちカフェ",
-        "OpenGroundCoffee",
-        "Shorts"
-      ],
-      "languages": [],
-      "projects": [
-        "recipe-title",
-        "recipe-steps",
-        "recipe-taste",
-        "recipe-tips"
-      ],
-      "durationSeconds": 39,
-      "discovery": null,
-      "content": {
-        "format": "recipe",
-        "trial": "coffee-trial-1-recipe-card",
-        "fallback": false,
-        "beanId": "ethiopia-yirgacheffe-kochere",
-        "beanName": "イルガチェフェ コチャレ",
-        "method": "chemex",
-        "scene": "hot",
-        "angle": "expert",
-        "tipProblems": [
-          "酸っぱい時",
-          "苦い時",
-          "薄い時"
-        ]
-      },
-      "stats": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "updatedAt": "2026-10-08T02:48:10.249Z"
-      },
-      "instagram": {
-        "mediaId": "18184468468412015",
-        "permalink": "https://www.instagram.com/reel/Ddpt-uxD5b9/",
-        "views": 25,
-        "reach": 21,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0,
-        "updatedAt": "2026-10-08T02:48:10.249Z"
-      }
-    },
-    {
       "videoId": "D-NREWPBGrA",
       "videoUrl": "https://youtube.com/shorts/D-NREWPBGrA",
       "date": "2026-09-25",
