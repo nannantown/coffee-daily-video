@@ -2,62 +2,6 @@
   "schemaVersion": 1,
   "videos": [
     {
-      "videoId": "D-NREWPBGrA",
-      "videoUrl": "https://youtube.com/shorts/D-NREWPBGrA",
-      "date": "2026-09-25",
-      "title": "【挽き目】挽き目を1段粗くする｜粉14g・88℃・1:30 #Shorts",
-      "titleTemplate": "brew-lesson",
-      "hashtags": [
-        "コーヒーの淹れ方",
-        "ハンドドリップ",
-        "エアロプレス",
-        "おうちカフェ",
-        "コーヒーのある暮らし",
-        "抽出",
-        "コーヒー",
-        "Shorts"
-      ],
-      "languages": [],
-      "projects": [
-        "lesson-title",
-        "lesson-steps",
-        "lesson-taste",
-        "lesson-tips"
-      ],
-      "durationSeconds": 42,
-      "content": {
-        "format": "brew-lesson",
-        "trial": "coffee-trial-2-brew-basics",
-        "fallback": false,
-        "pillar": "grind",
-        "topic": "えぐみが消えて甘さが立つ",
-        "method": "aeropress",
-        "scene": "hot",
-        "tipProblems": [
-          "苦い時",
-          "薄い時",
-          "えぐい時"
-        ]
-      },
-      "stats": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "updatedAt": "2026-10-09T03:01:27.297Z"
-      },
-      "instagram": {
-        "mediaId": "18126481774885696",
-        "permalink": "https://www.instagram.com/reel/DdsTqO_j9Oz/",
-        "views": 128,
-        "reach": 116,
-        "likes": 2,
-        "comments": 0,
-        "shares": 0,
-        "saved": 1,
-        "updatedAt": "2026-10-09T03:01:27.298Z"
-      }
-    },
-    {
       "videoId": "0revHGnAdr0",
       "videoUrl": "https://youtube.com/shorts/0revHGnAdr0",
       "date": "2026-09-26",
