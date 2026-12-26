@@ -2,63 +2,6 @@
   "schemaVersion": 1,
   "videos": [
     {
-      "videoId": "0revHGnAdr0",
-      "videoUrl": "https://youtube.com/shorts/0revHGnAdr0",
-      "date": "2026-09-26",
-      "title": "【用語「抽出」】抽出時間を延ばす｜粉15g・92℃・3:00 #Shorts",
-      "titleTemplate": "brew-lesson",
-      "hashtags": [
-        "コーヒーの淹れ方",
-        "ハンドドリップ",
-        "V60",
-        "おうちカフェ",
-        "コーヒーのある暮らし",
-        "抽出",
-        "コーヒー",
-        "Shorts"
-      ],
-      "languages": [],
-      "projects": [
-        "lesson-title",
-        "lesson-visual",
-        "lesson-steps",
-        "lesson-taste",
-        "lesson-tips"
-      ],
-      "durationSeconds": 43,
-      "content": {
-        "format": "brew-lesson",
-        "trial": "coffee-trial-2-brew-basics",
-        "fallback": false,
-        "episode": "b01-extraction",
-        "pillar": "terms",
-        "topic": "溶け出す量が増えて濃くなる",
-        "method": "v60",
-        "scene": "hot",
-        "tipProblems": [
-          "薄い時",
-          "苦すぎる時"
-        ]
-      },
-      "stats": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "updatedAt": "2026-10-10T02:30:03.925Z"
-      },
-      "instagram": {
-        "mediaId": "18134198506644405",
-        "permalink": "https://www.instagram.com/reel/Ddu5CihihTA/",
-        "views": 185,
-        "reach": 170,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0,
-        "updatedAt": "2026-10-10T02:30:03.925Z"
-      }
-    },
-    {
       "videoId": "ncC5V_rn0W4",
       "videoUrl": "https://youtube.com/shorts/ncC5V_rn0W4",
       "date": "2026-09-27",
