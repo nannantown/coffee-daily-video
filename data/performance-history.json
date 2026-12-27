@@ -2,63 +2,6 @@
   "schemaVersion": 1,
   "videos": [
     {
-      "videoId": "ncC5V_rn0W4",
-      "videoUrl": "https://youtube.com/shorts/ncC5V_rn0W4",
-      "date": "2026-09-27",
-      "title": "【粉と湯の比率】計量で味がそろう？ 毎回同じ味に近づく #Shorts",
-      "titleTemplate": "brew-lesson",
-      "hashtags": [
-        "コーヒーの淹れ方",
-        "ハンドドリップ",
-        "カリタウェーブ",
-        "おうちカフェ",
-        "コーヒーのある暮らし",
-        "抽出",
-        "コーヒー",
-        "Shorts"
-      ],
-      "languages": [],
-      "projects": [
-        "lesson-title",
-        "lesson-why",
-        "lesson-visual",
-        "lesson-effect",
-        "lesson-tips"
-      ],
-      "durationSeconds": 39,
-      "content": {
-        "format": "brew-lesson",
-        "trial": "coffee-trial-2-brew-basics",
-        "fallback": false,
-        "episode": "b02-measure",
-        "pillar": "ratio",
-        "topic": "毎回同じ味に近づく",
-        "method": "kalita-wave",
-        "scene": "hot",
-        "tipProblems": [
-          "毎回味が違う",
-          "はかりが無い時"
-        ]
-      },
-      "stats": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "updatedAt": "2026-10-11T02:02:03.752Z"
-      },
-      "instagram": {
-        "mediaId": "18442710586130712",
-        "permalink": "https://www.instagram.com/reel/Ddxc_0YDPXq/",
-        "views": 127,
-        "reach": 118,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saved": 2,
-        "updatedAt": "2026-10-11T02:02:03.752Z"
-      }
-    },
-    {
       "videoId": "DT-f2BM-1lw",
       "videoUrl": "https://youtube.com/shorts/DT-f2BM-1lw",
       "date": "2026-09-28",
