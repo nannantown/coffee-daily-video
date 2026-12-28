@@ -2,63 +2,6 @@
   "schemaVersion": 1,
   "videos": [
     {
-      "videoId": "DT-f2BM-1lw",
-      "videoUrl": "https://youtube.com/shorts/DT-f2BM-1lw",
-      "date": "2026-09-28",
-      "title": "【用語「比率」】比率ってなに？ 同じ粉でも濃くなる #Shorts",
-      "titleTemplate": "brew-lesson",
-      "hashtags": [
-        "コーヒーの淹れ方",
-        "ハンドドリップ",
-        "V60",
-        "おうちカフェ",
-        "コーヒーのある暮らし",
-        "抽出",
-        "コーヒー",
-        "Shorts"
-      ],
-      "languages": [],
-      "projects": [
-        "lesson-title",
-        "lesson-why",
-        "lesson-visual",
-        "lesson-effect",
-        "lesson-tips"
-      ],
-      "durationSeconds": 36,
-      "content": {
-        "format": "brew-lesson",
-        "trial": "coffee-trial-2-brew-basics",
-        "fallback": true,
-        "episode": "b03-ratio",
-        "pillar": "terms",
-        "topic": "同じ粉でも濃くなる",
-        "method": "v60",
-        "scene": "hot",
-        "tipProblems": [
-          "薄い時",
-          "濃すぎる時"
-        ]
-      },
-      "stats": {
-        "views": 2,
-        "likes": 0,
-        "comments": 0,
-        "updatedAt": "2026-10-12T02:32:37.703Z"
-      },
-      "instagram": {
-        "mediaId": "18087075347308772",
-        "permalink": "https://www.instagram.com/reel/Dd0C-g9CtQs/",
-        "views": 60,
-        "reach": 51,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0,
-        "saved": 1,
-        "updatedAt": "2026-10-12T02:32:37.704Z"
-      }
-    },
-    {
       "videoId": "R6UdUJ2RVh8",
       "videoUrl": "https://youtube.com/shorts/R6UdUJ2RVh8",
       "date": "2026-09-29",
