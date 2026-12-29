@@ -2,63 +2,6 @@
   "schemaVersion": 1,
   "videos": [
     {
-      "videoId": "R6UdUJ2RVh8",
-      "videoUrl": "https://youtube.com/shorts/R6UdUJ2RVh8",
-      "date": "2026-09-29",
-      "title": "【挽き目】挽き目を細かくすると？ 濃さとコクが増える #Shorts",
-      "titleTemplate": "brew-lesson",
-      "hashtags": [
-        "コーヒーの淹れ方",
-        "ハンドドリップ",
-        "ケメックス",
-        "おうちカフェ",
-        "コーヒーのある暮らし",
-        "抽出",
-        "コーヒー",
-        "Shorts"
-      ],
-      "languages": [],
-      "projects": [
-        "lesson-title",
-        "lesson-why",
-        "lesson-visual",
-        "lesson-effect",
-        "lesson-tips"
-      ],
-      "durationSeconds": 37,
-      "content": {
-        "format": "brew-lesson",
-        "trial": "coffee-trial-2-brew-basics",
-        "fallback": false,
-        "episode": "b04-grind",
-        "pillar": "grind",
-        "topic": "濃さとコクが増える",
-        "method": "chemex",
-        "scene": "hot",
-        "tipProblems": [
-          "薄い時",
-          "苦すぎる時"
-        ]
-      },
-      "stats": {
-        "views": 1,
-        "likes": 0,
-        "comments": 0,
-        "updatedAt": "2026-10-13T03:42:15.140Z"
-      },
-      "instagram": {
-        "mediaId": "18062867264716847",
-        "permalink": "https://www.instagram.com/reel/Dd2tXmxkQ6H/",
-        "views": 247,
-        "reach": 209,
-        "likes": 7,
-        "comments": 0,
-        "shares": 0,
-        "saved": 2,
-        "updatedAt": "2026-10-13T03:42:15.141Z"
-      }
-    },
-    {
       "videoId": "ZF7H3H_-WDY",
       "videoUrl": "https://youtube.com/shorts/ZF7H3H_-WDY",
       "date": "2026-09-30",
