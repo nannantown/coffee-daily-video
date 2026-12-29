@@ -1,86 +1,82 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-30",
   "format": "brew-lesson",
+  "trial": "coffee-trial-2-brew-basics",
   "lesson": {
-    "ask": "を低くすると？",
-    "core": "低く注ぐと、粉が混ざりすぎない",
-    "effect": [
-      {
-        "label": "低くする",
-        "taste": "軽く、渋みが控えめ"
-      },
-      {
-        "label": "高くする",
-        "taste": "濃く、渋みも出やすい"
-      }
-    ],
-    "episode": "a07-pour-height",
-    "hook": "注ぐ高さを低くする",
-    "method": "v60",
+    "episode": "a12-weak",
+    "pillar": "trouble",
+    "method": "origami",
+    "scene": "hot",
+    "word": "薄い",
+    "ask": "時は？",
+    "hook": "薄い時は粉を増やす",
+    "topic": "濃くなる",
+    "why": "お湯の量に対して粉が少ないと、味が薄くなる",
+    "core": "お湯の量が同じなら、粉が多いほど濃くなる",
     "motion": {
+      "type": "liquid",
+      "shade": {
+        "from": 30,
+        "to": 60
+      },
       "meters": [
         {
-          "label": "渋み",
-          "from": 55,
-          "to": 30
-        },
-        {
-          "label": "苦み",
-          "from": 60,
-          "to": 35
+          "label": "コク",
+          "from": 30,
+          "to": 60
         }
-      ],
-      "shade": {
-        "from": 60,
-        "to": 50
+      ]
+    },
+    "effect": [
+      {
+        "label": "粉を増やす",
+        "taste": "濃くなり、コクが出る"
       },
-      "type": "dissolve"
-    },
-    "narration": {
-      "title": "注ぐ高さを低くすると、どうなる？渋みや苦みが出にくくなります。",
-      "why": "粉が混ざるほど、苦みや渋みの成分が溶け出しやすくなるからです。",
-      "visual": "高く注ぐと粉がよく混ざり、低く注ぐと粉が混ざりにくくなります。",
-      "effect": "低くすると軽くなり、渋みや苦みが控えめになります。高くすると濃くなり、渋みも出やすくなります。",
-      "tips": "薄ければ少し高くから注ぎます。渋みが出れば、低く注ぎます。"
-    },
-    "pillar": "pour",
-    "scene": "hot",
-    "sources": [
-      "https://phys.org/news/2025-04-cup-coffee-physics.html",
-      "https://doi.org/10.1063/5.0257924",
-      "https://www.coffee.wiki/articles/science-and-health/extraction-science/"
+      {
+        "label": "粉を減らす",
+        "taste": "さらに薄くなる"
+      }
     ],
     "tips": [
       {
-        "fix": "少し高くから注ぐ",
-        "problem": "薄い時"
+        "problem": "酸っぱくなった時",
+        "fix": "抽出不足なら粉を細かく挽く"
       },
       {
-        "fix": "低く注ぐ",
-        "problem": "渋みが出る時"
+        "problem": "濃すぎた時",
+        "fix": "淹れた後にお湯を足す"
       }
     ],
-    "topic": "渋みや苦みが出にくい",
     "visual": {
-      "brewers": [
-        {
-          "height": "high",
-          "label": "高く注ぐ",
-          "note": "粉がよく混ざる",
-          "shape": "cone"
-        },
-        {
-          "height": "low",
-          "label": "低く注ぐ",
-          "note": "粉が混ざりにくい",
-          "shape": "cone"
-        }
-      ],
-      "caption": "高さで粉の混ざり方が変わる",
-      "type": "flow"
+      "type": "compare",
+      "caption": "粉を増やすとどうなる？",
+      "left": {
+        "label": "粉が少ない",
+        "result": "水っぽい",
+        "strength": 2
+      },
+      "right": {
+        "label": "粉を増やす",
+        "result": "コクが出る",
+        "strength": 4
+      },
+      "pick": "right"
     },
-    "why": "粉が混ざるほど、苦みや渋みの成分が出やすい",
-    "word": "注ぐ高さ"
-  },
-  "trial": "coffee-trial-2-brew-basics"
+    "narration": {
+      "title": "薄い時は、粉を増やすとどうなる？濃くなりやすいです。",
+      "why": "味が薄く、水っぽくなりやすいです。",
+      "visual": "粉が少ないと水っぽくなりやすく、粉が多いと濃くなりやすいです。",
+      "effect": "粉を増やすと濃くなりやすく、コクも出てきます。",
+      "tips": "酸っぱく感じる時は、原因が抽出不足のことがあります。粉を細かく挽くと、成分が溶け出しやすくなります。濃すぎたら、お湯を足して薄めます。"
+    },
+    "sources": [
+      "https://sca.coffee/sca-news/25/issue-17/how-strong-is-the-coffee-youre-cupping-new-model-captures-the-equilibrium-extraction-nature-of-full-immersion-brewing-992ht",
+      "https://sca.coffee/sca-news/podcast/85/how-to-maximize-the-flavor-potential-of-your-brewed-coffee-expo-lectures-2019-2d4pf",
+      "https://cupandratio.com/guides/bypass-brewing-math-separating-extraction-yield-from-final-beverage-strength/",
+      "https://baristademy.com/how-does-grinding-affect-coffee/",
+      "https://lattes.si/how-does-grind-affect-coffee/",
+      "https://kahve.turanli.uk/en/brewing/extraction/",
+      "https://podiumcoffeeclub.com/blogs/blog/sca-brewing-control-chart"
+    ]
+  }
 }
