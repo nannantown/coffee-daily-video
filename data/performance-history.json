@@ -2,63 +2,6 @@
   "schemaVersion": 1,
   "videos": [
     {
-      "videoId": "ZF7H3H_-WDY",
-      "videoUrl": "https://youtube.com/shorts/ZF7H3H_-WDY",
-      "date": "2026-09-30",
-      "title": "【挽き目】目盛りは少しずつ？ 味の変化を追える #Shorts",
-      "titleTemplate": "brew-lesson",
-      "hashtags": [
-        "コーヒーの淹れ方",
-        "ハンドドリップ",
-        "オリガミドリッパー",
-        "おうちカフェ",
-        "コーヒーのある暮らし",
-        "抽出",
-        "コーヒー",
-        "Shorts"
-      ],
-      "languages": [],
-      "projects": [
-        "lesson-title",
-        "lesson-why",
-        "lesson-visual",
-        "lesson-effect",
-        "lesson-tips"
-      ],
-      "durationSeconds": 35,
-      "content": {
-        "format": "brew-lesson",
-        "trial": "coffee-trial-2-brew-basics",
-        "fallback": false,
-        "episode": "b05-grinder-dial",
-        "pillar": "grind",
-        "topic": "味の変化を追える",
-        "method": "origami",
-        "scene": "hot",
-        "tipProblems": [
-          "行き過ぎた時",
-          "変化が無い時"
-        ]
-      },
-      "stats": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "updatedAt": "2026-10-14T02:01:56.251Z"
-      },
-      "instagram": {
-        "mediaId": "18150141385547297",
-        "permalink": "https://www.instagram.com/reel/Dd5PZdNFPZm/",
-        "views": 183,
-        "reach": 166,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saved": 2,
-        "updatedAt": "2026-10-14T02:01:56.252Z"
-      }
-    },
-    {
       "videoId": "sXu0lSBRLV4",
       "videoUrl": "https://youtube.com/shorts/sXu0lSBRLV4",
       "date": "2026-10-01",
