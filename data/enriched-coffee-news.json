@@ -1,82 +1,109 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "format": "brew-lesson",
   "trial": "coffee-trial-2-brew-basics",
   "lesson": {
-    "episode": "a12-weak",
-    "pillar": "trouble",
-    "method": "origami",
+    "episode": "a15-stir",
+    "pillar": "theory",
+    "method": "v60",
     "scene": "hot",
-    "word": "薄い",
-    "ask": "時は？",
-    "hook": "薄い時は粉を増やす",
-    "topic": "濃くなる",
-    "why": "お湯の量に対して粉が少ないと、味が薄くなる",
-    "core": "お湯の量が同じなら、粉が多いほど濃くなる",
+    "word": "かき混ぜる",
+    "ask": "とどうなる？",
+    "hook": "蒸らしの粉を軽く混ぜる",
+    "topic": "むらが減り甘みが出る",
+    "why": "動かすと粉がほぐれ、お湯が全体に回る",
+    "core": "粉全体がお湯に触れ、抽出の進み方がそろう",
     "motion": {
-      "type": "liquid",
+      "type": "dissolve",
       "shade": {
-        "from": 30,
-        "to": 60
+        "from": 50,
+        "to": 62
       },
       "meters": [
         {
-          "label": "コク",
-          "from": 30,
-          "to": 60
+          "label": "甘味",
+          "from": 40,
+          "to": 65
+        },
+        {
+          "label": "酸味",
+          "from": 60,
+          "to": 45
         }
       ]
     },
     "effect": [
       {
-        "label": "粉を増やす",
-        "taste": "濃くなり、コクが出る"
+        "label": "混ぜる",
+        "taste": "むらが減り甘みが出る"
       },
       {
-        "label": "粉を減らす",
-        "taste": "さらに薄くなる"
+        "label": "混ぜない",
+        "taste": "湿り方にむらが残る"
       }
     ],
     "tips": [
       {
-        "problem": "酸っぱくなった時",
-        "fix": "抽出不足なら粉を細かく挽く"
+        "problem": "渋くなった時",
+        "fix": "混ぜる動きを小さくする"
       },
       {
-        "problem": "濃すぎた時",
-        "fix": "淹れた後にお湯を足す"
+        "problem": "酸っぱい時",
+        "fix": "お湯に触れていない粉を混ぜる"
       }
     ],
     "visual": {
-      "type": "compare",
-      "caption": "粉を増やすとどうなる？",
-      "left": {
-        "label": "粉が少ない",
-        "result": "水っぽい",
-        "strength": 2
-      },
-      "right": {
-        "label": "粉を増やす",
-        "result": "コクが出る",
-        "strength": 4
-      },
-      "pick": "right"
+      "type": "graph",
+      "caption": "軽く混ぜるのがちょうどいい",
+      "xLabel": "混ぜ方",
+      "yLabel": "バランス",
+      "points": [
+        {
+          "label": "混ぜない",
+          "value": 2
+        },
+        {
+          "label": "軽く",
+          "value": 4
+        },
+        {
+          "label": "強く",
+          "value": 3
+        }
+      ],
+      "mark": 1
+    },
+    "premise": {
+      "term": "蒸らし",
+      "say": "最初にコーヒーの粉全体をお湯で湿らせること",
+      "visual": {
+        "type": "flow",
+        "caption": "蒸らしは最初に湿らせる場面",
+        "brewers": [
+          {
+            "shape": "cone",
+            "label": "ドリッパー",
+            "note": "粉全体を湿らせる"
+          }
+        ]
+      }
     },
     "narration": {
-      "title": "薄い時は、粉を増やすとどうなる？濃くなりやすいです。",
-      "why": "味が薄く、水っぽくなりやすいです。",
-      "visual": "粉が少ないと水っぽくなりやすく、粉が多いと濃くなりやすいです。",
-      "effect": "粉を増やすと濃くなりやすく、コクも出てきます。",
-      "tips": "酸っぱく感じる時は、原因が抽出不足のことがあります。粉を細かく挽くと、成分が溶け出しやすくなります。濃すぎたら、お湯を足して薄めます。"
+      "premise": "まず前提。蒸らしは、最初にコーヒーの粉全体をお湯で湿らせることです。",
+      "title": "蒸らしている粉を軽く混ぜると、むらが減り、甘みが出やすくなります。",
+      "why": "お湯に触れていない粉が減るからです。",
+      "visual": "軽く混ぜるとは、スプーンでそっと動かす程度のことです。強く混ぜると渋くなりやすいです。",
+      "effect": "混ぜると甘みが出やすく、混ぜないとむらが残りやすいです。",
+      "tips": "渋ければ動きを小さくし、酸っぱければ触れていない粉を混ぜます。"
     },
     "sources": [
-      "https://sca.coffee/sca-news/25/issue-17/how-strong-is-the-coffee-youre-cupping-new-model-captures-the-equilibrium-extraction-nature-of-full-immersion-brewing-992ht",
-      "https://sca.coffee/sca-news/podcast/85/how-to-maximize-the-flavor-potential-of-your-brewed-coffee-expo-lectures-2019-2d4pf",
-      "https://cupandratio.com/guides/bypass-brewing-math-separating-extraction-yield-from-final-beverage-strength/",
-      "https://baristademy.com/how-does-grinding-affect-coffee/",
-      "https://lattes.si/how-does-grind-affect-coffee/",
-      "https://kahve.turanli.uk/en/brewing/extraction/",
-      "https://podiumcoffeeclub.com/blogs/blog/sca-brewing-control-chart"
+      "https://www.baristahustle.com/blooming-marvellous/",
+      "https://www.baristahustle.com/stirring-strikes-back/",
+      "https://beta.kode-brewing.ch/kode-of-brewing/",
+      "https://lattes.si/how-agitation-affects-coffee-extraction/",
+      "https://descentanalysis.org/articles/pour-over-pouring-technique-bloom-pulse-agitation",
+      "https://lattes.si/why-your-coffee-tastes-under-extracted/",
+      "https://lattes.si/how-to-control-bitterness-acidity-and-sweetness-in-your-coffee-brew/"
     ]
   }
 }
