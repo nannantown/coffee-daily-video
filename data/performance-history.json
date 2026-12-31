@@ -2,63 +2,6 @@
   "schemaVersion": 1,
   "videos": [
     {
-      "videoId": "sXu0lSBRLV4",
-      "videoUrl": "https://youtube.com/shorts/sXu0lSBRLV4",
-      "date": "2026-10-01",
-      "title": "【湯温】湯温を下げると？ 苦味が引いて酸が立つ #Shorts",
-      "titleTemplate": "brew-lesson",
-      "hashtags": [
-        "コーヒーの淹れ方",
-        "ハンドドリップ",
-        "クレバードリッパー",
-        "おうちカフェ",
-        "コーヒーのある暮らし",
-        "抽出",
-        "コーヒー",
-        "Shorts"
-      ],
-      "languages": [],
-      "projects": [
-        "lesson-title",
-        "lesson-why",
-        "lesson-visual",
-        "lesson-effect",
-        "lesson-tips"
-      ],
-      "durationSeconds": 35,
-      "content": {
-        "format": "brew-lesson",
-        "trial": "coffee-trial-2-brew-basics",
-        "fallback": false,
-        "episode": "b06-temp",
-        "pillar": "temp",
-        "topic": "苦味が引いて酸が立つ",
-        "method": "clever",
-        "scene": "hot",
-        "tipProblems": [
-          "酸っぱい時",
-          "まだ苦い時"
-        ]
-      },
-      "stats": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "updatedAt": "2026-10-15T01:37:21.786Z"
-      },
-      "instagram": {
-        "mediaId": "17992928547048839",
-        "permalink": "https://www.instagram.com/reel/Dd70bXkESHp/",
-        "views": 397,
-        "reach": 355,
-        "likes": 2,
-        "comments": 0,
-        "shares": 0,
-        "saved": 4,
-        "updatedAt": "2026-10-15T01:37:21.787Z"
-      }
-    },
-    {
       "videoId": "8BYW4-hn59c",
       "videoUrl": "https://youtube.com/shorts/8BYW4-hn59c",
       "date": "2026-10-02",
