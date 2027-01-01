@@ -1,109 +1,73 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-02",
   "format": "brew-lesson",
-  "trial": "coffee-trial-2-brew-basics",
   "lesson": {
-    "episode": "a15-stir",
-    "pillar": "theory",
+    "episode": "a17-filtered-water",
+    "pillar": "water",
     "method": "v60",
     "scene": "hot",
-    "word": "かき混ぜる",
-    "ask": "とどうなる？",
-    "hook": "蒸らしの粉を軽く混ぜる",
-    "topic": "むらが減り甘みが出る",
-    "why": "動かすと粉がほぐれ、お湯が全体に回る",
-    "core": "粉全体がお湯に触れ、抽出の進み方がそろう",
-    "motion": {
-      "type": "dissolve",
-      "shade": {
-        "from": 50,
-        "to": 62
-      },
-      "meters": [
-        {
-          "label": "甘味",
-          "from": 40,
-          "to": 65
-        },
-        {
-          "label": "酸味",
-          "from": 60,
-          "to": 45
-        }
-      ]
-    },
+    "word": "浄水",
+    "ask": "で淹れると？",
+    "hook": "水道水を浄水に替える",
+    "topic": "香りが際立つ",
+    "why": "水道水のカルキ臭が香りを隠す",
     "effect": [
       {
-        "label": "混ぜる",
-        "taste": "むらが減り甘みが出る"
+        "label": "浄水にする",
+        "taste": "カルキ臭が取れる"
       },
       {
-        "label": "混ぜない",
-        "taste": "湿り方にむらが残る"
+        "label": "水道水にする",
+        "taste": "カルキ臭が残る"
       }
     ],
     "tips": [
       {
-        "problem": "渋くなった時",
-        "fix": "混ぜる動きを小さくする"
+        "problem": "浄水器が無い時",
+        "fix": "水道水を沸かしてカルキを抜く"
       },
       {
-        "problem": "酸っぱい時",
-        "fix": "お湯に触れていない粉を混ぜる"
+        "problem": "浄水をためる時",
+        "fix": "その日のうちに使い切る"
       }
     ],
-    "visual": {
-      "type": "graph",
-      "caption": "軽く混ぜるのがちょうどいい",
-      "xLabel": "混ぜ方",
-      "yLabel": "バランス",
-      "points": [
+    "core": "カルキ臭が取れると、香りが際立つ",
+    "motion": {
+      "type": "meter",
+      "shade": {
+        "from": 50,
+        "to": 50
+      },
+      "meters": [
         {
-          "label": "混ぜない",
-          "value": 2
+          "label": "香り",
+          "from": 40,
+          "to": 70
         },
         {
-          "label": "軽く",
-          "value": 4
-        },
-        {
-          "label": "強く",
-          "value": 3
+          "label": "雑味",
+          "from": 45,
+          "to": 25
         }
-      ],
-      "mark": 1
+      ]
     },
-    "premise": {
-      "term": "蒸らし",
-      "say": "最初にコーヒーの粉全体をお湯で湿らせること",
-      "visual": {
-        "type": "flow",
-        "caption": "蒸らしは最初に湿らせる場面",
-        "brewers": [
-          {
-            "shape": "cone",
-            "label": "ドリッパー",
-            "note": "粉全体を湿らせる"
-          }
-        ]
-      }
-    },
-    "narration": {
-      "premise": "まず前提。蒸らしは、最初にコーヒーの粉全体をお湯で湿らせることです。",
-      "title": "蒸らしている粉を軽く混ぜると、むらが減り、甘みが出やすくなります。",
-      "why": "お湯に触れていない粉が減るからです。",
-      "visual": "軽く混ぜるとは、スプーンでそっと動かす程度のことです。強く混ぜると渋くなりやすいです。",
-      "effect": "混ぜると甘みが出やすく、混ぜないとむらが残りやすいです。",
-      "tips": "渋ければ動きを小さくし、酸っぱければ触れていない粉を混ぜます。"
+    "visual": {
+      "type": "compare",
+      "caption": "浄水だとカルキ臭が取れる",
+      "left": {
+        "label": "水道水",
+        "result": "カルキ臭",
+        "strength": 3
+      },
+      "right": {
+        "label": "浄水",
+        "result": "香りが際立つ",
+        "strength": 3
+      },
+      "pick": "right"
     },
     "sources": [
-      "https://www.baristahustle.com/blooming-marvellous/",
-      "https://www.baristahustle.com/stirring-strikes-back/",
-      "https://beta.kode-brewing.ch/kode-of-brewing/",
-      "https://lattes.si/how-agitation-affects-coffee-extraction/",
-      "https://descentanalysis.org/articles/pour-over-pouring-technique-bloom-pulse-agitation",
-      "https://lattes.si/why-your-coffee-tastes-under-extracted/",
-      "https://lattes.si/how-to-control-bitterness-acidity-and-sweetness-in-your-coffee-brew/"
+      "https://www.waterworks.metro.tokyo.lg.jp/faq/qa-20"
     ]
   }
 }
