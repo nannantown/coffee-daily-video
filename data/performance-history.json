@@ -2,63 +2,6 @@
   "schemaVersion": 1,
   "videos": [
     {
-      "videoId": "8BYW4-hn59c",
-      "videoUrl": "https://youtube.com/shorts/8BYW4-hn59c",
-      "date": "2026-10-02",
-      "title": "【抽出時間】早く止めるとどうなる？ 渋みが出る前に終わる #Shorts",
-      "titleTemplate": "brew-lesson",
-      "hashtags": [
-        "コーヒーの淹れ方",
-        "ハンドドリップ",
-        "ペーパードリップ",
-        "おうちカフェ",
-        "コーヒーのある暮らし",
-        "抽出",
-        "コーヒー",
-        "Shorts"
-      ],
-      "languages": [],
-      "projects": [
-        "lesson-title",
-        "lesson-why",
-        "lesson-visual",
-        "lesson-effect",
-        "lesson-tips"
-      ],
-      "durationSeconds": 37,
-      "content": {
-        "format": "brew-lesson",
-        "trial": "coffee-trial-2-brew-basics",
-        "fallback": false,
-        "episode": "b07-stop-early",
-        "pillar": "time",
-        "topic": "渋みが出る前に終わる",
-        "method": "paper-drip",
-        "scene": "hot",
-        "tipProblems": [
-          "薄くなった時",
-          "まだ渋い時"
-        ]
-      },
-      "stats": {
-        "views": 1,
-        "likes": 0,
-        "comments": 0,
-        "updatedAt": "2026-10-16T01:32:55.729Z"
-      },
-      "instagram": {
-        "mediaId": "18053744756803629",
-        "permalink": "https://www.instagram.com/reel/Dd-aLsBG3VM/",
-        "views": 188,
-        "reach": 172,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saved": 1,
-        "updatedAt": "2026-10-15T01:37:21.787Z"
-      }
-    },
-    {
       "videoId": "lrBQg5pN7as",
       "videoUrl": "https://youtube.com/shorts/lrBQg5pN7as",
       "date": "2026-10-03",
