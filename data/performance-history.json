@@ -2,63 +2,6 @@
   "schemaVersion": 1,
   "videos": [
     {
-      "videoId": "lrBQg5pN7as",
-      "videoUrl": "https://youtube.com/shorts/lrBQg5pN7as",
-      "date": "2026-10-03",
-      "title": "【用語「蒸らし」】蒸らしってなに？ ガスが抜けて味が均一に #Shorts",
-      "titleTemplate": "brew-lesson",
-      "hashtags": [
-        "コーヒーの淹れ方",
-        "ハンドドリップ",
-        "カリタウェーブ",
-        "おうちカフェ",
-        "コーヒーのある暮らし",
-        "抽出",
-        "コーヒー",
-        "Shorts"
-      ],
-      "languages": [],
-      "projects": [
-        "lesson-title",
-        "lesson-why",
-        "lesson-visual",
-        "lesson-effect",
-        "lesson-tips"
-      ],
-      "durationSeconds": 38,
-      "content": {
-        "format": "brew-lesson",
-        "trial": "coffee-trial-2-brew-basics",
-        "fallback": false,
-        "episode": "b08-bloom",
-        "pillar": "terms",
-        "topic": "ガスが抜けて味が均一に",
-        "method": "kalita-wave",
-        "scene": "hot",
-        "tipProblems": [
-          "膨らまない時",
-          "薄い時"
-        ]
-      },
-      "stats": {
-        "views": 1,
-        "likes": 0,
-        "comments": 0,
-        "updatedAt": "2026-10-17T01:23:51.142Z"
-      },
-      "instagram": {
-        "mediaId": "18118364587962466",
-        "permalink": "https://www.instagram.com/reel/DeA9eN1ilmb/",
-        "views": 236,
-        "reach": 207,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saved": 2,
-        "updatedAt": "2026-10-15T01:37:21.787Z"
-      }
-    },
-    {
       "videoId": "iWQLmY6xVRE",
       "videoUrl": "https://youtube.com/shorts/iWQLmY6xVRE",
       "date": "2026-10-04",
