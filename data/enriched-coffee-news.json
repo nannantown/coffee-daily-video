@@ -1,73 +1,101 @@
 {
-  "date": "2027-01-02",
+  "date": "2027-01-03",
   "format": "brew-lesson",
   "lesson": {
-    "episode": "a17-filtered-water",
-    "pillar": "water",
+    "episode": "a18-extraction-order",
+    "pillar": "theory",
     "method": "v60",
     "scene": "hot",
-    "word": "浄水",
-    "ask": "で淹れると？",
-    "hook": "水道水を浄水に替える",
-    "topic": "香りが際立つ",
-    "why": "水道水のカルキ臭が香りを隠す",
+    "word": "溶ける順番",
+    "ask": "ってある？",
+    "hook": "甘みの所で抽出を止める",
+    "topic": "甘みが出てまとまる",
+    "why": "酸味が先に出て、次に甘み、最後に苦味",
     "effect": [
       {
-        "label": "浄水にする",
-        "taste": "カルキ臭が取れる"
+        "label": "程よく止める",
+        "taste": "甘くまとまる"
       },
       {
-        "label": "水道水にする",
-        "taste": "カルキ臭が残る"
+        "label": "最後まで出す",
+        "taste": "苦味と渋みが出る"
       }
     ],
     "tips": [
       {
-        "problem": "浄水器が無い時",
-        "fix": "水道水を沸かしてカルキを抜く"
+        "problem": "酸っぱい時",
+        "fix": "いつもより長めに待つ"
       },
       {
-        "problem": "浄水をためる時",
-        "fix": "その日のうちに使い切る"
+        "problem": "苦い時",
+        "fix": "最後の湯を落とし切らない"
       }
     ],
-    "core": "カルキ臭が取れると、香りが際立つ",
+    "core": "甘みが出たところで止めると、苦味が強くならない",
     "motion": {
       "type": "meter",
       "shade": {
         "from": 50,
-        "to": 50
+        "to": 55
       },
       "meters": [
         {
-          "label": "香り",
-          "from": 40,
-          "to": 70
+          "label": "酸味",
+          "from": 70,
+          "to": 45
         },
         {
-          "label": "雑味",
-          "from": 45,
-          "to": 25
+          "label": "甘味",
+          "from": 30,
+          "to": 65
+        },
+        {
+          "label": "苦味",
+          "from": 20,
+          "to": 35
         }
       ]
     },
     "visual": {
-      "type": "compare",
-      "caption": "浄水だとカルキ臭が取れる",
-      "left": {
-        "label": "水道水",
-        "result": "カルキ臭",
-        "strength": 3
-      },
-      "right": {
-        "label": "浄水",
-        "result": "香りが際立つ",
-        "strength": 3
-      },
-      "pick": "right"
+      "type": "graph",
+      "caption": "途中までは甘みが増える",
+      "xLabel": "出てくる順",
+      "yLabel": "甘み",
+      "points": [
+        {
+          "label": "最初",
+          "value": 2
+        },
+        {
+          "label": "中盤",
+          "value": 4
+        },
+        {
+          "label": "後半",
+          "value": 3
+        },
+        {
+          "label": "最後",
+          "value": 1
+        }
+      ],
+      "mark": 1,
+      "zones": [
+        "酸っぱい",
+        "甘い",
+        "苦い"
+      ]
+    },
+    "narration": {
+      "title": "コーヒーの成分は、種類によって溶け出すタイミングが違います。",
+      "why": "酸味、甘み、苦味の順に出てくるからです。",
+      "visual": "最初は酸味が中心で、中盤は甘み、最後は苦味が中心になります。",
+      "effect": "程よく止めると甘くまとまり、最後まで抽出すると苦味と渋みが強くなります。",
+      "tips": "酸っぱい時は長めに待ち、苦い時は最後の湯を落とし切らないようにします。"
     },
     "sources": [
-      "https://www.waterworks.metro.tokyo.lg.jp/faq/qa-20"
+      "https://veagroup.com/knowledge/how-coffee-solubility-governs-extraction",
+      "https://123foodscience.com/cooking-science/coffee-extraction-science/"
     ]
   }
 }
